@@ -1,0 +1,34 @@
+Crusader: No Remorse 한국어 패치 - 폰트/래스터 고지 (v0.10.71)
+======================================================================
+
+배포 패키지에는 TTF/OTF 원본 폰트 파일을 포함하지 않습니다.
+패처가 사용하는 것은 사전에 생성된 최종 픽셀 크기의 래스터 프로필뿐입니다.
+
+기타 인게임/터미널
+- Galmuri 계열 래스터 프로필 / SIL Open Font License 1.1
+- Computer/DataLink object6: Galmuri7 8px direct source / stock-native 7x9
+- CAFont advance 8 / terminal row pitch 9 유지
+- v0.10.57에서 자연스러운 USECODE 문장을 위해 추가한 Galmuri7 '펼' 글리프를 유지합니다.
+- v0.10.71의 사용자 FMV 번역 교정 4건은 새 글리프를 요구하지 않습니다.
+- v0.10.61과 non-FMV/terminal DBCS 순서와 매핑을 byte-for-byte 동일하게 유지합니다.
+
+FMV 자막
+- MonaS10 기반 final raster / SIL Open Font License 1.1
+- 번역 품질을 우선하며 필요한 글리프는 기존 소스 폰트/픽셀 크기와 동일한 direct-raster 방식으로 추가
+- v0.10.58 이후 FMV CSV에 필요한 10px 글리프 11자: 겪, 뀔, 냐, 므, 빗, 빛, 샌, 쏟, 촉, 취, 흐
+- object4: 10x10 / stock +1 spacing 포함 logical advance 11
+- opening object18: object4 serialized data byte-identical clone / 10x10 / advance 11
+- 기존 22:3A75 targeted object4 cache eviction 안정화 경로는 변경하지 않음
+
+아이템 획득 object13
+- 한국어: MonaS10 10x10 source에서 빈 padding만 제거하여 stock-native 9x9로 저장
+- ASCII 0x00-0x7F: 원본 Crusader frame을 byte-identical하게 유지
+- pickup box width class와 stock geometry 유지
+
+MonaS
+- Copyright (c) 2025, Monad ABXY
+- SIL Open Font License 1.1
+
+Galmuri
+- Galmuri project
+- SIL Open Font License 1.1

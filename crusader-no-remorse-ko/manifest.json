@@ -1,0 +1,104 @@
+{
+  "version": "0.10.78",
+  "date": "2026-12-06",
+  "status": "Exact CD v1.23 and supplied digital NE145 profiles; install/static QA; DOS runtime unverified",
+  "baseline": {
+    "runtime": "CD profile remains byte-identical; digital profile uses corresponding NE segments and DS addresses",
+    "quick_dialog_palette": "v0.10.61 real DOS PASS confirmed by user; unchanged through v0.10.71",
+    "event_stabilization": "22:3A75 object4 cache eviction through stock 14:091A before FAR-JMP 143:3F77",
+    "object4": "MonaS10 10x10 / advance11",
+    "object18": "MonaS10 10x10 / advance11 / byte-identical to object4",
+    "item_object13": "MonaS10-derived Korean stock-native 9x9 / stock ASCII 0x00-0x7F preserved",
+    "computer_datalink_object6": "Galmuri7 8px direct source / stock-native 7x9 / advance8 / row pitch9",
+    "runtime_patch_py_identical_to_0_10_62": false,
+    "runtime_font_profiles_identical_to_0_10_62": true,
+    "graphics_tool_core_identical_to_0_10_62": true,
+    "user_gump_png_set_identical_to_0_10_62": true,
+    "dos_validated_runtime_hook_changed": false
+  },
+  "translation": {
+    "terminal_classes": [
+      2585,
+      2591,
+      2593
+    ],
+    "previous_translated_terminal_entries": 176,
+    "new_translated_entries": 81,
+    "translated_terminal_entries": 257,
+    "intentionally_unchanged_structural_fragment": "2585:9262",
+    "runtime_dbcs_glyphs": 740,
+    "runtime_dbcs_map_identical_to_0_10_71": true,
+    "new_glyph_required": 0,
+    "fmv_csv_unchanged_from_0_10_71": true,
+    "safe_output_delta_target": [
+      "STATIC/FONTS.FLX"
+    ]
+  },
+  "fmv": {
+    "engine_format_checks": [
+      "TXT bytes < 4096",
+      "135 TXT",
+      "1280 @frame",
+      "monotonic frame indexes",
+      "1004 .~ translated payloads",
+      "well-formed custom DBCS",
+      "600px maximum width"
+    ],
+    "real_dos_playback_qa": "NOT PERFORMED: AVI samples available from original CD, DOS runtime test not performed; object18 remains experimental",
+    "runtime_changes": "Digital profile port only; CD output unchanged",
+    "stall_fixed_claim": false,
+    "trial_hook": {
+      "callsite": "22:3A94",
+      "resource": "FONTS.FLX object18",
+      "next": "143:4060",
+      "free_api": "14:091A"
+    },
+    "unmodified_legacy_event": "22:3A75 object4 MISS wrapper kept unchanged",
+    "bundled_timeline": {
+      "files": 135,
+      "catalog_ids": 1004,
+      "schema": 1,
+      "source": "v0.10.75 deterministic patched TXT layout; dialogue replaced by catalog IDs",
+      "sha256": "dd4ff4164e5e8495011f07d834382e8f2ba17fc504200e23374d19dd86bc0035"
+    }
+  },
+  "distribution": {
+    "core_and_fmv_output_files": 139,
+    "includes_original_game_files": false,
+    "profiles": [
+      "cd_v123",
+      "digital_145"
+    ]
+  },
+  "font_storage_optimization": {
+    "method": "Within each font glyph frame, encode identical RLE rows once and reuse their stock-style row offsets",
+    "scope": "FONTS.FLX 15 font objects; all decoded glyph pixels/dimensions/offsets/directory types unchanged",
+    "compression_new_format": false,
+    "game_runtime_changed": false,
+    "runtime_fmv_stall_verified_fixed": false,
+    "final_patched_font_bytes": 748897,
+    "previous_patched_font_bytes": 879926,
+    "bytes_saved": 131029,
+    "decoded_frames_compared": 7944,
+    "stock_shared_scanline_frames_confirmed": 1489
+  },
+  "release_change": {
+    "game_runtime": "CD profile output unchanged; native digital NE145 port; no game version replacement",
+    "fmv_input": "Bundled Korean timeline; no source FLICS required",
+    "digital_store_scope": "Supplied archive has Steam cloud/input and GOG support metadata; separate GOG installation not tested; identical hash sets accepted"
+  },
+  "stock_profiles": {
+    "cd_v123": {
+      "CRUSADER.EXE": "dd0e9eea3547ee0c61a7f016a19978a4222ac37ba2def169c2a216d4231acbe3",
+      "USECODE/EUSECODE.FLX": "1e1bb254c921d9d34189baa50e93f931e593242419fc968bcbea154857bf43c3",
+      "STATIC/GUMPS.FLX": "81561d76f6531e77bb4a2dfbf9ed05b4d679f5ba0bd67c7859806a4bc50c558c",
+      "STATIC/FONTS.FLX": "68e9f062b2e1ff103cd3d5dbf8d6db9eee48aa58e3f61391dff044492251665e"
+    },
+    "digital_145": {
+      "CRUSADER.EXE": "60dfc1b3deac042e9a177b60a612f3a76828f6206995bcc4740cc7b35ab15636",
+      "USECODE/EUSECODE.FLX": "1e1bb254c921d9d34189baa50e93f931e593242419fc968bcbea154857bf43c3",
+      "STATIC/GUMPS.FLX": "81561d76f6531e77bb4a2dfbf9ed05b4d679f5ba0bd67c7859806a4bc50c558c",
+      "STATIC/FONTS.FLX": "db811c7d7f538f4a264223267c0b9777ef46a6f27ed38a2e06248175e66883e3"
+    }
+  }
+}

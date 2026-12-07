@@ -1,0 +1,1005 @@
+﻿kind,id,file,frame,en,ko
+fmv,01A.TXT:105:0,01A.TXT,105,"First, let me say welcome to the Resistance, Captain.","먼저, 저항군에 온 걸 환영하네, 대장."
+fmv,01A.TXT:170:1,01A.TXT,170,I'm sure you realize that Central thinks you're a spy. ,중앙부가 자네를 첩자로 의심한다는 건 알고 있겠지.
+fmv,01A.TXT:230:2,01A.TXT,230,but I've reviewed your tapes and I think I understand you.   ,"하지만 기록 영상을 검토해 보니, 난 자네를 이해할 수 있겠더군."
+fmv,01A.TXT:320:3,01A.TXT,320,Enough so that I've persuaded Central to give you a chance.,그래서 중앙부를 설득해 자네에게 기회를 주기로 했다.
+fmv,01A.TXT:380:4,01A.TXT,380,"One shot, to prove your sudden change of heart.",갑작스러운 변심이 진심인지 증명할 단 한 번의 기회지.
+fmv,01A.TXT:440:5,01A.TXT,440,"You will lead an attack to take a Consortium refinery off-line,",자네가 공격을 주도해 컨소시엄 정유 시설을 가동 중지시킬 것이다.
+fmv,01A.TXT:500:6,01A.TXT,500,Permanently!,영구적으로 말이지!
+fmv,01A.TXT:530:7,01A.TXT,530,An informant will provide you with a security card,정보원이 시설에 출입할 수 있는 보안 카드를
+fmv,01A.TXT:590:8,01A.TXT,590,that will allow you entrance into the facility.,자네에게 제공 할 예정이네.
+fmv,01A.TXT:650:9,01A.TXT,650,Your main objective is the thermal coupler on level 4.  ,자네의 주 목표는 4층의 열 결합기다.
+fmv,01A.TXT:710:10,01A.TXT,710,"Once you have placed the PAC, our extraction specialist ",폭파 팩을 설치하고 나면 우리의 탈출 지원 담당자가
+fmv,01A.TXT:770:11,01A.TXT,770,will give you the coordinates of the nearest teleport pad.  ,가장 가까운 텔레포트 패드의 좌표를 알려줄 것이다.
+fmv,01A.TXT:830:12,01A.TXT,830,Consult your DataLink if you have any further questions.  ,더 궁금한 게 있으면 데이터링크를 확인하게.
+fmv,01A.TXT:890:13,01A.TXT,890,"Good luck. Maxis, out.","행운을 비네. 맥시스, 통신 종료."
+fmv,01B.TXT:0:0,01B.TXT,0,Here's a security card to get you past level three.  ,여기 보안 카드야. 이걸로 3층까지 통과할 수 있어.
+fmv,01B.TXT:60:1,01B.TXT,60,"Watch out on level four though, there are a lot of Mechs. ",하지만 4층은 조심해. 거기서 순찰하고 있는 메크들이 아주 많아.
+fmv,01B.TXT:120:2,01B.TXT,120,Tell Central to find someone else to handle the meetings.  ,"들어봐, 중앙부에 이런 임무를 맡을 다른 사람을 찾으라고 말해둬."
+fmv,01B.TXT:195:3,01B.TXT,195,I'm jeopardizing my cover by being here.  ,내가 너랑 같이 이러고 있으면 내 위장이 위험해.
+fmv,01B.TXT:250:4,01B.TXT,250,I'm just a scientist.,난 그냥 과학자일 뿐인데.
+fmv,01B.TXT:280:5,01B.TXT,280,People are getting suspicious back at the lab.,연구소 사람들이 날 의심할까 봐 걱정된다고.
+fmv,01B.TXT:340:6,01B.TXT,340,Hurry! The guards are coming!,서둘러! 경비들이 오고 있어!
+fmv,01C.TXT:50:0,01C.TXT,50,"Mission accomplished. Nice job, Tin Man!","임무 성공이군. 잘했어, 양철 나무꾼!"
+fmv,01C.TXT:110:1,01C.TXT,110,"I'm the Wizard, with your ticket out of here. ",난 위저드야. 여기서 빠져나갈 표를 가져왔지.
+fmv,01C.TXT:170:2,01C.TXT,170,Fire up your servos and get to the teleport pad on level 4.  ,꾸물대지 말고 4층 텔레포트 패드로 가.
+fmv,01C.TXT:230:3,01C.TXT,230,I had to rewire transport grids for three whole Sectors. ,세 구역이나 되는 수송망을 전부 다시 배선해야 했어.
+fmv,01C.TXT:290:4,01C.TXT,290,I can't guarantee if I'll be able to hold it for long.,얼마나 오래 유지할 수 있을지는 나도 장담 못 해.
+fmv,01C.TXT:350:5,01C.TXT,350,"So you'd best be quick. Wizard, out.","그러니 서두르는 게 좋을 거야. 위저드, 통신 종료."
+fmv,01D.TXT:50:0,01D.TXT,50,The Vigilance Program is a very risky proposition.,비질런스 계획은 위험 부담이 아주 큽니다. 의장님.
+fmv,01D.TXT:110:1,01D.TXT,110,Even for something as admirable as ,아무리 저항군이라는 골칫거리를 없애는
+fmv,01D.TXT:170:2,01D.TXT,170,helping to rid us of the Resistance nuisance.,훌륭한 일이라고 해도 말입니다.
+fmv,01D.TXT:228:3,01D.TXT,228,"Politics is a risky business, Senator Snell.","정치는 원래 위험한 법입니다, 스넬 의원."
+fmv,01D.TXT:281:4,01D.TXT,281,You shouldn't be in it if you don't want to take chances.,위험을 감수하기 싫다면 정치판에 있으면 안돼죠.
+fmv,01D.TXT:370:5,01D.TXT,370,"Besides, everything is already in place.","게다가, 준비는 이미 모두 끝났습니다."
+fmv,01D.TXT:441:6,01D.TXT,441,Once the public sees the significant... breakthroughs ,대중이 비질런스 계획의 의미 있는...
+fmv,01D.TXT:490:7,01D.TXT,490,"that the Vigilance Program can provide, Mr. Chairman,","성과를 직접 보게 되면 말입니다, 의장님."
+fmv,01D.TXT:530:8,01D.TXT,530,"I'm certain that no one will object to keeping the, uh...",제가 생각하기엔 현 상태를 유지해도 아무도 반대하지 않을 겁니다. 어...
+fmv,01D.TXT:580:9,01D.TXT,580,"Status quo, Doctor? Exactly. ","현상 유지요, 박사님? 바로 그겁니다."
+fmv,01D.TXT:661:10,01D.TXT,661,"And once the Resistance has been crushed, who would not ","저항군이 한 번 완전히 진압되고 나면,"
+fmv,01D.TXT:715:11,01D.TXT,715,vote for the visionary leaders who brought world peace?,세계 평화를 이룬 선견지명이 있는 지도자들에게 투표하지 않을 사람이 있을까요?
+fmv,01D.TXT:841:12,01D.TXT,841,"Make sure that the other Senators approve the funding, ",다른 의원들이 예산을 승인하도록 해주십시오.
+fmv,01D.TXT:910:13,01D.TXT,910,and I'll see that Vigilance's first use targets ,그러면 비질런스의 첫 번째 사용 대상은
+fmv,01D.TXT:960:14,01D.TXT,960,your concerns.,의원님이 염려하는 바로 그곳으로 하겠습니다.
+fmv,01D.TXT:1000:15,01D.TXT,1000,"Providing, of course, that Doctor Hoffman's experiments ",물론 호프먼 박사의 실험이
+fmv,01D.TXT:1095:16,01D.TXT,1095,prove more successful than some of his others...,예전 실험들보다는 좀 더 성공한다는 전제하에 말이죠...
+fmv,01E.TXT:100:0,01E.TXT,100,The Resistance firebombed an Allotment Center in Sector A-17.,저항군이 A-17 섹터의 배급소에 소이탄 공격을 가했습니다.
+fmv,01E.TXT:180:1,01E.TXT,180,Thousands of innocent Citizens will have no food for weeks.  ,수천 명의 무고한 시민이 몇 주간 식량을 받지 못할 겁니다.
+fmv,01E.TXT:260:2,01E.TXT,260,Firefighters are struggling to put out the blaze.,소방대가 화재 진압에 사투를 벌이고 있습니다.
+fmv,01E.TXT:340:3,01E.TXT,340,There has been no word yet on the number of casualties. ,아직 정확한 사상자 수는 알려지지 않았습니다만.
+fmv,01E.TXT:400:4,01E.TXT,400,Officials speculate that several hundred were killed in the attack.,당국은 이번 공격으로 수백 명이 숨진 것으로 추정합니다.
+fmv,02B.TXT:0:0,02B.TXT,0,"I'm Colonel Ely, and this is my base.","난 일리 대령이고, 여긴 내 기지다."
+fmv,02B.TXT:60:1,02B.TXT,60,"Listen, Captain, I'm gonna level with you.","잘 들어, 대장. 솔직하게 말하지."
+fmv,02B.TXT:120:2,02B.TXT,120,I don't like this arrangement any more than my troops do.,나는 이 상황을 내 부대원들처럼 좋아하지 않는다.
+fmv,02B.TXT:160:3,02B.TXT,160,"They may not look like much, but they're a great team.","그들이 별로 대단해 보이지 않을 수도 있지만, 전장에서 시계처럼 정확하게 굴러가지."
+fmv,02B.TXT:220:4,02B.TXT,220,"And, I won't accept anything that compromises my team.  ","또, 내 팀을 위험하게 만드는 건 어떤 것도 절대 용납하지 않겠다."
+fmv,02B.TXT:280:5,02B.TXT,280,Comprende?,알아들었나?
+fmv,02B.TXT:315:6,02B.TXT,315,You'll be quartered down the hall from here.,자네의 숙소는 이 복도 건너편에 배정될 것이다.
+fmv,02B.TXT:375:7,02B.TXT,375,"It's not like what you're used to, ","확실히 자네가 지내왔던 모든 환경과는 다르겠지만,"
+fmv,02B.TXT:425:8,02B.TXT,425,but we have to make do with whatever we can get.  ,저항군은 손에 들어오는 걸로 어떻게든 버텨야 해.
+fmv,02B.TXT:470:9,02B.TXT,470,"Settle in quickly. We lost Philadelphia last night, ","빨리 적응하는 게 좋을 거야. 우린 어젯밤 WEC에 필라델피아를 잃었고,"
+fmv,02B.TXT:550:10,02B.TXT,550,and the next push is going to be in our Sector.,다음 공세는 우리 구역으로 올 거야.
+fmv,02C.TXT:0:0,02C.TXT,0,"So much for the loving welcome, right, Captain?","참 따뜻한 환영이죠, 대장?"
+fmv,02C.TXT:60:1,02C.TXT,60,They'll come around. They did for me. Most of them did.,곧 마음을 열 겁니다. 저한테도 그랬어요. 대부분은요.
+fmv,02C.TXT:120:2,02C.TXT,120,"I'm, Derrich Andrews, Private in the Resistance.","전 데릭 앤드류스, 저항군 이병입니다."
+fmv,02C.TXT:180:3,02C.TXT,180,Formerly of the WEC's Revenue Assessment Division.,전에는 WEC 세입 평가부에서 일했죠.
+fmv,02C.TXT:240:4,02C.TXT,240,"For obvious reasons, most of the others call me Tax Man.",뻔한 이유로 다들 절 택스맨이라고 부릅니다.
+fmv,02C.TXT:330:5,02C.TXT,330,Let me say it's a pleasure meeting ,대장님 같은 훌륭한 군인을
+fmv,02C.TXT:380:6,02C.TXT,380,"a soldier of your caliber, sir.  ",여기서 만나 뵙게 되어 정말로 영광입니다.
+fmv,02C.TXT:430:7,02C.TXT,430,Welcome aboard.,부대에 오신 걸 환영합니다.
+fmv,02D.TXT:60:0,02D.TXT,60,"I don't know who you are, but I know what you are. ","네가 누군지는 몰라도, 어떤 놈인지는 알아."
+fmv,02D.TXT:120:1,02D.TXT,120,So I'm only gonna say this once.,그러니까 딱 한 번만 말한다.
+fmv,02D.TXT:180:2,02D.TXT,180,You stay clear of me.  ,내 근처에 얼씬도 하지 마.
+fmv,02D.TXT:240:3,02D.TXT,240,I don't want anything to do with Consortium scum like you.,너 같은 컨소시엄 쓰레기와는 엮이고 싶지 않으니까.
+fmv,02E.TXT:60:0,02E.TXT,60,You're in the wrong place for a friendly drink.  ,친하게 한잔할 생각이면 장소를 잘못 골랐어.
+fmv,02E.TXT:120:1,02E.TXT,120,You won't find one here.,넌 여기선 같이 마실 한 명도 못 찾을 거야.
+fmv,02E.TXT:180:2,02E.TXT,180,I'm Cardova. They call me Yo-Yo.  ,난 카르도바. 다들 요요라고 불러.
+fmv,02E.TXT:240:3,02E.TXT,240,You can't. All you need to know about me is ,넌 그렇게 부르지마. 네가 알아야 할 건
+fmv,02E.TXT:300:4,02E.TXT,300,that I don't care if you are in the special forces.,네가 특수부대 출신이든 뭐든 난 신경 안 쓴다는 거야.
+fmv,02E.TXT:360:5,02E.TXT,360,You bleed just like all the rest.,너도 다른 놈들처럼 피를 흘리지.
+fmv,02E.TXT:400:6,02E.TXT,400,I should know... ,내가 잘 알아...
+fmv,02E.TXT:460:7,02E.TXT,460,I've killed enough of your kind to find out.,내가 너 같은 놈들을 충분히 죽여 봤으니까.
+fmv,02F.TXT:0:0,02F.TXT,0,Resistance over in Sector H-37 got hit this morning ,오늘 아침 H-37 구역의 저항군이
+fmv,02F.TXT:60:1,02F.TXT,60,by a full battalion of WEC troopers and Mechs.,WEC 병력 한 대대와 메크들의 공격을 받았다.
+fmv,02F.TXT:120:2,02F.TXT,120,Word has it all the survivors from this morning's raid,오늘 아침 습격에서 살아남은 사람들은 모두
+fmv,02F.TXT:180:3,02F.TXT,180,are being held for interrogation and ... experimentation.,심문과... 실험을 위해 붙잡혀 있다는 정보다.
+fmv,02F.TXT:240:4,02F.TXT,240,Andrews is up for Insertion Reconnaissance.  ,앤드류스가 투입 정찰을 맡는다. 그는 어떻게 해야 할지 잘 알고 있어.
+fmv,02F.TXT:300:5,02F.TXT,300,"The rest of the job falls to you, Captain.  ","나머지는 자네 몫이야, 대장."
+fmv,02F.TXT:360:6,02F.TXT,360,"Once Andrews confirms the coordinates, free the prisoners.  ",앤드류스가 좌표를 확인하는 즉시 포로들을 구출하게.
+fmv,02F.TXT:420:7,02F.TXT,420,"After you've freed the prisoners, ",포로들을 풀어준 뒤에는
+fmv,02F.TXT:480:8,02F.TXT,480,Corporal Reaves will give you the extraction coordinates.  ,리브스 상병이 탈출 좌표를 알려줄 거야.
+fmv,02F.TXT:540:9,02F.TXT,540,Consult your DataLink if you have any further questions.  ,임무 중에 더 궁금한 게 있으면 데이터링크를 확인하게.
+fmv,02F.TXT:580:10,02F.TXT,580,"We're counting on you, Captain. Good luck.","우린 자네만 믿는다, 대장. 행운을 비네."
+fmv,02G.TXT:20:0,02G.TXT,20,"Insertion coordinates verified, Captain.","투입 좌표를 확인했습니다, 대장님."
+fmv,02G.TXT:80:1,02G.TXT,80,You'll be dropping in the middle of maximum security zone. ,대장님은 최고 보안 구역 한가운데로 투입되실 겁니다.
+fmv,02G.TXT:140:2,02G.TXT,140,Presence of ... Presence of enemy troops detected. ,적 병력... (총소리) 적 병력의 존재가 감지됐습니다.
+fmv,02G.TXT:200:3,02G.TXT,200,"Scanners show security grids, but I can't access them.","스캐너가 보안망을 감지 했지만, 제 위치에서는 접속할 수가 없습니다."
+fmv,02G.TXT:260:4,02G.TXT,260,"It's the best I can do, Sir, good luck. Andrews, out.","이게 대장님께 해드릴 수 있는 최선입니다. 행운을 빕니다. 앤드류스, 통신 종료."
+fmv,02H.TXT:30:0,02H.TXT,30,Should I send a thank you note to the Resistance for ,마인드 프로브 연구에 기여를 해준 저항군에
+fmv,02H.TXT:90:1,02H.TXT,90,"their contribution to our work on the mind probe, Doyle?","감사 편지라도 보내야겠나, 도일?"
+fmv,02H.TXT:150:2,02H.TXT,150,"Wait, you're not Doyle. Where's Doyle?","잠깐, 자넨 도일이 아니잖아. 도일은 어디 있지?"
+fmv,02H.TXT:210:3,02H.TXT,210,I'll have his head for allowing you in here to distract me.  ,"자네를 들여보내 날 방해하게 하다니, 그놈 목을 날려 버리겠어."
+fmv,02H.TXT:270:4,02H.TXT,270,"Get out at once! Oh, I see it now.","당장 나가! 아, 이제 알겠군."
+fmv,02H.TXT:330:5,02H.TXT,330,"You're part of the Resistance, aren't you? ","자네 저항군이지, 그렇지?"
+fmv,02H.TXT:390:6,02H.TXT,390,"If you've come for the prisoners, take them.",포로들을 데리러 왔다면 데려가.
+fmv,02H.TXT:450:7,02H.TXT,450,You see they'll be of no use to anyone now.,보다시피 이제 누구에게도 쓸모가 없을 테니까.
+fmv,02H.TXT:510:8,02H.TXT,510,Take them back to your pitiful comrades  ,불쌍한 동료들에게 데려가서
+fmv,02H.TXT:570:9,02H.TXT,570,as a promise of the future from Doctor Gregor Hoffman.,그레고르 호프먼 박사가 약속하는 미래가 어떤지 보여주게. 하하하하하!
+fmv,02I.TXT:40:0,02I.TXT,40,"We're jazzin' now, Tin Man.","신나게 놀아보자고, 양철 나무꾼."
+fmv,02I.TXT:100:1,02I.TXT,100,I've established a link to a jump pad near ,포로 구역 근처 점프 패드로 연결되는
+fmv,02I.TXT:160:2,02I.TXT,160,"the prisoners, but the Consortium is hot on my tail. ","괜찮은 곳을 마련해 두었는데, 컨소시엄 추적자들이 내 꼬리를 바짝 쫓고 있어."
+fmv,02I.TXT:220:3,02I.TXT,220,I've got a real limited set of cross-relays this time.,전력을 오래 쓰리라고 보장 못해. 이번엔 쓸 수 있는 교차 릴레이가 제한되어 있어.
+fmv,02I.TXT:280:4,02I.TXT,280,"Too little, and you aren't leaving. Too much, and you fry.","전력이 너무 약하면 넌 아무데도 못 가고, 너무 세면 네가 구워지겠지."
+fmv,02I.TXT:340:5,02I.TXT,340,Spring the prisoners fast. I'll stay on as long as I can.  ,"빨리 포로들을 풀어. 난 가능한 한 오랫동안 전력망에 머물러 있을게. 위저드, 통신 종료."
+fmv,02J.TXT:0:0,02J.TXT,0,You're not going to shoot me? You must be with Central then.,날 안 쏘는군? 그럼 중앙부에서 왔나 보네.
+fmv,02J.TXT:100:1,02J.TXT,100,"If you're here to rescue me, let's get the hell out of here.",날 구하러 왔다면 당장 여기서 빠져나가자고.
+fmv,02J.TXT:150:2,02J.TXT,150,More guards are bound to show up soon.,곧 경비가 더 몰려올 거야.
+fmv,02J.TXT:200:3,02J.TXT,200,"Oh, by the way, nice idea to use the Silencer suit.","아, 그런데, 사일런서 슈트를 쓴 건 참 좋은 생각이었어."
+fmv,02J.TXT:260:4,02J.TXT,260,You really had me worried...,날 정말로 겁먹게 만들었잖아...
+fmv,02K.TXT:100:0,02K.TXT,100,Today the Resistance was struck a blow as they attempted,오늘 저항군은 큰 타격을 입었습니다.
+fmv,02K.TXT:160:1,02K.TXT,160,to halt the production of vital medecines,스트레버병 확산을 막는 필수 의약품의
+fmv,02K.TXT:220:2,02K.TXT,220,needed to stop an outbreak of Strebor Disease.,생산을 중단시키려 했던 것입니다.
+fmv,02K.TXT:280:3,02K.TXT,280,"Twelve rebels were killed, and damage to the labs was heavy.",반군 열두 명이 사망했고 연구소도 큰 피해를 입었습니다.
+fmv,02K.TXT:340:4,02K.TXT,340,We have been assured that the work has only been slowed.,하지만 작업은 잠시 지연됐을 뿐이라는 발표가 있었습니다.
+fmv,03A.TXT:30:0,03A.TXT,30,"Heard you botched the job, Captain. What happened?","일을 망쳤다던데, 대장. 무슨 일이 있었지?"
+fmv,03A.TXT:90:1,03A.TXT,90,"You get sloppy? Or did it go exactly like you planned, hm?","실수라도 했나? 아니면 원래 계획대로 된 건가, 응?"
+fmv,03C.TXT:0:0,03C.TXT,0,"We haven't been formally introduced, Captain.","정식으로 인사한 적은 없었지, 대장."
+fmv,03C.TXT:60:1,03C.TXT,60,"Though after our first meeting, that's hardly surprising.",첫 만남이 그랬으니 놀랄 일도 아니지만.
+fmv,03C.TXT:130:2,03C.TXT,130,I'm Major Jo Anne Vargas.,난 조 앤 바르가스 소령이다.
+fmv,03C.TXT:180:3,03C.TXT,180,"I don't know how you got past the Doctor and his guards,","어떻게 그 박사와 경비들을 뚫고 왔는지는 모르겠지만,"
+fmv,03C.TXT:240:4,03C.TXT,240,but I hope he's on a slow shuttle to hell right now.,그 인간이 지금쯤 지옥행 느림보 셔틀을 탔으면 좋겠군.
+fmv,03C.TXT:320:5,03C.TXT,320,"Anyway, thanks for getting me out of there.","어쨌든, 거기서 꺼내 줘서 고맙다."
+fmv,03C.TXT:380:6,03C.TXT,380,"And, even if no one else believes you, ","그리고 다른 사람들이 믿지 않더라도,"
+fmv,03C.TXT:440:7,03C.TXT,440,I know that you could not have saved the others.  ,네가 다른 사람들을 구할 수 없었다는 건 알아.
+fmv,03C.TXT:500:8,03C.TXT,500,"To be honest, once Hoffman was done with them,","솔직히, 호프먼이 그들을 다루고 난 뒤에는"
+fmv,03C.TXT:560:9,03C.TXT,560,there wasn't that much left to save anyway.,구해낼 사람이 거의 남아 있지도 않았으니까.
+fmv,03D.TXT:0:0,03D.TXT,0,"Glad to see that you're still in one piece, Tin Man.  ","아직 멀쩡해서 다행이군, 양철 나무꾼."
+fmv,03D.TXT:60:1,03D.TXT,60,"My name's Troy Reaves. Most folks here call me Wizard, ",내 이름은 트로이 리브스야. 여기선 다들 위저드라고 부르지.
+fmv,03D.TXT:120:2,03D.TXT,120,'cause I spend my time out-running Consortium gadget jockeys.,왜냐면 컨소시엄의 전자전 기술자들을 따돌리는 데 시간을 쏟고 있거든.
+fmv,03D.TXT:180:3,03D.TXT,180,I'm what they call an extraction specialist.,난 이른바 탈출 지원 전문가야.
+fmv,03D.TXT:240:4,03D.TXT,240,I'm the one who's responsible for bringing you back...,너를 무사히 데려오는 데에 책임이 있는 사람 중 한 명이지...
+fmv,03D.TXT:300:5,03D.TXT,300,You might say your life rests in my hands. Remember that.,말하자면 너의 목숨이 내 손에 달렸다는 거야. 기억해 둬.
+fmv,03E.TXT:0:0,03E.TXT,0,Hello Captain. ,"안녕하세요, 대장."
+fmv,03E.TXT:60:1,03E.TXT,60,I`m sorry about your last mission.,지난 임무는 정말 유감이에요.
+fmv,03E.TXT:120:2,03E.TXT,120,I`m sure you did everything you could. ,할 수 있는 건 전부 했을 거라고 생각해요.
+fmv,03E.TXT:210:3,03E.TXT,210,Don`t worry about Reaves and Cardova.  You can trust them.,"리브스와 카르도바는 걱정하지 마세요. 대장을 곤란하게 만들지 모르지만, 믿어도 돼요."
+fmv,03F.TXT:0:0,03F.TXT,0,The Resistance lost a lot of good people in that prison.,저항군은 그 감옥에서 훌륭한 동료들을 너무 많이 잃었다.
+fmv,03F.TXT:60:1,03F.TXT,60,You're lucky that Major Vargas' report to Central ,운 좋게도 바르가스 소령이 중앙부에 올린 보고서 덕분에
+fmv,03F.TXT:120:2,03F.TXT,120,cleared you of any complicity in the death of the others.  ,다른 이들의 죽음에 자네 책임은 없다고 인정됐지.
+fmv,03F.TXT:180:3,03F.TXT,180,But that won't change some of the opinions around here.,하지만 그렇다고 여기 사람들의 생각까지 바뀌진 않을 것이라고 생각하네.
+fmv,03F.TXT:240:4,03F.TXT,240,"While Reaves was waiting for you, he went skating their nets.","리브스가 자네를 기다리던 동안, 놈들의 컴퓨터 망으로 들어갔다."
+fmv,03F.TXT:300:5,03F.TXT,300,It seems that one of the WEC's new Mechs is being developed,컴퓨터 망을 보아하니 WEC의 신형 메크 하나가 
+fmv,03F.TXT:380:6,03F.TXT,380,at an industrial complex near here.,여기서 5구역 정도 되는 거리에 있는 근처 산업 단지에서 개발 중이라는군.
+fmv,03F.TXT:440:7,03F.TXT,440,Central would very much like to see the specs for it.,중앙부는 그 기체의 제원을 꼭 손에 넣고 싶어 한다.
+fmv,03F.TXT:510:8,03F.TXT,510,Cardova will handle the Insertion Reconnaissance.,카르도바가 투입 정찰을 맡을 거야.
+fmv,03F.TXT:570:9,03F.TXT,570,"After Reaves has the data, he'll power up the teleport pad.",리브스가 데이터를 받으면 텔레포트 패드를 가동할 거다.
+fmv,03F.TXT:630:10,03F.TXT,630,"I hope you have better luck this time. Dismissed, Captain.","이번엔 운이 좀 따라주길 바라지. 해산하게, 대장."
+fmv,03G.TXT:40:0,03G.TXT,40,"Good news and bad news, Trooper.","좋은 소식과 나쁜 소식이 있어, 병사."
+fmv,03G.TXT:100:1,03G.TXT,100,The good news is that insertion coordinates are confirmed.,좋은 소식은 투입 좌표가 확보됐다는 거고.
+fmv,03G.TXT:160:2,03G.TXT,160,Bad news is that there's more security than I've ever seen.,나쁜 소식은 경비가 철통같다는 거야. 지금까지 본 산업 단지 중에 이 정도로 삼엄한 곳은 없었어.
+fmv,03G.TXT:220:3,03G.TXT,220,"Almost smells like a set up. Anyway, it's up to you now.","아무래도 함정 냄새가 나는데. 어쨌든, 이제 네 몫이야."
+fmv,03G.TXT:280:4,03G.TXT,280,Let's see if you can pull this one off. ,이번에도 해낼 수 있는지 보자고.
+fmv,03G.TXT:340:5,03G.TXT,340,"Cardova, out.","카르도바, 통신 종료."
+fmv,03H.TXT:60:0,03H.TXT,60,What took you so long? I was getting tired of waiting on you.,왜 이렇게 늦었어? 기다리다 지칠 뻔했잖아.
+fmv,03H.TXT:120:1,03H.TXT,120,Receiving the file now.,지금 파일 받는 중이야.
+fmv,03H.TXT:180:2,03H.TXT,180,"Wait, I'm losing signal strength! ","잠깐, 신호가 약해지고 있어!"
+fmv,03H.TXT:240:3,03H.TXT,240,All right! Switching filters to patch in an amplifier...,전력망에 흐름을 공급해야 돼. 좋아! 필터를 바꿔 증폭기를 물리고...
+fmv,03H.TXT:320:4,03H.TXT,320,And... that's it!,그리고... 됐다!
+fmv,03H.TXT:370:5,03H.TXT,370,File transfer complete.,파일 전송 완료.
+fmv,03H.TXT:420:6,03H.TXT,420,"You might have a future in this business after all, Tin Man.","이 바닥에서 제법 미래가 있겠는데, 양철 나무꾼."
+fmv,03H.TXT:480:7,03H.TXT,480,"I don't know what that was, but you'd better get out of there.  ",방금 뭐였는지는 모르겠지만 거기서 빨리 빠져나와.
+fmv,03H.TXT:540:8,03H.TXT,540,Could mean that the sniffers have locked on to your position.,추적자들이 네 위치를 잡은 것일 수도 있어.
+fmv,03H.TXT:600:9,03H.TXT,600,So hot foot it to the jump pad... ,그러니 점프 패드까지 냅다 뛰어...
+fmv,03H.TXT:640:10,03H.TXT,640,"on level 1. If you don't get there fast, you're a pedestrian.","1층에 있어. 늦으면 두 발로 걸어 나와야 할걸. 위저드, 통신 종료."
+fmv,03I.TXT:40:0,03I.TXT,40,"What's going on, Tin Man? Where's the file?  ","무슨 일이야, 양철 나무꾼? 파일은 어디 있어?"
+fmv,03I.TXT:100:1,03I.TXT,100,"No clue what happened, but without the files, we're history.","무슨 일이 있었는지는 모르겠지만, 파일이 없으면 우린 끝장이야."
+fmv,03I.TXT:160:2,03I.TXT,160,"Just like you. No data, no extraction, Tin Man. Wizard, out.","네가 돌아갈 방법도 마찬가지지. 데이터가 없으면 탈출도 없어. 양철 나무꾼. 위저드, 통신 종료."
+fmv,03J.TXT:100:0,03J.TXT,100,"In a press release issued from the WEC information bureau,","WEC 정보국이 발표한 보도 자료에 따르면,"
+fmv,03J.TXT:160:1,03J.TXT,160,the Consortium is proud that the Senate unanimously voted,컨소시엄은 상원이 만장일치로
+fmv,03J.TXT:220:2,03J.TXT,220,in favor of Chairman Draygan's Zero Tolerance policy.,드레이건 의장의 무관용 정책을 지지한 것을 자랑스럽게 생각합니다.
+fmv,03J.TXT:300:3,03J.TXT,300,"Give up, rebels, there's nowhere to hide now.  ","포기해라, 반군. 이제 숨을 곳은 없다."
+fmv,03J.TXT:350:4,03J.TXT,350,"Back to you, Trina...","트리나, 다시 당신께 넘기죠..."
+fmv,04A.TXT:100:0,04A.TXT,100,"Upon analyzing the reports on your unit's last mission,","지난 임무에 대한 부대 보고서를 분석한 결과,"
+fmv,04A.TXT:160:1,04A.TXT,160,Central believes that it was more difficult than it should have been.,중앙부는 예상보다 훨씬 힘든 임무였다고 판단했다.
+fmv,04A.TXT:240:2,04A.TXT,240,While it is possible that your attack just happened,자네의 공격 시점이 우연히
+fmv,04A.TXT:290:3,04A.TXT,290,to coincide with a random Consortium security upgrade.,컨소시엄의 보안 강화와 겹쳤을 가능성도 있다.
+fmv,04A.TXT:340:4,04A.TXT,340,It's also possible that information was leaked to the enemy.,그리고 우리 임무의 정보가 적에게 유출됐을 가능성도 있지.
+fmv,04A.TXT:400:5,04A.TXT,400,"Until we can determine exactly what happened, stay alert",정확한 원인을 밝혀낼 때까지 경계를 늦추지 말고
+fmv,04A.TXT:460:6,04A.TXT,460,and notify Central of anything out of the ordinary. ,조금이라도 이상한 점이 있으면 중앙부에 보고하게.
+fmv,04A.TXT:520:7,04A.TXT,520,"Maxis, out.","맥시스, 통신 종료."
+fmv,04B.TXT:20:0,04B.TXT,20,"Welcome back, Captain.","돌아온 걸 환영한다, 대장."
+fmv,04B.TXT:70:1,04B.TXT,70,Heard you ran into a bit of trouble on your last mission.,지난 임무에서 꽤 애를 먹었다고 들었어.
+fmv,04B.TXT:130:2,04B.TXT,130,Don't worry ... happens to the best of us.,걱정 마... 누구에게나 한 번쯤 있는 일이니까.
+fmv,04B.TXT:190:3,04B.TXT,190,"By the way, looks like I'll be sticking around for a while.",그나저나 나도 한동안 여기 있게 될 것 같군.
+fmv,04B.TXT:250:4,04B.TXT,250,Central has assigned me to this unit for,중앙부가 나를 이 부대에 배속했거든.
+fmv,04B.TXT:310:5,04B.TXT,310,unspecified duty of unspecified duration.,임무도 기간도 정하지 않은 채로.
+fmv,04B.TXT:400:6,04B.TXT,400,Sounds like administrative work to me.,딱 봐도 행정 업무 같네.
+fmv,04B.TXT:460:7,04B.TXT,460,"Oh well, beats the Consortiums hospitality.","뭐, 그래도 컨소시엄의 환대보다는 낫지."
+fmv,04B.TXT:520:8,04B.TXT,520,More opportunity for advancement than what ,게다가 호프먼 박사가 날 위해 준비했던 것보다
+fmv,04B.TXT:570:9,04B.TXT,570,"Doctor Hoffman had planned for me, as well.",승진 기회도 훨씬 많고요.
+fmv,04C.TXT:0:0,04C.TXT,0,Hello Captain. ,"안녕하세요, 대장."
+fmv,04C.TXT:50:1,04C.TXT,50,When I really was a Tax Man I spent most of my life ,제가 세금징수원이던 시절엔 대부분의 시간을
+fmv,04C.TXT:110:2,04C.TXT,110,hearing that the Consortium represented the greater good. ,컨소시엄이 더 큰 선을 대표한다는 말을 들으며 살았습니다.
+fmv,04C.TXT:170:3,04C.TXT,170,"Now here I am, stuck in the same unit with Shannon Brooks,",그런데 지금은 섀넌 브룩스와 같은 부대에 있네요.
+fmv,04C.TXT:230:4,04C.TXT,230,Resistance Sergeant Extraordinaire. ,저항군의 잘나신 하사님 말입니다.
+fmv,04C.TXT:340:5,04C.TXT,340,She gave me this rabbit's foot my first day of training.,그분이 훈련 첫날에 이 토끼발 부적을 주시더군요.
+fmv,04C.TXT:400:6,04C.TXT,400,Said I could use all the help I could get.,저한텐 도움이라면 뭐든 필요할 거라면서요.
+fmv,04C.TXT:460:7,04C.TXT,460,She's as bad as anyone in the Revenue Assessment Division.,그 하사님은 세입 평가부 사람들 못지않게 독해요.
+fmv,04C.TXT:520:8,04C.TXT,520,"I've fought with her for a year now, but she still treats me ",벌써 일 년이나 함께 싸웠는데도 아직 절
+fmv,04C.TXT:580:9,04C.TXT,580,"like a Consortium slug. I could almost blame her, too.",컨소시엄 졸개로 보죠. 이해 못 할 일도 아니지만요.
+fmv,04C.TXT:700:10,04C.TXT,700,I heard she lost most of her family when the Consortium ,컨소시엄이 WEC에서 독립을 선언한 페트라를
+fmv,04C.TXT:760:11,04C.TXT,760,flattened Petra for declaring independence from the WEC.,초토화했을 때 가족 대부분을 잃었다더군요.
+fmv,04D.TXT:70:0,04D.TXT,70,What's a nice Consortium soldier doing in a place like this?,이런 데서 착한 컨소시엄 병사가 웬일이실까?
+fmv,04D.TXT:130:1,04D.TXT,130,"I don't know whether to salute you, ",경례를 해야 할지
+fmv,04D.TXT:190:2,04D.TXT,190,or shoot you.,쏴 버려야 할지 모르겠네.
+fmv,04D.TXT:250:3,04D.TXT,250,I grew up in the Resistance. I've watched better people,난 저항군에서 자랐어. 너보다 훨씬 나은 사람들이
+fmv,04D.TXT:310:4,04D.TXT,310,die for a better cause than the one you blindly follow.  ,네가 맹목적으로 따르던 것보다 훨씬 나은 대의를 위해 죽는 걸 봤지.
+fmv,04D.TXT:370:5,04D.TXT,370,"Or is that followed?  Hard to tell, isn't it? ","아니, 지금도 따르는 건가? 헷갈리네, 그렇지?"
+fmv,04D.TXT:430:6,04D.TXT,430,"But I'll find out soon enough, trust me.","뭐, 곧 알게 되겠지. 두고 봐."
+fmv,04D.TXT:490:7,04D.TXT,490,"And just remember, to me ",그리고 이것만은 기억해.
+fmv,04D.TXT:550:8,04D.TXT,550,the only good trooper is a dead trooper. ,내겐 죽은 WEC 병사만이 좋은 병사야.
+fmv,04D.TXT:600:9,04D.TXT,600,"You slip up just once and, I'll see you're a good trooper.",한 번만 실수해 봐. 내가 '좋은 병사'로 만들어 주지.
+fmv,04D.TXT:660:10,04D.TXT,660,Now get outta my sight and let me drink in peace.,이제 내 눈앞에서 꺼져. 조용히 술 좀 마시게.
+fmv,04E.TXT:0:0,04E.TXT,0,"Good work on that last mission, Captain.","지난 임무를 잘해냈다, 대장."
+fmv,04E.TXT:60:1,04E.TXT,60,"Maybe General Maxis was right about you, after all.",맥시스 장군이 자네를 믿은 게 맞았나 보군.
+fmv,04E.TXT:120:2,04E.TXT,120,Here's the latest situation.,현재 상황을 설명하지.
+fmv,04E.TXT:180:3,04E.TXT,180,The WEC has several sympathetic cities locked down tight.,WEC가 저항군에 우호적인 여러 도시를 완전히 봉쇄했다.
+fmv,04E.TXT:240:4,04E.TXT,240,Starving the civilians along with the rebels.,반군과 함께 민간인들까지 굶겨 죽이고 있어.
+fmv,04E.TXT:300:5,04E.TXT,300,Thousands in Geneva will starve if our shipment is blocked. ,우리가 다음 식량 수송을 성공하지 못하면 제네바에서 수천 명이 굶어 죽는다.
+fmv,04E.TXT:360:6,04E.TXT,360,The public thinks we're shipping in weapons. Newscasters!,또 대중들은 아직도 우리가 무기를 나른다고 생각하고 있어.
+fmv,04E.TXT:420:7,04E.TXT,420,They blindly report whatever the government tells them.,망할 언론들 같으니라고. 정부가 시키는 말이면 생각도 없이 그대로 떠들어 대지.
+fmv,04E.TXT:480:8,04E.TXT,480,We need to get the food past the WEC blockade.,우리가 식량을 WEC 봉쇄선 너머로 보내야 한다.
+fmv,04E.TXT:560:9,04E.TXT,560,You are to sabotage one of their monitoring stations.,자네는 놈들의 감시 기지 하나를 무력화하게.
+fmv,04E.TXT:620:10,04E.TXT,620,Andrews will be your Insertion Reconnaissance man.,앤드류스가 한 번 더 투입 정찰을 맡는다.
+fmv,04E.TXT:680:11,04E.TXT,680,"Once you're inside, locate and destroy the central ","안으로 들어가면, 중앙 통신 안테나를 찾아 파괴하게."
+fmv,04E.TXT:740:12,04E.TXT,740,communications array before our convoy starts to rollin`.,우리 수송대가 출발하기 전에 말이야.
+fmv,04E.TXT:800:13,04E.TXT,800,Consult your DataLink to locate the receiving array.,수신 안테나의 위치는 데이터링크에서 확인하게.
+fmv,04E.TXT:860:14,04E.TXT,860,"Place the Blast PAC, then Reaves will give you coordinates.  ","폭파 팩을 설치하면, 리브스가 탈출 좌표를 알려줄 거다."
+fmv,04E.TXT:920:15,04E.TXT,920,Dismissed. ,해산.
+fmv,04F.TXT:50:0,04F.TXT,50,"Proceeding as planned, Captain. When the screen goes down,","계획대로 진행 중입니다, 대장. 차폐막이 내려가면"
+fmv,04F.TXT:110:1,04F.TXT,110,security will be alerted to your presence. You'll only have,보안팀이 대장님의 침입을 알아챌 겁니다. 폭약을 설치할 시간은
+fmv,04F.TXT:170:2,04F.TXT,170,a few minutes to load the explosives. I hope you run fast.,몇 분뿐입니다. 발이 빠르길 바라죠.
+fmv,04F.TXT:230:3,04F.TXT,230,Okay.,좋습니다.
+fmv,04F.TXT:290:4,04F.TXT,290,"Down to the last wire, Captain. Get set ...","이제 마지막 단계입니다, 대장. 준비하..."
+fmv,04F.TXT:350:5,04F.TXT,350,Troopers!,병사들이야!
+fmv,04F.TXT:410:6,04F.TXT,410,Troopers everywhere! We've been set up. There's no way,사방이 병사들이에요! 이건 함정이었어요.
+fmv,04F.TXT:470:7,04F.TXT,470,"I'm gonna be able to make it out of here, Captain! ","전 여기서 빠져나갈 방법이 없어요, 대장!"
+fmv,04F.TXT:530:8,04F.TXT,530,I'm taking the screen out now ...,지금 차폐막을 내릴게요...
+fmv,04G.TXT:60:0,04G.TXT,60,Things haven't been this hot since that mission in Madrid!  ,고전압 장치가 이렇게 화끈한 건 마드리드 작전 이후 처음인데!
+fmv,04G.TXT:120:1,04G.TXT,120,"Get to the nearest jump pad, Tin Man! I'm doing what I can...  ","가장 가까운 점프 패드로 가, 양철 나무꾼! 나도 최대한 해볼게..."
+fmv,04G.TXT:180:2,04G.TXT,180,I've got multiple sniffers snapping at my heels! Wait!  ,여러 명의 추적자들이 내 뒤를 물고 늘어지고 있어! 잠깐!
+fmv,04G.TXT:240:3,04G.TXT,240,"Oh no... Damn it...Come on baby, come on baby...","안 돼... 제기랄... 제발, 제발..."
+fmv,04G.TXT:300:4,04G.TXT,300,That was too close!,아슬아슬했군!
+fmv,04G.TXT:360:5,04G.TXT,360,I backfed their com signals into their power grid.,놈들의 통신 신호를 전력망으로 역송시켰어.
+fmv,04G.TXT:420:6,04G.TXT,420,Should send `em enough static for our relays to hold.,전력망이 우리가 보낸 놈들을 충분히 지탱해주길 빌어야지.
+fmv,04G.TXT:480:7,04G.TXT,480,"Put your thrusters in it, you're on a sinking ship!",죽어라 뛰어. 양철 나무꾼! 지금 가라앉는 배에 뛰어 들었다고.
+fmv,04G.TXT:540:8,04G.TXT,540,Get to the pad on level 4 fast! I'm trying to outrun,4층 패드로 빨리 가!
+fmv,04G.TXT:600:9,04G.TXT,600,"the entire Consortium gadget brigade. Wizard, out!","난 지금 컨소시엄 기술부대 전체를 따돌리는 중이야. 위저드, 통신 종료!"
+fmv,04H.TXT:100:0,04H.TXT,100,Chairman Draygan raised the reward for children who,드레이건 의장은 국가에 반하는 범죄를 저지른 부모를
+fmv,04H.TXT:160:1,04H.TXT,160,turn their parents in for crimes against the state.,신고하는 어린이에게 지급하는 포상금을 인상했습니다.
+fmv,04H.TXT:220:2,04H.TXT,220,"The bounty rate jumped from 100 to 150 credits,","포상금은 100크레딧에서 150크레딧으로 올랐으며,"
+fmv,04H.TXT:280:3,04H.TXT,280,and additional gifts for other family members turned in.,다른 가족까지 신고하면 추가 포상도 지급됩니다.
+fmv,04H.TXT:340:4,04H.TXT,340,Many Senators feel the measure is an excessive expense.,많은 의원들은 이 조치가 지나친 지출이라고 보고 있습니다.
+fmv,04H.TXT:400:5,04H.TXT,400,The Chairman stated that it is cheaper to ferret out ,의장은 범죄가 일어나기 전에 범죄자를 색출하는 편이
+fmv,04H.TXT:460:6,04H.TXT,460,"criminals before they commit crimes. Way to go, Mr. Chairman!","더 저렴하다고 밝혔습니다. 참 잘하셨습니다, 의장님!"
+fmv,05A.TXT:20:0,05A.TXT,20,"Welcome back, Captain. I thought we'd lost you on that one.","돌아왔군, 대장. 이번엔 자넬 잃은 줄 알았다."
+fmv,05A.TXT:80:1,05A.TXT,80,"I'm glad to see that we didn't. Thanks to you, the WEC ","무사해서 다행이야. 감사하네,"
+fmv,05A.TXT:140:2,05A.TXT,140,monitoring station should stay inoperative for several weeks.,자네 덕분에 WEC 감시 기지는 몇 주 동안 가동하지 못할 거다.
+fmv,05A.TXT:200:3,05A.TXT,200,"Plenty of time for us to get food into the people of Geneva,",제네바 시민들에게 식량을 들여보내고
+fmv,05A.TXT:260:4,05A.TXT,260,and other Resistance cities like it worldwide. Good job.,세계 곳곳의 다른 저항 도시에도 보낼 시간은 충분해. 잘했어.
+fmv,05A.TXT:350:5,05A.TXT,350,"I know there was nothing you could have done to save Andrews, ","앤드류스를 구할 방법이 없었다는 건 안다, 대장."
+fmv,05A.TXT:410:6,05A.TXT,410,"Captain, but the others... They may be less understanding.",하지만 다른 사람들은... 이해해 주지 않을 수도 있어.
+fmv,05B.TXT:0:0,05B.TXT,0,"So you couldn't take the heat, could you, Captain?","결국 겁먹고 빠져나온 거군, 대장?"
+fmv,05B.TXT:60:1,05B.TXT,60,You decided to pull out before the mission was complete!,임무가 끝나기도 전에 철수해 버렸어!
+fmv,05B.TXT:120:2,05B.TXT,120,"Because of your lack of resolve, Andrews died in vain!",끝까지 밀어붙이지 못한 탓에 앤드류스가 헛되이 죽었다!
+fmv,05B.TXT:180:3,05B.TXT,180,All of this because you took your tail between your legs!,전부 자네가 꼬리를 말고 도망친 탓이야!
+fmv,05B.TXT:240:4,05B.TXT,240,"Let me make sure you understand me this time, soldier.","이번엔 확실히 알아듣게 말해 두지, 병사."
+fmv,05B.TXT:300:5,05B.TXT,300,"If you disobey one of my orders again, I'll make sure,","또 내 명령을 어기면,"
+fmv,05B.TXT:360:6,05B.TXT,360,I'll make damn sure that you're transferred!  ,기필코 자네를 전출시켜 버리겠다!
+fmv,05B.TXT:420:7,05B.TXT,420,Do I make myself clear? Now get out of my sight!,알아들었나? 이제 내 눈앞에서 꺼져!
+fmv,05C.TXT:70:0,05C.TXT,70,You know what I'm always going to remember about Andrews?,내가 앤드류스를 생각할 때 늘 떠오르는 게 뭔지 알아?
+fmv,05C.TXT:130:1,05C.TXT,130,"Once I took some shrapnel, couldn't walk.",한 번은 파편을 맞아서 걸을 수가 없었어.
+fmv,05C.TXT:190:2,05C.TXT,190,"I kept tellin' him to leave me, but he wouldn't.",나를 버리고 가라고 계속 말했는데도 그 녀석은 안 갔지.
+fmv,05C.TXT:250:3,05C.TXT,250,You know he dragged me all the way to the jump pad?,날 점프 패드까지 끌고 갔다니까?
+fmv,05C.TXT:330:4,05C.TXT,330,Wizard pulled us out two seconds before that place was slag.,위저드가 우릴 빼낸 건 그곳이 녹아내리기 딱 2초 전이었어.
+fmv,05C.TXT:450:5,05C.TXT,450,"The Tax Man's heart was in the right place, that's for sure.",택스맨의 마음가짐은 옳았어. 그건 확실해.
+fmv,05C.TXT:570:6,05C.TXT,570,"If I find out that you had anything to do with his death, ","네가 그 녀석의 죽음에 조금이라도 관련됐다는 걸 알게 되면,"
+fmv,05C.TXT:740:7,05C.TXT,740,I'm gonna hurt you real bad...,정말 죽도록 패 줄 거야...
+fmv,05C.TXT:910:8,05C.TXT,910,That`s a fact.,빈말 아니야.
+fmv,05D.TXT:20:0,05D.TXT,20,The Resistance can't afford many more allies like you.,저항군은 너 같은 동료를 더 감당할 여유가 없어.
+fmv,05D.TXT:80:1,05D.TXT,80,I'm watching you.  And I'm waiting. ,난 널 지켜보고 있어. 그리고 기다리고 있지.
+fmv,05D.TXT:140:2,05D.TXT,140,I can be real patient when I have to be.,필요하다면 아주 오래 기다릴 수도 있어.
+fmv,05D.TXT:220:3,05D.TXT,220,I'll wait extra long just to catch you selling us out.,네가 우릴 팔아넘기는 현장을 잡기 위해서라면 얼마든지 기다릴 수 있어.
+fmv,05D.TXT:270:4,05D.TXT,270,That's a promise...,명심하라고!
+fmv,05E.TXT:30:0,05E.TXT,30,General Maxis assures me that you're the one for this job.,맥시스 장군은 이번 일에 자네가 적임자라고 확신하고 있다.
+fmv,05E.TXT:90:1,05E.TXT,90,Our recent troubles have prompted us to keep this one secret.  ,최근 문제들 때문에 맥시스 장군과 나는 이 임무를 극비로 진행하기로 했지.
+fmv,05E.TXT:150:2,05E.TXT,150,It's a solo job. Only you will know the true objectives.  ,이건 단독 임무다. 임무의 진짜 목표는 자네만 안다.
+fmv,05E.TXT:260:3,05E.TXT,260,We've learned about a new WEC encryption chip called Cypher.,WEC가 사이퍼라는 새 암호화 칩을 개발했다는 정보를 얻었다.
+fmv,05E.TXT:320:4,05E.TXT,320,"All our attempts, to decipher communiques encoded ",이 칩으로 암호화된 통신문을 해독하려는
+fmv,05E.TXT:380:5,05E.TXT,380,by this chip have met with failure.,우리의 모든 시도는 실패했다.
+fmv,05E.TXT:430:6,05E.TXT,430,"However, Intelligence has located the scientific institute",하지만 정보부가 이 칩을 제조하는
+fmv,05E.TXT:490:7,05E.TXT,490,where the WEC manufacture these chips.,WEC 과학 연구소의 위치를 찾아냈다.
+fmv,05E.TXT:550:8,05E.TXT,550,An operative will give you an access card to gain entry.,현지 요원이 제조 구역에 갈 수 있는 출입 카드를 건네줄 거다.
+fmv,05E.TXT:620:9,05E.TXT,620,You are to locate the plans for the Cypher chip ,사이퍼 칩의 설계도를 찾아
+fmv,05E.TXT:680:10,05E.TXT,680,and upload them to Corporal Reaves... ,리브스 상병에게 전송하게.
+fmv,05E.TXT:740:11,05E.TXT,740,I shall be standing over to keep his curiosity at bay.,리브스가 쓸데없이 캐묻지 못하게 내가 옆에서 지켜보겠다.
+fmv,05E.TXT:800:12,05E.TXT,800,"Once we have the plans, we will set up an extraction point.",설계도를 확보하면 탈출 지점을 마련하겠다.
+fmv,05E.TXT:860:13,05E.TXT,860,"If you have any further questions, consult your DataLink.",항상 그랬듯이 더 궁금한 게 있으면 데이터링크를 확인하게.
+fmv,05E.TXT:920:14,05E.TXT,920,Dismissed.,"이상, 해산."
+fmv,05F.TXT:30:0,05F.TXT,30,You again! Do you know what I had to do to get this card?  ,또 당신이군! 이 카드 하나 구하려고 얼마나 고생했는지 알아?
+fmv,05F.TXT:90:1,05F.TXT,90,"Here, take it! Take it!  ","여기, 가져가! 가져가!"
+fmv,05F.TXT:150:2,05F.TXT,150,"Get it away from me! Whatever you do, don't lose it.",내 눈앞에서 치워! 무슨 일이 있어도 잃어버리지 마.
+fmv,05F.TXT:210:3,05F.TXT,210,I absolutely refuse to get you another.,다시는 절대로 새 카드를 구해 주지 않을 거니까.
+fmv,05F.TXT:270:4,05F.TXT,270,I don't care what Maxis says. ,맥시스가 뭐라 하든 상관없이.
+fmv,05F.TXT:330:5,05F.TXT,330,Why am I doing this? I'm just a scientist.  ,대체 내가 왜 이런 일을 하지? 난 그냥 과학자인데.
+fmv,05F.TXT:390:6,05F.TXT,390,This is going to kill me! They won't even have to shoot me.,이러다 내가 죽겠어! 놈들이 쏠 필요도 없겠군.
+fmv,05F.TXT:450:7,05F.TXT,450,I'll have a heart attack. I'm starting to feel faint already.,심장마비가 먼저 올 거야. 벌써 현기증이 난다고.
+fmv,05F.TXT:510:8,05F.TXT,510,"Go on, get out of here, before someone sees us here together!",어서 가. 어서 가! 어서 가라고! 누가 우리 둘이 같이 있는 걸 보기 전에!
+fmv,05G.TXT:60:0,05G.TXT,60,"Standing by to receive your data, Tin Man.","데이터 수신 대기 중이야, 양철 나무꾼. 제 뒤에 딱 붙어서 지켜보실 필요는 없습니다."
+fmv,05G.TXT:120:1,05G.TXT,120,Signal located.  I do know how to do my job.,신호 찾았다. 저도 제 일 정도는 할 줄 안다고요.
+fmv,05G.TXT:180:2,05G.TXT,180,Transmission beginning...  I'll bet Yo-Yo is behind this.,전송 시작... 분명 요요가 뒤에서 뭔가 꾸민 거야.
+fmv,05G.TXT:240:3,05G.TXT,240,Because I confused the coordinates during his last mission ,지난 임무 때 내가 좌표를 헷갈려서
+fmv,05G.TXT:300:4,05G.TXT,300,and dumped him in the waste reclamation tank... ,그 녀석을 폐기물 재처리 탱크에 떨어뜨렸거든...
+fmv,05G.TXT:360:5,05G.TXT,360,"Confirming partial data receipt... Data received, Colonel.","일부 데이터 수신 확인... 받았습니다, 대령님. 데이터 받았습니다."
+fmv,05G.TXT:420:6,05G.TXT,420,"There, are you happy now? All right, all right!","됐습니다, 이제 만족하십니까? 좋습니다. 좋습니다."
+fmv,05G.TXT:480:7,05G.TXT,480,Confirmed your location. Commencing cross-linking on my mark.  ,위치 확인. 양철 나무꾼. 내 신호에 맞춰 교차 연결 시작.
+fmv,05G.TXT:540:8,05G.TXT,540,Mark. Teleport pad commandeered.,지금. 텔레포트 패드 장악 완료.
+fmv,05G.TXT:600:9,05G.TXT,600,"Send to Tin Man, access to the nearest teleport pad ",양철 나무꾼에게 가장 가까운 텔레포트 패드의 접근 권한을 보냅니다.
+fmv,05G.TXT:660:10,05G.TXT,660,for immediate extraction. ,바로 탈출할 수 있게.
+fmv,05G.TXT:720:11,05G.TXT,720,"Wizard, out.","세상에, 위저드, 통신 종료."
+fmv,05H.TXT:100:0,05H.TXT,100,More good news concerning the economy.,경제에 관한 좋은 소식이 또 있습니다.
+fmv,05H.TXT:160:1,05H.TXT,160,The Revenue Assessment Division announced that the world GNP ,세입 평가부는 세계 GNP가
+fmv,05H.TXT:220:2,05H.TXT,220,has grown by 74% this year. Though the average Citizen ,올해 74% 성장했다고 발표했습니다. 그러나 시민들은
+fmv,05H.TXT:280:3,05H.TXT,280,cannot expect to receive dividends for years to come due to ,앞으로 몇 년은 배당을 기대하기 어려울 전망입니다.
+fmv,05H.TXT:340:4,05H.TXT,340,"increased military commitment against the Resistance, ","저항군에 대한 군사 투입이 늘어난 탓이지만,"
+fmv,05H.TXT:400:5,05H.TXT,400,this upswing in the economy will help offset the new taxes ,이번 경기 호조는 의회에서 논의 중인 새 세금의
+fmv,05H.TXT:460:6,05H.TXT,460,"being debated in Congress. Remember, you're not a Citizen ",부담을 덜어 줄 겁니다. 기억하십시오.
+fmv,05H.TXT:520:7,05H.TXT,520,"of the World Economic Consortium, you're a stock holder!",여러분은 세계 경제 컨소시엄의 시민이 아니라 주주입니다!
+fmv,06A.TXT:100:0,06A.TXT,100,The Consortium was tipped off about the raid on the center.,컨소시엄 부대들은 통신 센터 습격 정보를 미리 알고 있었다. 대장.
+fmv,06A.TXT:160:1,06A.TXT,160,"Our sensors detected a brief burst of electronic activity,","우리 센서가 잠깐 강한 전자 활동을 포착했는데,"
+fmv,06A.TXT:230:2,06A.TXT,230,"now determined to be a high-speed encrypted message,","고속 암호화 메시지였던 것으로 확인됐고,"
+fmv,06A.TXT:290:3,06A.TXT,290,only minutes before your insertion into the area.,자네가 투입되기 불과 몇 분 전에 전송됐더군.
+fmv,06A.TXT:350:4,06A.TXT,350,The message was so short that we couldn't get a fix on it.,불행하게도 메시지가 너무 짧아 발신 위치를 특정하지 못했다. 수신 위치마저도.
+fmv,06A.TXT:430:5,06A.TXT,430,We are getting much closer to breaking the Cypher chip.,사이퍼 칩 해독에 훨씬 가까워지고 있다. 대장.
+fmv,06A.TXT:490:6,06A.TXT,490,Our one advantage in doing so relies on our ability to ,우리의 유일한 우위는 놈들이
+fmv,06A.TXT:550:7,06A.TXT,550,keep them from learning that we can decipher their messages. ,우리가 메시지를 해독할 수 있다는 걸 최대한 모르게 하는 데 있다.
+fmv,06A.TXT:630:8,06A.TXT,630,It is imperative that you discover the identity ,자네가 컨소시엄 첩자의 정체를 밝혀내는 것이
+fmv,06A.TXT:690:9,06A.TXT,690,"of the Consortium mole. Maxis, out.","무엇보다 중요하다는 것이기도 하지. 맥시스, 통신 종료."
+fmv,06B.TXT:80:0,06B.TXT,80,I heard about what happened to the communications center. ,통신 센터에서 있었던 일을 들었어. 대장.
+fmv,06B.TXT:140:1,06B.TXT,140,I'm sorry.,유감이네.
+fmv,06B.TXT:200:2,06B.TXT,200,It's really hard to lose good people...,좋은 사람을 잃는 건 정말 힘든 일이지...
+fmv,06B.TXT:310:3,06B.TXT,310,"There`s talk that it was a set up, ","함정이었다는 말이 돌고 있지만,"
+fmv,06B.TXT:370:4,06B.TXT,370,but nobody seems to be considering the possibility that,아무도 이런 가능성은 생각하지 않는 것 같아.
+fmv,06B.TXT:430:5,06B.TXT,430,maybe the leak isn't here at the base.,정보 유출원이 이 기지 안에 있는 게 아니라는 거지.
+fmv,06B.TXT:490:6,06B.TXT,490,What if the Consortium has a mole deep inside Central?,컨소시엄 첩자가 중앙부 깊숙이 숨어 있다면?
+fmv,06B.TXT:550:7,06B.TXT,550,Where would we be then?,그럼 우린 어떻게 되는 거지?
+fmv,06D.TXT:0:0,06D.TXT,0,"You know, the more I think about it, Tin Man,","생각하면 할수록 말이야, 양철 나무꾼,"
+fmv,06D.TXT:60:1,06D.TXT,60,the more I've got to wonder why all the secrecy on that last mission.,지난 임무를 왜 그렇게까지 숨겼는지 모르겠어.
+fmv,06D.TXT:120:2,06D.TXT,120,Why did the Colonel come in and give me such grief?,왜 대령이 직접 와서 나한테 그렇게 잔소리를 퍼부은 거야?
+fmv,06D.TXT:180:3,06D.TXT,180,Usually it's the Sergeant looking over my shoulder.  ,보통은 하사가 내 뒤에서 감시하거든.
+fmv,06D.TXT:240:4,06D.TXT,240,But at least she lets me do my work my way...  ,그래도 하사는 내가 내 방식대로 일하게는 해 줘...
+fmv,06D.TXT:300:5,06D.TXT,300,Makes you wonder who you can trust.,대체 누굴 믿어야 할지 모르겠군. 안 그래?
+fmv,06E.TXT:0:0,06E.TXT,0,"The WEC is stockpiling large amounts of nerve gas, with","WEC가 대량의 신경 가스를 비축하고 있는데,"
+fmv,06E.TXT:60:1,06E.TXT,60,which they intend to eradicate the Resistance in our Sector.  ,우리 구역의 저항군을 쓸어버리는 데 쓸 작정이지.
+fmv,06E.TXT:120:2,06E.TXT,120,Thousands of innocent Civilians will die as well.,그 과정에서 무고한 민간인 수천 명도 죽을 거다.
+fmv,06E.TXT:200:3,06E.TXT,200,"According to the analysis of the data from the last missions,","지난 몇몇 임무에서 얻은 데이터들을 분석한 결과에 따르면,"
+fmv,06E.TXT:260:4,06E.TXT,260,Senator Snell knows the location of this stockpile.  ,스넬 의원이 우리가 찾으려는 비축고의 정보를 알고 있다.
+fmv,06E.TXT:320:5,06E.TXT,320,"It's up to you to escort the Senator out of that nice, ",자네의 임무는 의원을 그가 숨어 있는 멋지고
+fmv,06E.TXT:380:6,06E.TXT,380,"safe, government complex he's holed up in, and",안전한 정부 시설에서 데리고 나와
+fmv,06E.TXT:440:7,06E.TXT,440,bring him to the high-tech comforts that we have to offer.,중앙부가 제공하는 최첨단 안락함을 맛보게 하는 거다.
+fmv,06E.TXT:500:8,06E.TXT,500,Brooks will handle the Insertion Reconnaissance on this one.,이번 투입 정찰은 브룩스가 맡는다.
+fmv,06E.TXT:560:9,06E.TXT,560,"Once you've got the Senator, Reaves will arrange extraction.",자네가 의원을 확보하면 리브스가 탈출을 준비할 거야.
+fmv,06E.TXT:620:10,06E.TXT,620,"Consult your DataLink, if you have any further questions.  ",더 궁금한 게 있으면 데이터링크를 확인하게.
+fmv,06E.TXT:680:11,06E.TXT,680,Dismissed.,"이상, 해산."
+fmv,06F.TXT:60:0,06F.TXT,60,Insertion coordinates verified. Directly into target complex.  ,투입 좌표 확인. 작전대로 목표 시설 내부로 직접 들어갑니다.
+fmv,06F.TXT:120:1,06F.TXT,120,Snell's presence on level two verified.,스넬이 2층에 있는 것도 확인됐습니다.
+fmv,06F.TXT:180:2,06F.TXT,180,One more thing - I'm gonna be monitoring everything you do.,한 가지 더. 네가 하는 모든 일을 내가 지켜볼 거다.
+fmv,06F.TXT:240:3,06F.TXT,240,"Brooks, out.","브룩스, 통신 종료."
+fmv,06G.TXT:0:0,06G.TXT,0,I suppose you're the one I've been hearing rumors about.,소문으로 듣던 바로 그 사람이 자넨가 보군.
+fmv,06G.TXT:60:1,06G.TXT,60,"Gone to the Resistance, or something like that, I believe?","저항군으로 넘어갔다던가, 뭐 그런 얘기였지?"
+fmv,06G.TXT:120:2,06G.TXT,120,I don't suppose you'd care to negotiate about this.,자네는 이 일을 협상으로 풀 생각은 없겠지만.
+fmv,06G.TXT:180:3,06G.TXT,180,They must pay you a lot to turn you against the Consortium. ,아마 컨소시엄을 등질 만큼 저항군이 자네에게 돈을 많이 주나 보던데.
+fmv,06G.TXT:240:4,06G.TXT,240,But name a figure. I can afford it.,그래도 액수를 불러 보게. 그 정도는 내가 감당할 수 있어.
+fmv,06G.TXT:300:5,06G.TXT,300,"Come on, name your price and you can walk out of here,","자, 원하는 값을 불러. 그러면 여기서 멀쩡히 나가서"
+fmv,06G.TXT:360:6,06G.TXT,360,do whatever you want. Buy yourself a seat on the Senate. ,하고 싶은 대로 살 수 있어. 상원 의석 하나쯤 사도 되겠지.
+fmv,06G.TXT:420:7,06G.TXT,420,Or maybe a quiet position as a ,아니면 이국 어딘가에서
+fmv,06G.TXT:480:8,06G.TXT,480,corporate CEO somewhere exotic...,조용히 기업 회장으로 지내도 되고...
+fmv,06H.TXT:50:0,06H.TXT,50,"He could talk an old man out of his dentures, couldn't he?","저 인간이면 말 몇 마디로 노인 틀니까지 빼앗겠군, 안 그래, 양철 나무꾼?"
+fmv,06H.TXT:110:1,06H.TXT,110,The Wizard's here to help. Shove the Senator onto that ,하지만 위저드가 네 고통을 덜어주러 나타났지.
+fmv,06H.TXT:170:2,06H.TXT,170,"teleport pad and he's Central's problem, not ours.  ",그냥 의원을 저 텔레포트 패드에 밀어 넣어. 다음은 중앙부가 알아서 할 일이야. 우리가 아니라.
+fmv,06H.TXT:230:3,06H.TXT,230,"Wizard, out.","네 마법 양탄자가 준비됐어. 널 기다리고 있다. 위저드, 통신 종료."
+fmv,06I.TXT:0:0,06I.TXT,0,"Fine, I'll go along with you, if I must.","좋아, 꼭 그래야 한다면 같이 가주겠다."
+fmv,06I.TXT:60:1,06I.TXT,60,But I can promise you I'll be out within a matter of days. ,"하지만 장담하건대, 난 며칠 안에 거기서 빠져나갈 거야."
+fmv,06I.TXT:120:2,06I.TXT,120,"But you know who they'll blame for that, Silencer?","그리고 그 책임이 누구한테 돌아갈지는 알고 있겠지, 사일런서?"
+fmv,06J.TXT:100:0,06J.TXT,100,The Department of Global Health and Education announced that ,세계 보건교육부는
+fmv,06J.TXT:160:1,06J.TXT,160,construction of the John Enders Orbital Facility is complete.,존 엔더스 궤도 시설의 건설이 완료됐다고 발표했습니다.
+fmv,06J.TXT:220:2,06J.TXT,220,"Once it is fully on-line, this laboratory will be used ",완전히 가동되면 이 연구소에서는
+fmv,06J.TXT:280:3,06J.TXT,280,to test new serums used to combat virulent diseases. ,치명적인 질병에 맞설 새로운 혈청을 시험하게 됩니다.
+fmv,06J.TXT:340:4,06J.TXT,340,"According to Dr. Beal, supervisor of the Department ",세계 보건교육부 감독관
+fmv,06J.TXT:400:5,06J.TXT,400,"of Global Health and Education, the orbital platform makes  ",빌 박사에 따르면 이 궤도 플랫폼은
+fmv,06J.TXT:460:6,06J.TXT,460,an excellent quarantine facility. What a wonderful way of ,훌륭한 격리 시설이라고 합니다. 전 세계 시민의 복지를
+fmv,06J.TXT:520:7,06J.TXT,520,advancing the welfare of Citizens everywhere. ,증진하는 정말 멋진 방법이군요.
+fmv,06J.TXT:580:8,06J.TXT,580,"Back to you, Josh...","조시, 다시 당신께 넘기죠..."
+fmv,07A.TXT:100:0,07A.TXT,100,We detected another message while you were on your mission.,자네가 임무 중일 때 또 다른 전기 신호를 감지했다.
+fmv,07A.TXT:160:1,07A.TXT,160,Its point of origin was somewhere within your base.,발신지는 자네 기지 내부 어딘가였다.
+fmv,07A.TXT:220:2,07A.TXT,220,We are still unable to determine the termination point.,하지만 수신지는 아직도 우리가 특정할 수가 없었지.
+fmv,07A.TXT:280:3,07A.TXT,280,"Hoping to find the equipment used to send the message,",내가 메시지 전송에 사용한 장비를 찾기 위해
+fmv,07A.TXT:340:4,07A.TXT,340,I dispatched a Security team to do a sweep of your base.,보안팀을 보내 기지 전체를 즉시 수색하게 했다.
+fmv,07A.TXT:400:5,07A.TXT,400,"Unfortunately, they were unable to come up with anything.",유감스럽게도 수색팀은 아무것도 찾아내지 못했다.
+fmv,07A.TXT:490:6,07A.TXT,490,"Keep looking, Captain. It's only a matter of time before ","계속 주시하게, 대장. 첩자가 방심해"
+fmv,07A.TXT:550:7,07A.TXT,550,"our quarry gets complacent and slips up. Maxis, out.","실수하는 건 시간문제다. 맥시스, 통신 종료."
+fmv,07B.TXT:40:0,07B.TXT,40,And here I thought administrative work would be boring. ,행정 업무라면 지루할 줄 알았는데.
+fmv,07B.TXT:100:1,07B.TXT,100,"But I'll tell you, it never seems to be boring around here.","그런데 대장, 여기선 도무지 지루할 틈이 없네."
+fmv,07B.TXT:230:2,07B.TXT,230,"While you were on your mission, Central sent a Security team ",네가 임무 중일 때 중앙부에서 보안팀을 보내
+fmv,07B.TXT:290:3,07B.TXT,290,to scan the entire base. And they never said word one about ,기지 전체를 훑었어. 그런데 왜 왔는지는
+fmv,07B.TXT:350:4,07B.TXT,350,"why they were here, either.",한마디도 안 해 주더군.
+fmv,07B.TXT:410:5,07B.TXT,410,"But whatever they were looking for, they didn't find it.",뭘 찾던 건지는 몰라도 결국 못 찾았어.
+fmv,07B.TXT:470:6,07B.TXT,470,I really hate being kept outside the loop.,나만 빼놓고 일이 돌아가는 건 정말 싫단 말이지.
+fmv,07C.TXT:0:0,07C.TXT,0,Sorry about the problems at the end of the last mission.  ,지난 임무 끝에 문제가 생긴 건 미안해. 양철 나무꾼.
+fmv,07C.TXT:60:1,07C.TXT,60,The Colonel insisted I bring you straight back here.  ,대령이 무조건 여기로 바로 데려오라고 우겼거든.
+fmv,07C.TXT:120:2,07C.TXT,120,"Just do as you're told, Wizard. Thank you very much.","시키는 대로만 하게, 위저드. 정말 고맙군. 중앙부에 들러 맥주 한잔하거나 하는 짓도 하지 말고."
+fmv,07C.TXT:180:3,07C.TXT,180,I'd complain. You're entitled to a little R and R.,나라면 항의하겠어. 너도 좀 쉴 권리가 있다고.
+fmv,07C.TXT:240:4,07C.TXT,240,Don't think I didn't warn him that sniffers were on my trail.  ,내 뒤를 추적자들이 쫓고 있다고 내가 경고하지 않았다고 생각하진 마.
+fmv,07C.TXT:300:5,07C.TXT,300,They grabbed your signal. But there was never a sniffer,놈들이 네 신호를 잡았어. 하지만 나보다
+fmv,07C.TXT:360:6,07C.TXT,360,who could re-weave electrons faster than me.  ,전자를 더 빨리 다시 엮어낼 수 있는 추적자는 지금까지 없었지.
+fmv,07C.TXT:420:7,07C.TXT,420,I pulled you back in before they knew what was going on.  ,놈들이 무슨 일이 벌어진 건지 알아차리기도 전에 널 빼냈지.
+fmv,07C.TXT:480:8,07C.TXT,480,"Am I the ""extraction specialist"" or what?","내가 괜히 ""탈출 지원 전문가""겠어? 나만 믿으라고, 양철 나무꾼."
+fmv,07D.TXT:10:0,07D.TXT,10,We'll be making a preemptive strike on the WEC stockpile ,이번에는 WEC의 신경 가스 비축고를
+fmv,07D.TXT:70:1,07D.TXT,70,"of nerve gas this time, Captain. Reaves will insert you","선제 타격한다, 대장. 리브스 상병이 자네와"
+fmv,07D.TXT:130:2,07D.TXT,130,you into the main storage facility with a Fusion PAC.,퓨전 팩을 주 저장 시설 안으로 투입할 거다.
+fmv,07D.TXT:180:3,07D.TXT,180,"Plant it on the containment unit, and everything will blow.",자네가 할 일은 퓨전 팩을 격납 장치 아무 데나 설치하는 것이다. 그럼 전부 폭파되겠지.
+fmv,07D.TXT:240:4,07D.TXT,240,Our scientists assure us that the ensuing fireball will ,우리 과학자들 말로는 이어지는 화염이
+fmv,07D.TXT:300:5,07D.TXT,300,"totally combust the toxin, rendering it harmless.",독성 물질을 완전히 태워 무해하게 만들 거라는군.
+fmv,07D.TXT:360:6,07D.TXT,360,"However, we won't detonate the PAC until all our units",하지만 우리 부대가 전부 지역을 벗어나기 전에는
+fmv,07D.TXT:420:7,07D.TXT,420,have evacuated the area.,퓨전 팩을 폭발시키지 않는다.
+fmv,07D.TXT:480:8,07D.TXT,480,They'll assume that Snell has talked. They expect us.,WEC 놈들도 스넬이 입을 열었다고 볼 거다. 우릴 예상하고 있겠지.
+fmv,07D.TXT:540:9,07D.TXT,540,"We get one shot at this, Captain. Make it count.","기회는 한 번뿐이야, 대장. 반드시 성공시켜."
+fmv,07E.TXT:60:0,07E.TXT,60,We're in trouble! They've figured out my hocus pocus.,"큰일 났어, 양철 나무꾼! 놈들이 내 속임수를 간파했다고!"
+fmv,07E.TXT:120:1,07E.TXT,120,They've cut the access lines to almost all jump pads.,거의 모든 점프 패드의 접속선을 물리적으로 끊었어.
+fmv,07E.TXT:180:2,07E.TXT,180,I've managed to convince them that your insertion jump pad`s,하지만 네가 침투할 때 쓴 점프 패드는 이미 처리했다고
+fmv,07E.TXT:240:3,07E.TXT,240,already been taken care of. I'm juicing it now. ,놈들을 겨우 속여 놨지. 지금 전력을 넣는 중이야.
+fmv,07E.TXT:300:4,07E.TXT,300,The Colonel has sent the Fall Back signal to our troops.,대령이 우리 나머지 병력에 후퇴 신호를 보냈어.
+fmv,07E.TXT:360:5,07E.TXT,360,"It's all I can do. Get over there now! Wizard, out.","내가 해 줄 수 있는 건 여기까지야. 당장 가! 안 그러면 몸이 빛날걸. 위저드, 통신 종료."
+fmv,07F.TXT:100:0,07F.TXT,100,Though many citizens have reported seeing a bright flash ,많은 시민이 파월 군사기지 인근에서 밝은 섬광을
+fmv,07F.TXT:160:1,07F.TXT,160,"in the vicinity of Powell Military Base, the government","목격했다고 신고했지만, 정부는"
+fmv,07F.TXT:220:2,07F.TXT,220,has issued a statement that nothing serious happened.,심각한 일은 아무것도 없었다고 발표했습니다.
+fmv,07F.TXT:280:3,07F.TXT,280,Early reports by alarmists claiming to have witnessed a,기지 위에서 작은 버섯구름을 봤다는
+fmv,07F.TXT:340:4,07F.TXT,340,"small mushroom cloud over the base were wholly inaccurate,","일부 선동적인 초기 보도는 전혀 사실이 아니며,"
+fmv,07F.TXT:400:5,07F.TXT,400,as our spokesperson has confirmed that it was actually ,대변인은 그것이 실제로는
+fmv,07F.TXT:460:6,07F.TXT,460,the remnants of the fireworks display the base was hosting ,최근 컨소시엄의 저항군 상대 승리를 기념해 기지에서 연
+fmv,07F.TXT:520:7,07F.TXT,520,to celebrate recent Consortium victories over the Resistance.,불꽃놀이의 잔재였다고 확인했습니다.
+fmv,07F.TXT:560:8,07F.TXT,560,"Unfortunately, due to a small accident, the base will be ",유감스럽게도 작은 사고로 인해 기지는
+fmv,07F.TXT:620:9,07F.TXT,620,closed to the public for the next two years.,앞으로 2년 동안 일반인의 출입이 통제될 예정입니다.
+fmv,08A.TXT:100:0,08A.TXT,100,"Congratulations on a job well done, Captain.","임무를 훌륭히 완수했군. 축하하네, 대장."
+fmv,08A.TXT:160:1,08A.TXT,160,Countless Citizens unknowingly owe their lives to you.,수많은 시민이 자네 덕에 목숨을 건진 줄도 모르지.
+fmv,08A.TXT:220:2,08A.TXT,220,I hear that there were complications during your extraction.  ,탈출 과정에서 예상치 못한 문제가 있었다고 들었다.
+fmv,08A.TXT:280:3,08A.TXT,280,"We have been unable to determine if this was coincidence,","그게 단순한 우연인지,"
+fmv,08A.TXT:340:4,08A.TXT,340,"or more work from your unit's spy. If it was,",아니면 자네 부대의 첩자가 또 손을 쓴 건지 아직 모르겠다.
+fmv,08A.TXT:400:5,08A.TXT,400,he's learned to vary the signal to evade detection.,"첩자라면, 감지를 피하려 신호를 바꾸는 법을 익힌 거겠지."
+fmv,08A.TXT:490:6,08A.TXT,490,You should know that Senator Snell escaped last night.  ,그리고 스넬 의원이 어젯밤 탈출했다는 것도 알아 두게.
+fmv,08A.TXT:560:7,08A.TXT,560,We have not yet determined the circumstances of his release.,어떤 경위로 풀려났는지는 아직 확인하지 못했다.
+fmv,08A.TXT:620:8,08A.TXT,620,"However, before he left our hospitality,",하지만 우리의 환대를 떠나기 전에
+fmv,08A.TXT:680:9,08A.TXT,680,the Senator informed us that the Consortium is building,그 의원은 컨소시엄이
+fmv,08A.TXT:740:10,08A.TXT,740,some sort of orbiting weapons platform.,궤도 무기 플랫폼 같은 것을 건설 중이라고 말했다.
+fmv,08A.TXT:800:11,08A.TXT,800,"We have no facts beyond that, but we're checking into it.  ",그 이상은 확인된 사실이 없지만 조사 중이다.
+fmv,08A.TXT:860:12,08A.TXT,860,"Maxis, out.","맥시스, 통신 종료."
+fmv,08B.TXT:60:0,08B.TXT,60,"I suppose I should thank you, Captain.","고맙다고 해야겠군, 대장."
+fmv,08B.TXT:120:1,08B.TXT,120,I might even let you call me Yo-Yo.,이젠 날 요요라고 불러도 되겠어.
+fmv,08B.TXT:180:2,08B.TXT,180,Your soiree last night earned me back Corporal status.,어젯밤 네 파티 덕분에 상병 계급도 되찾았거든.
+fmv,08B.TXT:270:3,08B.TXT,270,You Consortium folks really know how to party.,너희 컨소시엄 출신들은 정말 화끈하게 놀 줄 아는군.
+fmv,08B.TXT:330:4,08B.TXT,330,That was the biggest explosion I've ever seen in my life.,내 평생 본 것 중 가장 큰 폭발이었어.
+fmv,08B.TXT:390:5,08B.TXT,390,"Why, I think I even saw Sergeant Brooks smile.","세상에, 브룩스 하사가 웃는 것까지 본 것 같다고."
+fmv,08B.TXT:450:6,08B.TXT,450,Don't tell her I told you. I might end up back as Private. ,내가 그랬다고는 말하지 마. 다시 이병으로 강등될지도 모르니까.
+fmv,08B.TXT:510:7,08B.TXT,510,if you know what I mean.,무슨 뜻인지 알지?
+fmv,08C.TXT:0:0,08C.TXT,0,"I'm glad you made it out of there, Tin Man. I really am.","무사히 빠져나와서 다행이야, 양철 나무꾼. 정말이야."
+fmv,08C.TXT:60:1,08C.TXT,60,I have no idea what gave those Troopers the idea to cut ,그 병사들이 왜 갑자기
+fmv,08C.TXT:120:2,08C.TXT,120,"their jump pads off from their power grid. I mean,",점프 패드를 전력망에서 끊어 버렸는지는 모르겠군.
+fmv,08C.TXT:180:3,08C.TXT,180,they went-up with their own nerve gas. They couldn't get out.,내 말은.. 결국 자기들 신경 가스와 함께 날아갔잖아. 탈출도 못 하고.
+fmv,08C.TXT:240:4,08C.TXT,240,"I don't know, maybe it was standing orders or something...",모르겠어. 상부 지침 같은 거였나...
+fmv,08D.TXT:20:0,08D.TXT,20,"One of our informants, a research scientist working out of",우리 정보원 중 한 명인 연구 과학자가
+fmv,08D.TXT:80:1,08D.TXT,80,"the WEC's armor and weapons division, has been discovered.",WEC 장갑과 무기 부서에서 일하다가 발각됐다.
+fmv,08D.TXT:150:2,08D.TXT,150,"He's in maximum security detainment, pending execution.",현재 최고 보안 구역에 구금되어 처형을 기다리는 중이다.
+fmv,08D.TXT:225:3,08D.TXT,225,His termination is delayed until he finishes his project.,다만 맡은 프로젝트를 끝낼 때까지 처형이 미뤄지고 있다.
+fmv,08D.TXT:315:4,08D.TXT,315,He's fed us invaluable information for a number of years,"그는 수년 동안 우리에게 매우 귀중한 정보를 제공해 왔으므로,"
+fmv,08D.TXT:375:5,08D.TXT,375,and you are to expedite his immediate release.,자네는 그를 즉시 구출해야 한다.
+fmv,08D.TXT:425:6,08D.TXT,425,This is your assignment because you've already met the man.,중앙부가 자네에게 이 일을 맡겼다. 왜냐하면 그 장본인을 이미 만난 적이 있으니.
+fmv,08D.TXT:485:7,08D.TXT,485,"Once you have located Prof. Willmar, and his invention,",윌마르 교수와 그의 발명품을 찾으면
+fmv,08D.TXT:545:8,08D.TXT,545,Reaves will contact you with extraction coordinates.,리브스 상병이 탈출 좌표와 함께 통신해 올 것이다.
+fmv,08D.TXT:595:9,08D.TXT,595,"If you have any further questions, consult you DataLink.",더 궁금한 게 있으면 데이터링크를 확인하게.
+fmv,08D.TXT:645:10,08D.TXT,645,"Dismissed, Captain.","해산하게, 대장."
+fmv,08E.TXT:0:0,08E.TXT,0,You again?,또 당신이야?
+fmv,08E.TXT:60:1,08E.TXT,60,What have I done to deserve this? What?!,내가 무슨 죄를 지었다고 이래? 왜!
+fmv,08E.TXT:120:2,08E.TXT,120,Central put me in here! So what are you here for now?,날 여기 처넣은 게 바로 중앙부라고! 그래서 이번엔 무슨 일로 온 거지?
+fmv,08E.TXT:180:3,08E.TXT,180,To watch the execution as well? Or could it be ...,처형 구경이라도 하려고? 아니면 설마...
+fmv,08E.TXT:240:4,08E.TXT,240,"at last, that Maxis finally believes me when I tell him ","이제서야, 이제서야, 맥시스가 내가 스파이일 리 없다는 내 말을"
+fmv,08E.TXT:300:5,08E.TXT,300,that I can't be a spy? He should leave that up to you.,믿는다는 건가? 그런 판단은 당신한테 맡겨야 할 텐데.
+fmv,08E.TXT:360:6,08E.TXT,360,"Be sure to get the prototype, and we can be on our way...",시제품은 꼭 챙겨. 그럼 바로 나갈 수 있어...
+fmv,08F.TXT:60:0,08F.TXT,60,"Stand by, Tin Man. This one's gonna take me a few seconds.","잠깐 대기해, 양철 나무꾼. 이번 건 몇 초 걸릴 거야."
+fmv,08F.TXT:120:1,08F.TXT,120,It's on a classified hub and I need to re-route my power,기밀 허브에 물려 있어서 전력을 우회시켜야 해.
+fmv,08F.TXT:180:2,08F.TXT,180,"or I'll set off alarms from here to Houston. Oh, damn, ","안 그러면 여기서 휴스턴까지 경보가 울릴 거야. 아, 제기랄,"
+fmv,08F.TXT:240:3,08F.TXT,240,"the net just went down! All right, hang on,","네트워크가 방금 끊겼어! 좋아, 잠깐만,"
+fmv,08F.TXT:300:4,08F.TXT,300,while I switch over to another grid...,다른 망으로 전환할게...
+fmv,08F.TXT:360:5,08F.TXT,360,"Okay, that should do it.","좋아, 이걸로 될 거야."
+fmv,08F.TXT:420:6,08F.TXT,420,"Send the Professor through. Wizard, out.","교수를 보내. 위저드, 통신 종료."
+fmv,08G.TXT:?:0,08G.TXT,,What's happening to me?!  Something's wrong!  ,내게 무슨 일이 생기는 거야?! 뭔가 잘못됐어!
+fmv,08G.TXT:?:1,08G.TXT,,"No, no!  Stop the beam!  I can't...  No... Ahhhhhaaaaa...","안 돼, 안 돼! 빔을 멈춰! 난... 안 돼... 으아아아아!"
+fmv,08H.TXT:90:0,08H.TXT,90,"That's never happened before. Abort jump, Tin Man.  ","이런 일은 처음인데. 점프 중단해, 양철 나무꾼. 반복한다. 점프 중단해!"
+fmv,08H.TXT:150:1,08H.TXT,150,Something's wrong. You've got to get out of there right now!,"패드가 잘못되었거나, 내 링크가 잘못된 건지 모르지만. 당장 거기서 나와야 해!"
+fmv,08H.TXT:210:2,08H.TXT,210,"All right, I cannot extract you at this pad.","좋아, 이 패드로는 널 빼낼 수 없어."
+fmv,08H.TXT:270:3,08H.TXT,270,Teleport pad compromised. Do NOT attempt to teleport.,텔레포트 패드가 뚫렸어. 절대로 텔레포트하지 마.
+fmv,08H.TXT:330:4,08H.TXT,330,I'm re-wiring the communications grid right now.,지금 통신망을 다시 배선하고 있어.
+fmv,08H.TXT:390:5,08H.TXT,390,"Proceed to the other jump pad on Level 3! Wizard, out.","3층의 다른 점프 패드로 이동해! 위저드, 통신 종료."
+fmv,08I.TXT:0:0,08I.TXT,0,"I trust the rebels didn't injure you too severely, Senator.",반군이 의원님을 너무 심하게 다치게 하진 않았겠지요.
+fmv,08I.TXT:60:1,08I.TXT,60,"What could I do, Mr. Chairman? How could anyone... ","제가 어쩔 수 있었겠습니까, 의장님? 어떻게 한 사람이..."
+fmv,08I.TXT:120:2,08I.TXT,120,"one man, have walked through WEC security like that?  ",단 한 사람이 WEC 보안을 저렇게 뚫을 수 있단 말입니까?
+fmv,08I.TXT:190:3,08I.TXT,190,"We all have our lack of foresight, Senator.","누구나 판단 착오는 하지요, 의원님."
+fmv,08I.TXT:240:4,08I.TXT,240,And you have been under a great deal of strain recently.,최근 의원님이 큰 압박을 받으셨다는 것도 압니다.
+fmv,08I.TXT:310:5,08I.TXT,310,The destruction of the stockpile will mean a delay in the ,불행하게도 비축고가 파괴되어 저항군의
+fmv,08I.TXT:385:6,08I.TXT,385,Resistance's demise. No doubt the World Congress ,몰락이 조금 늦어지겠군요. 세계 의회는 틀림없이
+fmv,08I.TXT:435:7,08I.TXT,435,will be looking for someone to pin the blame on.,누군가에게 책임을 뒤집어씌우려 할 겁니다.
+fmv,08I.TXT:498:8,08I.TXT,498,"I understand, Chairman.  That's very considerate of you...","알겠습니다, 의장님. 참으로 배려가 깊으시군요..."
+fmv,08I.TXT:576:9,08I.TXT,576,"Oh, just one moment, Senator. It's six o'clock, ","아, 잠깐만요, 의원님. 벌써 여섯 시군요."
+fmv,08I.TXT:630:10,08I.TXT,630,and I never miss the WorldView headlines.,전 월드뷰 헤드라인을 절대 놓치지 않습니다.
+fmv,08I.TXT:680:11,08I.TXT,680,"We must keep abreast of the news, you know.",뉴스는 늘 챙겨야 하지 않겠습니까.
+fmv,08I.TXT:735:12,08I.TXT,735,In an attack aimed at derailing the efforts of the Enders ,엔더스 궤도 시설의 가동을 방해하려는 공격에서
+fmv,08I.TXT:785:13,08I.TXT,785,"Orbital Facility, Resistance forces seized control of the",저항군은 새 연구소의 데이터 피드를 조정하는
+fmv,08I.TXT:842:14,08I.TXT,842,Farpark Data Processing Center.,파파크 데이터 처리 센터를 장악했습니다.
+fmv,08I.TXT:925:15,08I.TXT,925,"But WEC forces acted quickly, and the facility was retaken",하지만 WEC군이 신속히 대응해 시설을 탈환했으며
+fmv,08I.TXT:992:16,08I.TXT,992,after a bloody skirmish in which all the rebels were killed.,격렬한 교전 끝에 반군은 전원 사살됐습니다.
+fmv,08I.TXT:1055:17,08I.TXT,1055,"The only confirmed casualty was Senator Snell, who was ",확인된 유일한 사망자는 당시
+fmv,08I.TXT:1108:18,08I.TXT,1108,there on a fact-finding tour.,현장 조사차 방문 중이던 에버렛 스넬 의원입니다.
+fmv,08I.TXT:1160:19,08I.TXT,1160,What are they talking about? I don't understand...,무슨 소리요? 이해가 안 되는군...
+fmv,08I.TXT:1230:20,08I.TXT,1230,I don't know where they got their information. I've never,저 정보가 어디서 나온 건지 모르겠소.
+fmv,08I.TXT:1273:21,08I.TXT,1273,heard of the Farpark Center! And I am certainly not...,난 파파크 센터라는 곳은 들어 본 적도 없어! 그리고 난 절대...
+fmv,08I.TXT:1355:22,08I.TXT,1355,Wait! You told me you would recommend early retirement!,잠깐! 조기 은퇴를 추천해 주겠다고 하지 않았소!
+fmv,08I.TXT:1440:23,08I.TXT,1440,"Oh, but I already have, Senator.","아, 이미 추천했습니다, 의원님."
+fmv,08I.TXT:1490:24,08I.TXT,1490,"Yes, we all have our lack of foresight. Mine was ",그렇습니다. 누구나 판단 착오는 하지요.
+fmv,08I.TXT:1558:25,08I.TXT,1558,"in thinking that you were competent. Fortunately, ",제 착오는 의원님이 유능하다고 생각한 것이었죠.
+fmv,08I.TXT:1600:26,08I.TXT,1600,"once our true weapon comes on-line, I can deal with the ","다행히, 진짜 무기가 가동되기만 하면,"
+fmv,08I.TXT:1675:27,08I.TXT,1675,Resistance once and for all. And move on.,저는 저항군 문제를 완전히 끝낸 뒤 크고 더 나은 문제로 움직일 수 있겠죠.
+fmv,08I.TXT:1764:28,08I.TXT,1764,"But, for now, you're retired... ",하지만 지금은 은퇴하실 시간입니다...
+fmv,08I.TXT:1830:29,08I.TXT,1830,Senator.,의원님.
+fmv,08J.TXT:82:0,08J.TXT,82,In an attack aimed at derailing the efforts of the Enders ,엔더스 궤도 시설의 가동을 방해하려는 공격에서
+fmv,08J.TXT:135:1,08J.TXT,135,"Orbital Facility, Resistance forces seized control of the",저항군은 파파크 데이터 처리 센터를
+fmv,08J.TXT:190:2,08J.TXT,190,Farpark Data Processing Center.,장악했습니다.
+fmv,08J.TXT:280:3,08J.TXT,280,"But WEC forces acted quickly, and the facility was retaken",하지만 WEC군이 신속히 대응해 시설을 탈환했으며
+fmv,08J.TXT:330:4,08J.TXT,330,after a bloody skirmish in which all the rebels were killed.,격렬한 교전 끝에 반군은 전원 사살됐습니다.
+fmv,08J.TXT:400:5,08J.TXT,400,"The only confirmed casualty was Senator Snell, who was ",확인된 유일한 사망자는 당시
+fmv,08J.TXT:470:6,08J.TXT,470,there on a fact-finding tour.,현장 조사차 방문 중이던 스넬 의원입니다.
+fmv,09A.TXT:0:0,09A.TXT,0,"Professor Willmar's death was tragic,",윌마르 교수의 죽음은 비극이었어.
+fmv,09A.TXT:60:1,09A.TXT,60,a poor death for someone who was such an asset to our cause.,우리 대의에 큰 힘이 된 사람에게는 너무 허망한 죽음이었지.
+fmv,09A.TXT:130:2,09A.TXT,130,Reaves swears that Consortium Operatives pulled the signal,리브스는 컨소시엄 요원들이 자신에게서 신호를
+fmv,09A.TXT:180:3,09A.TXT,180,"from him, but it could have been a well-planned accident.","빼앗아 갔다고 주장하지만, 치밀하게 꾸민 사고였을 수도 있어."
+fmv,09A.TXT:280:4,09A.TXT,280,Ely has ordered complete diagnostics on the equipment.,일리 대령이 장비 전체를 정밀 진단하라고 명령했다.
+fmv,09A.TXT:340:5,09A.TXT,340,We don't need any more problems like this in the future.,앞으로 이런 문제는 더 생겨선 안 돼.
+fmv,09B.TXT:0:0,09B.TXT,0,Another convenient accident?,또 참 기막힌 타이밍의 사고군?
+fmv,09B.TXT:60:1,09B.TXT,60,Did you reset the filter after Wizard started the beam?  ,위저드가 빔을 켠 뒤 필터를 다시 설정했나?
+fmv,09B.TXT:120:2,09B.TXT,120,Next mission I draw with you ,다음번에 너와 같은 임무를 맡게 되면
+fmv,09B.TXT:180:3,09B.TXT,180,I'm gonna make damn sure you teleport out first.,이번엔 네가 먼저 텔레포트하게 확실히 해 두지.
+fmv,09C.TXT:0:0,09C.TXT,0,I can't figure it out. I slid through their access gates.  ,이해가 안 돼. 나는 놈들 접근 게이트를 통과했고
+fmv,09C.TXT:60:1,09C.TXT,60,"Rerouted to the classified hub, signal was good.",기밀 허브로 우회시켰어. 신호도 멀쩡했지.
+fmv,09C.TXT:120:2,09C.TXT,120,Then suddenly it... wasn't there.,그런데 갑자기... 사라졌어.
+fmv,09C.TXT:160:3,09C.TXT,160,Diagnostics showed his pattern in the buffer clean.,"진단 결과, 버퍼 속 그의 패턴은 정상이었어."
+fmv,09C.TXT:220:4,09C.TXT,220,"The Colonel wants another grid-out diagnostic, but...",대령은 망 전체 진단을 또 하라고 하지만...
+fmv,09C.TXT:280:5,09C.TXT,280,I'm telling you... it didn't happen on my end.,분명히 말하지만... 내 쪽 문제는 아니야.
+fmv,09D.TXT:0:0,09D.TXT,0,"According to one of our operatives, Draygan has arranged",우리 요원 정보에 따르면 드레이건 의장은 오늘 밤
+fmv,09D.TXT:60:1,09D.TXT,60,a private meeting with a group of his key Senators tonight.,핵심 의원 몇 명과 비공개 회의를 열 예정이다.
+fmv,09D.TXT:120:2,09D.TXT,120,Central believes that they discuss the new WEC super weapon.,중앙부는 WEC의 신형 초병기를 논의할 거라 보고 있다.
+fmv,09D.TXT:180:3,09D.TXT,180,You are to infiltrate the complex where this meeting is to ,자네는 회의가 열리는 시설에
+fmv,09D.TXT:240:4,09D.TXT,240,take place and listen in on their meeting.,침투해 그들의 대화를 엿들어야 한다.
+fmv,09D.TXT:300:5,09D.TXT,300,"Remember, Captain, this is strictly an espionage mission.","기억하게, 대장. 이번 임무는 철저한 첩보 임무다."
+fmv,09D.TXT:360:6,09D.TXT,360,"If any alarms are raised, we may have to abort the mission.",경보가 울리면 임무를 중단해야 할 수도 있다.
+fmv,09D.TXT:420:7,09D.TXT,420,Reaves will arrange your extraction after their meeting.,회의가 끝나면 리브스가 탈출을 준비할 거야.
+fmv,09D.TXT:480:8,09D.TXT,480,"If you have any further questions, consult your DataLink.",더 궁금한 게 있으면 데이터링크를 확인하게.
+fmv,09D.TXT:540:9,09D.TXT,540,"Good luck, Captain.","행운을 비네, 대장."
+fmv,09E.TXT:90:0,09E.TXT,90,"Good evening, Senators. Things are progressing faster ","좋은 저녁입니다, 의원 여러분. 비질런스 플랫폼의"
+fmv,09E.TXT:150:1,09E.TXT,150,than I thought with the offensive potential of the ,공격 능력은 제가 예상했던 것보다
+fmv,09E.TXT:210:2,09E.TXT,210,Vigilance Platform. It should be fully operational ,훨씬 빠르게 완성되고 있습니다. 며칠 안에
+fmv,09E.TXT:270:3,09E.TXT,270,"within days. But before that happens, ",완전히 가동될 겁니다. 하지만 그 전에
+fmv,09E.TXT:330:4,09E.TXT,330,I need a list of cities in your districts that aid ,여러분 지역구 중 저항군을 돕는
+fmv,09E.TXT:390:5,09E.TXT,390,the Resistance. Petra's fate during our ,도시 목록이 필요합니다. 초기 실전 시험에서
+fmv,09E.TXT:450:6,09E.TXT,450,initial field test will make them capitulate quickly.,페트라가 맞이한 운명을 보여주면 곧 항복할 겁니다.
+fmv,09E.TXT:540:7,09E.TXT,540,"In return for your support on this venture, ",이 계획을 지지해 주시는 대가로
+fmv,09E.TXT:600:8,09E.TXT,600,each of you may also designate ,각 의원께서도
+fmv,09E.TXT:660:9,09E.TXT,660,a political target for the satellites.  ,위성이 제거할 정치적 표적을 한 명씩 지정할 수 있습니다.
+fmv,09E.TXT:720:10,09E.TXT,720,"As the world awaits the fate of the cities on your list, ",세상이 여러분 목록에 오른 도시의 운명을 지켜보는 동안
+fmv,09E.TXT:780:11,09E.TXT,780,your rivals shall be eliminated as they leave their homes.,정적들은 집을 나서는 순간 제거될 겁니다.
+fmv,09E.TXT:880:12,09E.TXT,880,Not only will the Platform make our constituents ,비질런스 플랫폼은 우리 유권자들을
+fmv,09E.TXT:940:13,09E.TXT,940,"cooperate, it will also secure our rightful  ",순응하게 만들 뿐 아니라 새 질서에서 우리가 누릴
+fmv,09E.TXT:1000:14,09E.TXT,1000,position within the new order.  ,지위까지 보장할 것입니다.
+fmv,09E.TXT:1060:15,09E.TXT,1060,The world will remember you all as visionaries ,세계는 여러분 모두를 선견지명의 지도자로 기억할 겁니다.
+fmv,09E.TXT:1120:16,09E.TXT,1120,"leading the way to peace and stability. I salute you, ",평화와 안정을 이끈 선구자로 말입니다. 경의를 표합니다.
+fmv,09E.TXT:1180:17,09E.TXT,1180,"the backbone of the Consortium. Draygan, out.","컨소시엄의 중추인 여러분께. 드레이건, 통신 종료."
+fmv,09F.TXT:60:0,09F.TXT,60,"Time to go, Tin Man.","이제 갈 시간이야, 양철 나무꾼."
+fmv,09F.TXT:110:1,09F.TXT,110,Teleport link still established to insertion pad.,투입 패드와의 텔레포트 연결은 아직 살아 있어.
+fmv,09F.TXT:170:2,09F.TXT,170,"In fact, it's almost too quiet.","사실은, 너무 조용해서 오히려 이상할 정도야."
+fmv,09F.TXT:220:3,09F.TXT,220,Not a sniffer on the grid anywhere.,망 내부 어디에도 추적자가 하나도 없어.
+fmv,09F.TXT:280:4,09F.TXT,280,"I think you'd better jump while you can. Wizard, out.","가능할 때 바로 점프하는 게 좋겠어. 위저드, 통신 종료."
+fmv,09G.TXT:100:0,09G.TXT,100,"In an unprecedented move, today heavily-armed rebel factions",오늘 전례 없는 사태로 중무장한 반군 세력이
+fmv,09G.TXT:160:1,09G.TXT,160,"wrested Kiev from Consortium forces after a bloody,",키이우를 컨소시엄군에게서 빼앗았습니다.
+fmv,09G.TXT:220:2,09G.TXT,220,Six-hour battle. The Senate responded by immediately drafting ,피비린내 나는 6시간 전투 끝이었습니다. 상원은 즉시
+fmv,09G.TXT:280:3,09G.TXT,280,a proposal to increase military spending in order to be able ,저항군의 위협에 제대로 대응하기 위해 군사 지출을
+fmv,09G.TXT:340:4,09G.TXT,340,to adequately deal with the Resistance threat. Back to Josh.,늘리는 법안을 발의했습니다. 조시에게 넘기죠.
+fmv,10A.TXT:0:0,10A.TXT,0,"I'm glad you made it back, Captain.  ","무사히 돌아와서 다행이군, 대장."
+fmv,10A.TXT:50:1,10A.TXT,50,"While you were on your last mission,",지난 임무에 나가 있는 동안 우리가 인원이 부족해
+fmv,10A.TXT:100:2,10A.TXT,100,the Colonel decided that he would fill in.,카르도바 병장이 좀 쉴 수 있도록 대령이 직접 임무에 나섰다.
+fmv,10A.TXT:160:3,10A.TXT,160,"Sergeant Brooks made it back, ","브룩스 하사는 돌아왔지만,"
+fmv,10A.TXT:190:4,10A.TXT,190,but we never got an extraction transmission from the Colonel.  ,대령에게서는 탈출 신호를 끝내 받지 못했지.
+fmv,10A.TXT:245:5,10A.TXT,245,"Reaves maintains a monitor for his bio-signal, ",리브스가 일리 대령의 생체 신호를 계속 감시하고 있지만
+fmv,10A.TXT:305:6,10A.TXT,305,but we have to assume that he is an MIA.,현재로선 실종으로 간주해야 해.
+fmv,10A.TXT:365:7,10A.TXT,365,"I contacted Central, and I am in command.  ","중앙부에 연락했고, 전면 조사가 완료될 때까지 내가 지휘권을 맡게 됐다."
+fmv,10A.TXT:445:8,10A.TXT,445,We will soon find out what happened.,곧 무슨 일이 일어났는지 알게 되겠지. 
+fmv,10B.TXT:60:0,10B.TXT,60,Why are you here ?  To gloat?  ,왜 여기 왔지? 비웃으러 왔나?
+fmv,10B.TXT:120:1,10B.TXT,120,There wasn't anything I could have done to save the Colonel.  ,대령을 구할 방법은 아무것도 없었어.
+fmv,10B.TXT:200:2,10B.TXT,200,One second everything is clear. Then it isn't.,한순간까진 모든 게 멀쩡했는데 어느샌가 난 바닥에 처박혀 있었고.
+fmv,10B.TXT:240:3,10B.TXT,240,Shots are whistling by so fast. ,총알이 빠르게 빗발쳐서 고개조차 들 수 없었어. 젠장. 놈들이 우릴 기다리고 있었던 게 분명해!
+fmv,10B.TXT:284:4,10B.TXT,284,"Dammit, they had to have been waiting for us!  ",이보다 더한 환영식을 준비할 순 없을걸! 우리가 직접 새긴 초대장이라도 보내준 게 아니라면!
+fmv,10D.TXT:20:0,10D.TXT,20,"Central has another mission for us, Captain.  ","중앙부에서 또 임무가 내려왔어, 대장."
+fmv,10D.TXT:80:1,10D.TXT,80,An informer has confirmed the location of a new weapon ,정보원이 드레이건이 무관용 정책에 쓰려는
+fmv,10D.TXT:130:2,10D.TXT,130,Draygan plans to use in his Zero Tolerance program.  ,신형 무기의 위치를 확인했다.
+fmv,10D.TXT:190:3,10D.TXT,190,"No identification of the weapon, just its location.",무기가 뭔지는 모르고 위치만 알아냈지. 유감스럽게도.
+fmv,10D.TXT:260:4,10D.TXT,260,"Cardova will do Insertion Reconnaissance for you,","카르도바가 투입 정찰을 맡고,"
+fmv,10D.TXT:310:5,10D.TXT,310,and Reaves will teleport you in.  ,리브스가 널 텔레포트시킬 거야.
+fmv,10D.TXT:360:6,10D.TXT,360,You are to locate any information you can.  ,"들어가면, 이 미지의 무기에 대해서 찾을 수 있는 정보는 모조리 확보해."
+fmv,10D.TXT:430:7,10D.TXT,430,You are authorized to destruct any prototypes.  ,그리고 중앙부가 시제품은 발견하는 대로 파괴해도 좋다고 승인했다.
+fmv,10D.TXT:500:8,10D.TXT,500,"Once you have the data, Reaves will arrange the rest.  ",데이터를 확보하면 리브스가 탈출을 준비할 거다.
+fmv,10D.TXT:560:9,10D.TXT,560,"If you need to know anything else, check your DataLink.",더 알고 싶은 게 있으면 데이터링크를 확인하고. 행운을 빈다.
+fmv,10E.TXT:30:0,10E.TXT,30,"So, the prodigal son returns home, ","그래, 탕자가 고향으로 돌아왔군."
+fmv,10E.TXT:100:1,10E.TXT,100,is that it?  ,그렇게 된 건가?
+fmv,10E.TXT:150:2,10E.TXT,150,Look around you Silencer.  ,"주위를 둘러봐라, 사일런서."
+fmv,10E.TXT:210:3,10E.TXT,210,The makings of an entire Consortium army... ,나는 컨소시엄 군대 하나를 통째로 만들 수 있지...
+fmv,10E.TXT:270:4,10E.TXT,270,all without your fatal flaw.  ,너의 치명적인 결함은 모두 빼고 말이야.
+fmv,10E.TXT:325:5,10E.TXT,325,And this is only part of what you can look forward to.,그리고 이건 네 한심한 저항군이 앞으로 겪게 될 일의 일부에 불과하지.
+fmv,10E.TXT:440:6,10E.TXT,440,"But it's not too late to return to the fold, you know.  ",하지만 아직 우리 품으로 돌아오기엔 늦지 않았어.
+fmv,10E.TXT:500:7,10E.TXT,500,I'm certain that Chairman Draygan will approve ,드레이건 의장께서 틀림없이
+fmv,10E.TXT:560:8,10E.TXT,560,your early retirement.  ,네 조기 은퇴를 승인해 주실 거다.
+fmv,10E.TXT:610:9,10E.TXT,610,The Consortium never forgets those who serve them.,컨소시엄은 충성한 자를 절대 잊지 않는다.
+fmv,10F.TXT:70:0,10F.TXT,70,How the world will mourn the death... ,세상이 얼마나 애도할까...
+fmv,10F.TXT:130:1,10F.TXT,130,of Dr. Gregor Hoffman!,그레고르 호프먼 박사의 죽음을!
+fmv,10G.TXT:50:0,10G.TXT,50,"Locked onto you, Tin Man, five by five.  ","네 신호를 잡았어, 양철 나무꾼. 아주 선명하게 말이야."
+fmv,10G.TXT:105:1,10G.TXT,105,Received your data files and sent them to Central.  ,데이터 파일을 받았고 중앙부로 보냈어.
+fmv,10G.TXT:155:2,10G.TXT,155,I have accessed the jump pad on... level three.  ,점프 패드에 접근 권한을 확보했어.. 3층에 있는.
+fmv,10G.TXT:210:3,10G.TXT,210,It's all juiced and ready to go whenever you are.  ,전력도 넣어 놨고 네가 준비되면 바로 쓸 수 있어.
+fmv,10G.TXT:270:4,10G.TXT,270,Maxis sends: Destruction of all prototypes imperative.  ,맥시스 장군님의 전언이야. 모든 시제품을 반드시 파괴할 것.
+fmv,10G.TXT:330:5,10G.TXT,330,"Wizard, out.","위저드, 통신 종료."
+fmv,10H.TXT:110:0,10H.TXT,110,Today the world was rocked by the assassination of ,오늘 세계는 그레고르 호프먼 박사의
+fmv,10H.TXT:170:1,10H.TXT,170,"Doctor Gregor Hoffman, founder of the Chernobyl Panel, ",암살 소식에 충격에 빠졌습니다. 그는 체르노빌 위원회 창립자이자
+fmv,10H.TXT:230:2,10H.TXT,230,and inventor of the Embryotic Rescue process.,배아 구제 공정의 발명자였습니다.
+fmv,10H.TXT:290:3,10H.TXT,290,He was gunned down as he worked ,그는 병원 중환자실에서
+fmv,10H.TXT:350:4,10H.TXT,350,in the Critical Care unit of a hospital.  ,업무를 보던 중 총격을 받아 사망했습니다.
+fmv,10H.TXT:400:5,10H.TXT,400,A fine example of Resistance's regard for humanity.  ,저항군이 인류를 얼마나 소중히 여기는지 잘 보여주는 사례군요.
+fmv,10H.TXT:450:6,10H.TXT,450,"Back to you, Trina...","트리나, 다시 당신께 넘기죠..."
+fmv,11A.TXT:10:0,11A.TXT,10,I'll brief you on the latest developments myself.,현재 상황을 내가 직접 설명하겠다.
+fmv,11A.TXT:70:1,11A.TXT,70,"While you were out, I did my own sweep of the base.  ",네가 나가 있는 동안 내 결정하에 기지를 직접 수색했다.
+fmv,11A.TXT:140:2,11A.TXT,140,I found a Consortium ComLink hidden in Brooks' gear.  ,브룩스의 장비에서 컨소시엄 컴링크를 발견했지.
+fmv,11A.TXT:200:3,11A.TXT,200,"When I confronted her about it, she jumped me.  ","그걸 따져 묻자, 나한테 달려들더군."
+fmv,11A.TXT:250:4,11A.TXT,250,She teleported out before I could lock down the base.,하사는 기지를 봉쇄하기 전에 텔레포트로 도망쳤다.
+fmv,11A.TXT:310:5,11A.TXT,310,"I was suspicious of a hate so deep, so loud... ",그렇게까지 노골적인 증오가 오히려 수상하긴 했는데...
+fmv,11A.TXT:370:6,11A.TXT,370,"If I had acted on my hunch quicker, ",내 직감을 좀 더 빨리 믿었더라면
+fmv,11A.TXT:430:7,11A.TXT,430,maybe Colonel Ely would still be here.,일리 대령이 아직 여기 있었을지도 몰랐겠지.
+fmv,11B.TXT:110:0,11B.TXT,110,I received your inquiry concerning your origins.  ,자네의 출신에 관한 문의를 받았다.
+fmv,11B.TXT:170:1,11B.TXT,170,We have searched all Consortium source files,우리가 접근할 수 있는 컨소시엄 원본 자료와
+fmv,11B.TXT:230:2,11B.TXT,230,"that we have access to, as well as all data bases, ",우리가 접근 가능한 모든 데이터베이스와
+fmv,11B.TXT:290:3,11B.TXT,290,concerning the info's you found in Dr.Hoffman's lab.  ,호프먼 박사 연구실에서 찾은 정보에 관한 자료도 조사했다.
+fmv,11B.TXT:345:4,11B.TXT,345,"As of yet, we have found nothing to prove",하지만 아직 자네가
+fmv,11B.TXT:400:5,11B.TXT,400,that you were genetically engineered.  ,유전공학으로 만들어졌다는 증거를 찾지 못했다.
+fmv,11B.TXT:450:6,11B.TXT,450,It could be that this experiment was implemented ,그 실험이 자네가
+fmv,11B.TXT:500:7,11B.TXT,500,after your service with the Consortium began.  ,컨소시엄 복무를 시작한 뒤 이뤄졌을 수도 있다.
+fmv,11B.TXT:550:8,11B.TXT,550,I shall notify you if we learn anything further.,더 알아내는 게 있으면 알려주겠다.
+fmv,11B.TXT:600:9,11B.TXT,600,"Keep up the good work, Captain.","계속 수고해 주게, 대장."
+fmv,11B.TXT:650:10,11B.TXT,650,"Maxis, out.","맥시스, 통신 종료."
+fmv,11D.TXT:0:0,11D.TXT,0,So the Sergeant was a spy.  ,그럼 하사가 첩자였군.
+fmv,11D.TXT:50:1,11D.TXT,50,But maybe this means that our luck will change now.  ,어쩌면 이걸 계기로 이제 우리 운이 바뀔지도 모르지.
+fmv,11D.TXT:100:2,11D.TXT,100,We need all the good luck we can get.  ,확실히 지금 우리에게 좋은 운이란 운은 다 필요하니까.
+fmv,11D.TXT:150:3,11D.TXT,150,"Between you and me, Tin Man, ","있잖아. 우리끼리 얘긴데, 양철 나무꾼."
+fmv,11D.TXT:200:4,11D.TXT,200,I hope Central sends a replacement for Major Vargas.  ,곧 중앙부가 바르가스 소령 대신 다른 사람을 보내 줬으면 해.
+fmv,11D.TXT:260:5,11D.TXT,260,"She's a good enough officer, but she seems rather... ",장교로서는 괜찮은 사람이지만 요즘은 좀...
+fmv,11D.TXT:320:6,11D.TXT,320,"preoccupied lately, you know?",다른 데 정신이 팔린 것 같지 않아?
+fmv,11E.TXT:20:0,11E.TXT,20,"The good news just keeps on coming, Captain.  ","좋은 소식이 계속 들어오는군, 대장."
+fmv,11E.TXT:80:1,11E.TXT,80,Central has finally broken that Cypher chip.  ,중앙부가 네가 확보한 사이퍼 칩을 드디어 해독했다.
+fmv,11E.TXT:140:2,11E.TXT,140,Our worst fears have been confirmed.  ,우리가 가장 두려워하던 일이 사실로 확인됐어.
+fmv,11E.TXT:185:3,11E.TXT,185,Consortium has almost completed an orbital platform,컨소시엄은 비질런스 플랫폼이라고 하는 궤도 사령부를 거의 완성했다.
+fmv,11E.TXT:250:4,11E.TXT,250,that controls strategically placed weapons satellites.,전략적으로 배치된 여러 무장 위성들을 통제할 수 있지.
+fmv,11E.TXT:320:5,11E.TXT,320,The plans for the Platform and a list of target cities,"중앙부가 알아낸 바로는, 그 플랫폼의 설계도와 공격 대상 도시 목록이"
+fmv,11E.TXT:380:6,11E.TXT,380,are being kept at the Kimball Security Facility.  ,킴볼 보안 시설에 보관되어 있다고 한다.
+fmv,11E.TXT:435:7,11E.TXT,435,Cardova's team will take out the teleport screen.  ,카르도바가 습격 팀을 주도해 텔레포트 차폐막을 제거할 거야.
+fmv,11E.TXT:485:8,11E.TXT,485,An informant will give you an access card for the level ,정보원이 설계도가 보관된 층의
+fmv,11E.TXT:535:9,11E.TXT,535,where the plans are being kept.  ,출입 카드를 건네줄 거다. 궁금한 점이 있다면 데이터링크를 확인하고.
+fmv,11E.TXT:600:10,11E.TXT,600,"Reaves downloads the plans, then he'll extract you.  ",리브스가 설계도를 내려받으면 너의 탈출은 리브스가 맡을 거야.
+fmv,11E.TXT:660:11,11E.TXT,660,"Good luck, Captain.","행운을 비네, 대장."
+fmv,11F.TXT:60:0,11F.TXT,60,Bad news. I think someone waxed your informant.  ,"나쁜 소식이야. 대장, 누가 네 정보원을 처리한 것 같아."
+fmv,11F.TXT:120:1,11F.TXT,120,"I made contact with him, but the link went dead.  ",투입 좌표를 확인하려고 그와 접촉했지만 통신이 끊겼어.
+fmv,11F.TXT:195:2,11F.TXT,195,Wizard says no time to try an alternate jump pad.  ,위저드 말로는 다른 점프 패드를 시도할 시간이 없대.
+fmv,11F.TXT:255:3,11F.TXT,255,"Be prepared. Good luck. Yo-Yo, out.","그러니 준비 단단히 해. 행운을 빈다. 요요, 통신 종료."
+fmv,11G.TXT:50:0,11G.TXT,50,Trouble! I'm one step ahead of a team of sniffers.  ,큰일이야! 추적자들보다 겨우 한 발 앞서 있어.
+fmv,11G.TXT:120:1,11G.TXT,120,So make tracks to the jump pad on ... level four.  ,그러니 점프 패드로 당장 달려... 4층이야.
+fmv,11G.TXT:180:2,11G.TXT,180,"Sorry, it's the best I can do. Wizard, out. ","미안해, 이게 최선이야. 위저드, 통신 종료."
+fmv,11H.TXT:80:0,11H.TXT,80,Good news for those with friends and relatives living,궤도 산업 플랫폼에 친구나 친척이 사는 분들께
+fmv,11H.TXT:150:1,11H.TXT,150,on Orbital Industrial Platforms. The Department of ,반가운 소식입니다. 세계 통신부가
+fmv,11H.TXT:220:2,11H.TXT,220,Global Communications lowered the rates for e-mail,그 먼 시설로 보내는 이메일 요금을
+fmv,11H.TXT:290:3,11H.TXT,290,destined to those distant complexes. The cost for a ,인하했습니다. 궤도 시설로 보내는 메시지 한 건의
+fmv,11H.TXT:360:4,11H.TXT,360,message to orbiting facilities will only be 34 credits.  ,요금은 이제 34크레딧에 불과합니다.
+fmv,11H.TXT:430:5,11H.TXT,430,"What a savings!  Back to you, Josh...",대단한 절약이군요! 조시에게 넘기죠...
+fmv,12A.TXT:90:0,12A.TXT,90,"Excellent work on that last mission, Captain.  ","지난 임무 훌륭히 해냈네, 대장."
+fmv,12A.TXT:145:1,12A.TXT,145,"The schematics help us find a weakness in their plans,  ","이 설계도는 놈들 계획의 약점을 찾는 데 도움이 되고,"
+fmv,12A.TXT:200:2,12A.TXT,200,or help us sway the leadership of the cities ,드레이건의 제거 명단에 오른 도시 지도자들을
+fmv,12A.TXT:250:3,12A.TXT,250,that were on Draygan's hit list.,우리 편으로 설득하는 데도 쓸 수 있을 거야.
+fmv,12A.TXT:300:4,12A.TXT,300,Central confirmed that security was stepped up shortly,중앙부는 보안이 강화된 시점이
+fmv,12A.TXT:360:5,12A.TXT,360,before your insertion. We have been unable to determine ,자네 투입 직전이었다고 확인했다. 아직 그것이
+fmv,12A.TXT:420:6,12A.TXT,420,"if this was because of information by Sergeant Brooks, ","브룩스 하사가 흘린 정보 때문인지,"
+fmv,12A.TXT:480:7,12A.TXT,480,or whether there is still a leak within your unit.  ,아니면 부대 안에 다른 정보 유출원이 있는지는 밝혀내지 못했다.
+fmv,12A.TXT:540:8,12A.TXT,540,Continue assuming that security has been breached.  ,계속 보안이 뚫려 있다고 가정하고 움직이게.
+fmv,12A.TXT:600:9,12A.TXT,600,"Maxis, out.","맥시스, 통신 종료."
+fmv,12B.TXT:30:0,12B.TXT,30,I tell you they were waiting on us! Damn the Sergeant!  ,내가 말했잖아! 놈들이 우릴 기다리고 있었다고. 망할 하사 같으니라고!
+fmv,12B.TXT:90:1,12B.TXT,90,She must have tipped them.,그 여자가 우리가 사이퍼 암호 칩을 해독했다는 걸 컨소시엄에 흘린 게 틀림없어.
+fmv,12B.TXT:150:2,12B.TXT,150,"I nearly got killed out there because of her, ",그렇지 않고서야 킴볼 시설이 우리의 다음 목표라는 걸 놈들이 알아낼 리가 없거든.
+fmv,12B.TXT:210:3,12B.TXT,210,I hope I get the chance to meet up with her again...,그 여자 때문에 내가 거의 죽을 뻔했다고. 다시 한 번 마주칠 기회가 왔으면 좋겠군...
+fmv,12B.TXT:270:4,12B.TXT,270,for the last time!,마지막으로 말이야!
+fmv,12C.TXT:20:0,12C.TXT,20,I haven't had that much trouble with the sniffers.,신경 가스 비축고 이후로 추적자 때문에 이렇게 고생한 건 처음이야. 양철 나무꾼.
+fmv,12C.TXT:120:1,12C.TXT,120,"My boards were so hot, I thought they were melting.",내가 모든 일을 하는 동안 보드가 너무 뜨거워서 녹는 줄 알았다고.
+fmv,12C.TXT:180:2,12C.TXT,180,It looks like the Sergeant had one last gift for us.  ,결국 그 하사가 마지막 선물 하나는 남겨뒀군.
+fmv,12C.TXT:240:3,12C.TXT,240,"But it can only get better, right?","근데, 이제 더 나빠질 일은 없겠지, 그렇지?"
+fmv,12D.TXT:10:0,12D.TXT,10,"According to the data, the Vigilance Platform is not ",리브스가 킴볼 시설에서 가져온 데이터에 따르면 비질런스 플랫폼은
+fmv,12D.TXT:70:1,12D.TXT,70,totally independent of ground control yet... but soon.  ,아직 지상 통제에서 완전히 독립하진 못했어... 하지만 곧 독립하겠지..
+fmv,12D.TXT:160:2,12D.TXT,160,Chairman Draygan has delivered an ultimatum to New York.  ,드레이건 의장이 이미 뉴욕에 최후통첩을 보냈다.
+fmv,12D.TXT:220:3,12D.TXT,220,Cease all dealings with us and hand over rebel leaders.,우리와의 모든 거래를 끊고 저항군 지도자들을 넘겨라.
+fmv,12D.TXT:280:4,12D.TXT,280,in two days time... or be history!,이틀 안에... 아니면 도시가 사라질 거다!
+fmv,12D.TXT:340:5,12D.TXT,340,"Central believes that whether New York complies or not, ",중앙부는 뉴욕이 따르든 말든
+fmv,12D.TXT:400:6,12D.TXT,400,it will be used as an example...,본보기로 희생될 거라고 보고 있다... 3년 전 페트라처럼..
+fmv,12D.TXT:470:7,12D.TXT,470,Our chance to keep them from slagging another city ,"컨소시엄이 또 다른 도시를 잿더미로 만드는 걸 막을 유일한 방법은,"
+fmv,12D.TXT:530:8,12D.TXT,530,is to drop you into the data bank.  ,아직 플랫폼과 연결된 데이터 뱅크에 널 투입하는 수밖에 없어.
+fmv,12D.TXT:590:9,12D.TXT,590,"Once you're inside, use your DataLink to download ",안으로 들어가면 데이터링크를 이용해
+fmv,12D.TXT:640:10,12D.TXT,640,new coordinates for the Chairman's demonstration.  ,의장의 시연에 쓸 새 좌표를 내려받아.
+fmv,12D.TXT:700:11,12D.TXT,700,Reaves will arrange your extraction. Good luck.,"리브스가 탈출을 준비할 거다. 이번 작전에 많은 게 걸려 있어, 대장. 행운을 빌지."
+fmv,12E.TXT:70:0,12E.TXT,70,"You're hard to find. Even without a teleport screen, ","널 정말 찾기 어렵네. 양철 나무꾼, 텔레포트 차폐막이 없어도"
+fmv,12E.TXT:130:1,12E.TXT,130,you wouldn't believe how distorted your signal is.  ,네 신호가 얼마나 심하게 왜곡되는지 믿기 힘들 정도야.
+fmv,12E.TXT:180:2,12E.TXT,180,"I've got a new hazing filter, which should keep sniffers ",새 교란 필터를 준비했어. 추적자들을
+fmv,12E.TXT:240:3,12E.TXT,240,off my tail. I`m applying juice to the jump pad...,잠깐 따돌리고 널 빼내기엔 충분할 거야. 점프 패드에 전력을 넣는다...
+fmv,12E.TXT:300:4,12E.TXT,300,on level three now!  ,3층에 있어!
+fmv,12E.TXT:360:5,12E.TXT,360,"So move it. It won't hold up for long.  Wizard, out.","그러니 빨리 움직여. 오래 못 버텨. 위저드, 통신 종료."
+fmv,12F.TXT:100:0,12F.TXT,100,"And to recap our lead story, in the largest act of ",주요 소식을 다시 정리해 드립니다. 사상 최대 규모의
+fmv,12F.TXT:160:1,12F.TXT,160,"Resistance terrorism to date, the entire Reilly Military ",저항군 테러 중 최대 규모의 사건으로 라일리 군사
+fmv,12F.TXT:220:2,12F.TXT,220,Info Installation was obliterated by a nuclear bomb. ,정보 시설 전체가 핵폭탄에 의해 파괴됐습니다.
+fmv,12F.TXT:280:3,12F.TXT,280,Key government sources confirm that radiation levels ,정부 핵심 관계자들은 방사선 수치가
+fmv,12F.TXT:340:4,12F.TXT,340,"are slightly elevated, but they predict the danger will","약간 상승했지만, 위험은"
+fmv,12F.TXT:400:5,12F.TXT,400,pass quickly. Citizens living near the installation are,곧 사라질 것으로 예상됩니다. 시설 인근 시민들은
+fmv,12F.TXT:460:6,12F.TXT,460,urged to remain indoors for a week. Stay tuned...,일주일 동안 실내에 머물 것을 권고받았습니다. 계속 소식 전하겠습니다...
+fmv,12G.TXT:100:0,12G.TXT,100,"And to recap our lead story, in the largest act of ",주요 소식을 다시 정리해 드립니다. 사상 최대 규모의
+fmv,12G.TXT:160:1,12G.TXT,160,"terrorism to date, the entire city of New York was",테러로 뉴욕 시 전체가
+fmv,12G.TXT:220:2,12G.TXT,220,obliterated by a small nuclear bomb.,소형 핵폭탄에 의해 파괴됐습니다.
+fmv,12G.TXT:280:3,12G.TXT,280,Government sources confirm that radiation levels ,정부 관계자들은 방사선 수치가
+fmv,12G.TXT:340:4,12G.TXT,340,"are slightly elevated, but they predict the danger ",약간 상승했지만 위험은
+fmv,12G.TXT:400:5,12G.TXT,400,should pass quickly. Citizens are urged to remain,곧 사라질 것으로 내다봤습니다. 시민들은
+fmv,12G.TXT:460:6,12G.TXT,460,indoors for a few weeks. Stay tuned....,몇 주 동안 실내에 머물 것을 권고받았습니다. 계속 소식 전하겠습니다...
+fmv,13A.TXT:20:0,13A.TXT,20,"Hey, Tin Man.  ","이봐, 양철 나무꾼."
+fmv,13A.TXT:70:1,13A.TXT,70,Know of anyone to buy some slightly used electronics?,잠깐 쓴 중고 전자 장비 살 사람 아는 데 없어? 아주 싼 건데?
+fmv,13A.TXT:140:2,13A.TXT,140,"I'm about to turn in my hacker's card, let me tell you.  ","나 이러다 해커 자격증 반납해야겠어, 정말이야. 이번 기습 작전에서 요요를 빼내려다가"
+fmv,13A.TXT:200:3,13A.TXT,200,I think I got hit by every sniffer the Consortium has.  ,컨소시엄의 추적자란 추적자는 죄다 달라붙은 것 같아.
+fmv,13A.TXT:260:4,13A.TXT,260,Fried our communication. I had switched everything out ,통신 회선까지 태워먹고 말이야. 우리 스파이와 하사 건 때문에
+fmv,13A.TXT:320:5,13A.TXT,320,"on account of our spying Sergeant, too...",전부 새로 교체해 놨는데..
+fmv,13C.TXT:0:0,13C.TXT,0,"No rest for the wicked, Captain.  ","악당은 쉴 틈도 없군, 대장."
+fmv,13C.TXT:60:1,13C.TXT,60,I just got word that Colonel Ely is still alive.  ,일리 대령이 아직 살아 있다는 연락을 방금 받았다.
+fmv,13C.TXT:120:2,13C.TXT,120,"He's for termination, but we might be able to get him.  ","내일 처형을 당할 예정이지만, 우리가 움직인다면 제때 구할 수 있겠지."
+fmv,13C.TXT:190:3,13C.TXT,190,I just don't think Cardova is up to it right now.,"카르도바를 보내고 싶어도, 지금은 이렇게 민감한 임무를 맡길 상태가 아닌 것 같아."
+fmv,13C.TXT:260:4,13C.TXT,260,I can't send someone in with you... no manpower.  ,"자네와 함께 누군가를 보내고 싶지만, 지금은 그럴 병력이 없어."
+fmv,13C.TXT:320:5,13C.TXT,320,"Make this one count, Captain...  ","이번 임무는 반드시 성공시켜, 대장..."
+fmv,13C.TXT:370:6,13C.TXT,370,I don't want to lose another good soldier.,더는 좋은 병사를 잃고 싶지 않아.
+fmv,13D.TXT:90:0,13D.TXT,90,"What's the status on our traitor, Lieutenant?","우리 배신자는 어떻게 됐나, 중위?"
+fmv,13D.TXT:150:1,13D.TXT,150,I trust you realize that the Chairman has a personal ,의장께서 이 탈주한 사일런서의 운명에
+fmv,13D.TXT:210:2,13D.TXT,210,interest in the fate of this rogue Silencer. ,개인적인 관심을 갖고 계신다는 건 알고 있겠지.
+fmv,13D.TXT:270:3,13D.TXT,270,"Captain, what a surprise. I seem to have under-estimated ","대장, 놀랍군. 내가 또 자네를 과소평가했나 보네."
+fmv,13D.TXT:330:4,13D.TXT,330,"you again. Or, more appropriately, I seem to have ","아니, 더 정확히는 내가"
+fmv,13D.TXT:390:5,13D.TXT,390,"over-estimated my soldiers. But, ",내 병사들을 과대평가한 거겠지. 하지만
+fmv,13D.TXT:450:6,13D.TXT,450,no matter. I know when to cut my losses and run.,상관없네. 손실을 정리하고 빠져야 할 때가 언제인지는 알아.
+fmv,13D.TXT:510:7,13D.TXT,510,"Of course this necessitates covering my tracks here,","물론 여기서 내 흔적을 지워야겠지만,"
+fmv,13D.TXT:570:8,13D.TXT,570,which should also be useful in convincing Central that,그렇게 하면 중앙부에
+fmv,13D.TXT:630:9,13D.TXT,630,you really were the spy after all.,결국 자네가 첩자였다고 믿게 만드는 데도 도움이 되겠지.
+fmv,13D.TXT:690:10,13D.TXT,690,I trust you said your good-byes before you departed.,떠나기 전에 작별 인사는 해뒀길 바라.
+fmv,13D.TXT:740:11,13D.TXT,740,There won't be anything left when the Blast PAC goes off.,폭파 팩이 터지면 아무것도 남지 않을 테니까.
+fmv,13D.TXT:800:12,13D.TXT,800,It is too bad that you chose to side with the Resistance.  ,저항군 편을 택했다니 유감이군. 대장.
+fmv,13D.TXT:860:13,13D.TXT,860,The Consortium is a far more lucrative investment.,컨소시엄이 훨씬 수익성 좋은 투자처인데 말이지.
+fmv,13D.TXT:920:14,13D.TXT,920,"So long, Captain.","잘 가게, 대장."
+fmv,13D.TXT:980:15,13D.TXT,980,It was fun while it lasted...,그동안 즐거웠어..
+fmv,13E.TXT:0:0,13E.TXT,0,Captain!,대장!
+fmv,13E.TXT:60:1,13E.TXT,60,Get me out of here! Major Vargas is a spy!,여기서 꺼내 줘! 바르가스 소령이 첩자야!
+fmv,13E.TXT:120:2,13E.TXT,120,She'll destroy the entire unit if we don't stop her!,막지 않으면 부대 전체를 파괴할 거라고!
+fmv,13E.TXT:180:3,13E.TXT,180,"If she makes it back, the Resistance has no chance.",난 내 부대원들에게 돌아가야 해. 그 여자가 중앙부에 돌아가면 저항군에 승산은 없어.
+fmv,13E.TXT:250:4,13E.TXT,250,Come on let's go!!,"어서, 가자고!!"
+fmv,13F.TXT:0:0,13F.TXT,0,One nice thing about being in this particular cell...  ,이 감방에 갇혀서 좋은 점이 하나 있긴 했어...
+fmv,13F.TXT:60:1,13F.TXT,60,I figured out the code. I've got a score with Vargas!,암호를 알아냈지. 가자고. 바르가스와 결판도 내야 하고!
+fmv,14A.TXT:60:0,14A.TXT,60,Central confirmed that the Vigilance Platform is now ,중앙부는 비질런스 플랫폼이 이제
+fmv,14A.TXT:120:1,14A.TXT,120,totally independent and fully operational.  ,완전히 독립했고 전면 가동 중이라고 확인했다.
+fmv,14A.TXT:180:2,14A.TXT,180,Draygan has informed all cities that they have 24 hours,드레이건 의장은 모든 도시에 24시간을 주고
+fmv,14A.TXT:240:3,14A.TXT,240," in which to comply with Consortium strictures, ",그 안에 컨소시엄의 요구를 따르지 않으면
+fmv,14A.TXT:300:4,14A.TXT,300,"or face total annihilation.  If we do not act now,",완전히 소멸시키겠다고 통보했다. 지금 움직이지 않으면
+fmv,14A.TXT:360:5,14A.TXT,360,the Resistance is doomed.,저항군은 끝장이다.
+fmv,14A.TXT:420:6,14A.TXT,420,All attempts to contact your unit directly have failed.,자네 부대와 직접 연락하려는 모든 시도는 실패했다.
+fmv,14A.TXT:480:7,14A.TXT,480,I am assuming that this is further work of the saboteur.,이것도 파괴 공작원의 짓으로 보고 있다.
+fmv,14A.TXT:540:8,14A.TXT,540,Our only chance to stop the Consortium's plans ,따라서 내가 자네에게 직접 연락했지. 컨소시엄의 계획을 막을 유일한 방법은
+fmv,14A.TXT:600:9,14A.TXT,600,is to attack the Platform directly.,플랫폼을 직접 공격하는 것뿐이다.
+fmv,14A.TXT:660:10,14A.TXT,660,You are to teleport to the Hawking Space Center.,자네가 호킹 우주센터로 텔레포트한다.
+fmv,14A.TXT:720:11,14A.TXT,720,The final shuttle is to depart in less than two hours.,마지막 셔틀이 두 시간도 안 돼 출발할 것이다.
+fmv,14A.TXT:780:12,14A.TXT,780,"Once you have secured the shuttle, we will transport ",셔틀을 확보하면 우리가
+fmv,14A.TXT:840:13,14A.TXT,840,soldiers to your location. You will be their leader,병력을 자네의 위치로 전송하겠다. 공격 작전 동안
+fmv,14A.TXT:900:14,14A.TXT,900,"during the assault.  Maxis, out.","자네가 그들을 지휘하게. 맥시스, 통신 종료."
+fmv,14B.TXT:30:0,14B.TXT,30,The spy had to get out a signal with Wizard's gear.,첩자는 위저드 장비로 신호를 보내야 했어.
+fmv,14B.TXT:90:1,14B.TXT,90,Staked out his station. Caught Vargas trying to contact,그래서 작업대를 지켰지. 바르가스가
+fmv,14B.TXT:150:2,14B.TXT,150,her Consortium pals and she tried to make a break for it.  ,컨소시엄에 연락하려다 들키자 도망치려 했어.
+fmv,14B.TXT:210:3,14B.TXT,210,She slammed me into that transporter beam.  ,"거의 해치울 뻔했는데, 그 여자가 날 수송 빔 안으로 밀어 넣었지."
+fmv,14B.TXT:270:4,14B.TXT,270,I'm coming to in their lock-up. The place is crawling ,정신 차려 보니 놈들 구금실이더군. 주변은
+fmv,14B.TXT:330:5,14B.TXT,330,with Troopers. There`s no way out!,병사들로 득실거렸어. 빠져나갈 방법이 없었어!
+fmv,14B.TXT:390:6,14B.TXT,390,But I should have been here!,하지만 난 여기에 있어야 했어!
+fmv,14B.TXT:450:7,14B.TXT,450,"These people were my, my friends,...",이 사람들은 내... 내 친구들이었고...
+fmv,14B.TXT:510:8,14B.TXT,510,...my family.  ,...내 가족이었어.
+fmv,14B.TXT:570:9,14B.TXT,570,"See, they were all I had left after the Consortium","컨소시엄이 페트라를 잿더미로 만든 뒤,"
+fmv,14B.TXT:630:10,14B.TXT,630,made Petra a paperweight. ,이 사람들이 내게 남은 전부였어.
+fmv,14B.TXT:690:11,14B.TXT,690,I'd figured it out quicker!  ,좀 더 빨리 알아챘어야 했어!
+fmv,14B.TXT:750:12,14B.TXT,750,I should have been with my people...,내 사람들과 함께 있었어야 했다고...
+fmv,14D.TXT:50:0,14D.TXT,50,"Captain, the Consortium has shut down the power grid","대장, 컨소시엄이 자네 지역의 전력망을"
+fmv,14D.TXT:110:1,14D.TXT,110,"in your area. We cannot complete the troop transfer, ",차단했다. 병력 전송을 완료할 수도 없고
+fmv,14D.TXT:170:2,14D.TXT,170,"nor can we extract you. Worse, that entire Sector has ",자네를 탈출시킬 수도 없다. 설상가상으로 그 섹터 전체도
+fmv,14D.TXT:230:3,14D.TXT,230,also been taken off-line. Your only avenue of escape is ,통신망에서 끊겼다. 유일한 탈출 수단은
+fmv,14D.TXT:290:4,14D.TXT,290,in the shuttle. There's no turning back. ,셔틀뿐이다. 이제 되돌아갈 수 없어.
+fmv,14D.TXT:350:5,14D.TXT,350,Central will feed mission objectives to your DataLink.,중앙부가 임무 목표를 데이터링크로 보내 주겠다.
+fmv,14D.TXT:410:6,14D.TXT,410,"Take out the Vigilance Platform, Captain; ","비질런스 플랫폼을 파괴하게, 대장."
+fmv,14D.TXT:470:7,14D.TXT,470,"you're the only chance we have.  Maxis, out.","자네만이 우리의 희망이야. 맥시스, 통신 종료."
+fmv,14E.TXT:50:0,14E.TXT,50,"I've patched this unit to get a ComLink, Captain.","이 장비를 손봐 컴링크를 연결했어, 대장."
+fmv,14E.TXT:110:1,14E.TXT,110,Wizard hit Vargas with a tracker before she shot him.,위저드가 총에 맞기 전에 바르가스에게 추적기를 붙였더라고.
+fmv,14E.TXT:170:2,14E.TXT,170,Central confirms the tracker's location.  ,추적 신호를 두 번 확인했고. 중앙본부에서도 추적기의 위치를 확인했어.
+fmv,14E.TXT:230:3,14E.TXT,230,It looks like she caught a shuttle out. Now she's...  ,그 여자는 셔틀을 타고 빠져나간 것 같아. 지금은...
+fmv,14E.TXT:290:4,14E.TXT,290,...on the Vigilance Platform.  ,...비질런스 플랫폼에 있어.
+fmv,14E.TXT:350:5,14E.TXT,350,"When you see her, put a bullet between her eyes for me.","야, 만나게 되면 내 몫으로 미간에 총알 하나 박아 줘."
+fmv,14E.TXT:410:6,14E.TXT,410,"And, eh.. by the way... ","그리고, 어... 그나저나..."
+fmv,14E.TXT:470:7,14E.TXT,470,"Thanks.  Brooks, out.","고마워. 브룩스, 통신 종료."
+fmv,15A.TXT:20:0,15A.TXT,20,"I don't understand, Major, how an officer of your caliber ","이해하지 못하겠네. 소령, 자네 정도 되는 장교가"
+fmv,15A.TXT:80:1,15A.TXT,80,has consistently failed to eliminate this traitor.,어떻게 이 배신자 하나를 아직도 제거하지 못했나.
+fmv,15A.TXT:140:2,15A.TXT,140,"With all the firepower of the Consortium at your disposal,",컨소시엄의 모든 화력을 마음대로 쓸 수 있는데도
+fmv,15A.TXT:200:3,15A.TXT,200,it is hard to give credit to the reports that this... ,그 탈주 사일런서가...
+fmv,15A.TXT:260:4,15A.TXT,260,"rogue Silencer is, even now, aboard the Vigilance Platform.",지금 비질런스 플랫폼에 있다는 보고를 믿기 어렵네.
+fmv,15A.TXT:320:5,15A.TXT,320,"However, given the state of the",하지만 셔틀 발사장의 상태를 보면
+fmv,15A.TXT:380:6,15A.TXT,380,"shuttle launch pad, I must concede that it is true.",사실이라고 인정할 수밖에 없겠군.
+fmv,15A.TXT:440:7,15A.TXT,440,I'm finding it exceedingly hard to ,자네에게 들인 비용을
+fmv,15A.TXT:500:8,15A.TXT,500,justify to the Appropriations Committee the money ,예산위원회에 정당화하기가
+fmv,15A.TXT:560:9,15A.TXT,560,"we have spent on you, Major. I fear the President ","갈수록 어려워지고 있네, 소령. 대통령도"
+fmv,15A.TXT:620:10,15A.TXT,620,is beginning to think that you were an ...,자네가 현명하지 못한 투자였다고
+fmv,15A.TXT:680:11,15A.TXT,680,unwise investment. ,생각하기 시작한 모양이야.
+fmv,15A.TXT:740:12,15A.TXT,740,"However, if you are able to secure the Platform ",하지만 이 위협으로부터 플랫폼을
+fmv,15A.TXT:800:13,15A.TXT,800,"from this threat, I should have little trouble insuring ","지켜낸다면, 우리의 투자를"
+fmv,15A.TXT:860:14,15A.TXT,860,that no one seeks to liquidate any investments...  ,너무 빨리 청산하자는 말은 나오지 않게
+fmv,15A.TXT:940:15,15A.TXT,940,prematurely.,만드는 건 어렵지 않을 걸세.
+fmv,15A.TXT:980:16,15A.TXT,980,Do I make myself clear?,내 말 이해했나?
+fmv,15A.TXT:1025:17,15A.TXT,1025,"Crystal clear, Chairman Draygan. For the record, ","명확합니다, 드레이건 의장님. 기록을 위해 말씀드리면"
+fmv,15A.TXT:1085:18,15A.TXT,1085,I fully appreciate the patronage of the Consortium.,저는 컨소시엄의 후원에 진심으로 감사하고 있습니다.
+fmv,15A.TXT:1145:19,15A.TXT,1145,I can prove that it`s still economically feasible to ,저에게 계속 투자하는 것이
+fmv,15A.TXT:1205:20,15A.TXT,1205,support your investment. I shall not disappoint you ,경제적으로 타당하다는 걸 증명하겠습니다. 다시는
+fmv,15A.TXT:1265:21,15A.TXT,1265,a second time.,실망시키지 않겠습니다.
+fmv,15A.TXT:1325:22,15A.TXT,1325,"That's right, Major.","그래야지, 소령."
+fmv,15B.TXT:50:0,15B.TXT,50,It is imperative that you make your way to the weapon ,반드시 7층의 무기 통제 시스템까지
+fmv,15B.TXT:110:1,15B.TXT,110,"control system on level seven, Captain. The Consortium ","도달해야 한다. 대장, 컨소시엄이"
+fmv,15B.TXT:170:2,15B.TXT,170,is commencing lock-on procedures for Kiev.  ,첫 번째 목표로 키이우를 향한 목표 고정 절차를 시작했다.
+fmv,15B.TXT:230:3,15B.TXT,230,"Take out the control computers, thereby the satellites.",자네가 제어 컴퓨터를 파괴하면 위성도 한 번에 무력화될 것이다.
+fmv,15B.TXT:290:4,15B.TXT,290,"Time is of the essence.  Maxis, out.","시간이 관건이다. 맥시스, 통신 종료."
+fmv,15C.TXT:60:0,15C.TXT,60,"We miscalculated the Consortium's timetable, Captain.","컨소시엄의 일정을 잘못 계산했다, 대장."
+fmv,15C.TXT:120:1,15C.TXT,120,Kiev... did not survive the Chairman's retribution.  ,키이우는... 의장의 보복으로 사라졌다.
+fmv,15C.TXT:200:2,15C.TXT,200,"If our calculations are correct, you have little time",계산이 맞다면 다음 도시를 잃기 전에
+fmv,15C.TXT:260:3,15C.TXT,260,"to get there before we lose another city.  Maxis, out.","도착할 시간은 얼마 남지 않았다. 맥시스, 통신 종료."
+fmv,15D.TXT:50:0,15D.TXT,50,Excellent work. We broke the Consortium stranglehold.,훌륭하다. 대장. 컨소시엄의 지배력을 잠시 끊어냈다.
+fmv,15D.TXT:110:1,15D.TXT,110,"To insure that we bring their plans to a complete halt,",우리가 놈들의 계획을 완전히 끝내려면
+fmv,15D.TXT:170:2,15D.TXT,170,you must destroy the entire Platform.,플랫폼 전체를 파괴해야 한다.
+fmv,15D.TXT:230:3,15D.TXT,230,"According to our scientists, the weakest point is its","우리 과학자들에 따르면, 이 구조물의 가장 취약한 부분"
+fmv,15D.TXT:290:4,15D.TXT,290,coolant system in the engineering section on level nine.,9층 공학 구역에 있는 냉각 시스템이다.
+fmv,15D.TXT:350:5,15D.TXT,350,"With the coolant system damaged or destroyed, ",냉각 시스템을 손상시키거나 파괴하면
+fmv,15D.TXT:410:6,15D.TXT,410,the lithium power core will quickly go super-critical.,리튬 동력 코어가 빠르게 초임계 상태에 빠질 거다.
+fmv,15D.TXT:470:7,15D.TXT,470,This will leave you only minutes to reach the life pods,하지만 그렇게 하면 12층의 구명 포드까지 도달할 시간이
+fmv,15D.TXT:530:8,15D.TXT,530,on level twelve. I wish there was another way to assure,몇 분밖에 남지 않아. 컨소시엄을 무너뜨릴 다른 방법이
+fmv,15D.TXT:590:9,15D.TXT,590,"the Consortium's downfall, Captain. But there isn't.  ","있었으면 좋겠지만, 대장. 다른 방법은 없다."
+fmv,15D.TXT:650:10,15D.TXT,650,"Good luck.  Maxis, out.","행운을 빈다. 맥시스, 통신 종료."
+fmv,15E.TXT:50:0,15E.TXT,50,"We just keep running into each other in strange places,","우린 참 이상한 곳에서 자꾸 마주치는군,"
+fmv,15E.TXT:110:1,15E.TXT,110,"don't we, Captain? You realize, that -- thanks to you --","안 그래, 대장? 당신 덕분에"
+fmv,15E.TXT:170:2,15E.TXT,170,my future with the WEC and the Resistance is finished.,WEC에서도 저항군에서도 내 미래는 끝났어.
+fmv,15E.TXT:230:3,15E.TXT,230,"However, I know of several out-of-the-way places",하지만 돈 있는 여자가 여왕처럼 살 수 있는
+fmv,15E.TXT:290:4,15E.TXT,290,where a woman with money can live like a queen.,외딴 곳을 몇 군데 알고 있지.
+fmv,15E.TXT:350:5,15E.TXT,350,And that's just exactly what I intend to do... ,그리고 난 바로 그렇게 살 생각이야...
+fmv,15E.TXT:410:6,15E.TXT,410,after I get rid of you. There's just one ,"너만 없애면, 남은 탈출 포드는"
+fmv,15E.TXT:470:7,15E.TXT,470,"life pod left, Silencer, and I have ","딱 하나뿐이야, 사일런서. 출입 카드는"
+fmv,15E.TXT:530:8,15E.TXT,530,"the access card. So let's settle this, ",내가 갖고 있다. 이제 이 일을 끝내보자고.
+fmv,15E.TXT:590:9,15E.TXT,590,once and for all...,확실하게 말이야...
+fmv,17A.TXT:0:0,17A.TXT,0,"Come on, come on, come on. Hello, hello, hello. ","여기요, 여기요, 여기요, 안녕하세요, 안녕하세요, 안녕하세요."
+fmv,17A.TXT:60:1,17A.TXT,60,Weasel's the name. Selling weapons is my game.,저는 위즐이라고 합니다. 무기 장사가 제 일이죠.
+fmv,17A.TXT:120:2,17A.TXT,120,"The finest of Consortium plunder brought to you at low, ",컨소시엄에서 털어 온 최고급 물건을 아주 싸게
+fmv,17A.TXT:180:3,17A.TXT,180,"low prices. Hey, a man's got to pay his people!",드립니다. 그래도 직원들 월급은 줘야죠!
+fmv,17A.TXT:240:4,17A.TXT,240,"Also, I`ve got to take care of my little baby, baby.","그리고 제 귀여운 아기도 먹여 살려야 하고요, 우리 아기."
+fmv,17A.TXT:300:5,17A.TXT,300,"This stuff isn't easy to come by either, you know?",이런 물건 구하기도 쉽지 않다니까요?
+fmv,17A.TXT:360:6,17A.TXT,360,"So, tell me, Captain, what can I do for you today?","그래서 대장님, 오늘은 뭘 도와드릴까요?"
+fmv,18A.TXT:0:0,18A.TXT,0,Salutations. The Weasel's here with the gear!,반갑습니다! 장비를 들고 위즐이 왔습니다!
+fmv,18A.TXT:60:1,18A.TXT,60,Everything your destructive little heart could want.,파괴 본능을 채워 줄 건 뭐든 있죠.
+fmv,18A.TXT:120:2,18A.TXT,120,"Big guns, little guns and Blast PACs in between.","큰 총, 작은 총, 그 사이엔 폭파 팩까지."
+fmv,18A.TXT:180:3,18A.TXT,180,Peruse the merchandise and we`ll get down to business.,상품을 천천히 둘러보시고 거래해 보죠.
+fmv,18A.TXT:240:4,18A.TXT,240,"Hm, what will it be today, Captain?","흠, 오늘은 뭘로 하시겠습니까, 대장님?"
+fmv,18B.TXT:10:0,18B.TXT,10,"Ah, there you are. Never fear, the Weasel is here!","아, 오셨군요. 걱정 마세요, 위즐이 여기 있습니다!"
+fmv,18B.TXT:120:1,18B.TXT,120,There have been some prime pickings at the Consortium trough.,컨소시엄 먹이통을 뒤져 쓸 만한 물건을 좀 건졌죠.
+fmv,18B.TXT:180:2,18B.TXT,180,"Look around. If you don't see what you want, I can get it.",둘러보세요. 원하는 게 안 보이면 제가 구해 드리죠.
+fmv,18B.TXT:240:3,18B.TXT,240,"So, what are you in the market for today, Captain?","그래서 오늘은 뭘 찾으십니까, 대장님?"
+fmv,18C.TXT:0:0,18C.TXT,0,"Oh, Captain, how nice to see you... come, come, come!","오, 대장님! 반갑습니다... 어서, 어서, 어서 오세요!"
+fmv,18C.TXT:60:1,18C.TXT,60,I've got a few toys today that just might suit your fancy.,오늘은 마음에 드실 만한 장난감 몇 개가 있어요.
+fmv,18C.TXT:220:2,18C.TXT,220,I picked these up with you in mind. They`re beautiful things.,대장님 생각을 하면서 들여온 겁니다. 정말 멋진 물건들이죠.
+fmv,18C.TXT:280:3,18C.TXT,280,It pays to stock the finest of wares for customers like you.,대장님 같은 손님을 위해선 최고급 상품을 쌓아 둬야죠.
+fmv,18C.TXT:340:4,18C.TXT,340,I've got the best deals this side of the WEC stock exchange.,WEC 증권시장 부럽지 않은 최고의 조건이죠.
+fmv,18C.TXT:400:5,18C.TXT,400,Care to have a look? Have a look. Have a look.,"한 번 보시죠. 보세요, 보세요."
+fmv,18D.TXT:0:0,18D.TXT,0,Don`t tell me. Don`t tell me. I know what you want.,말하지 마세요. 말하지 마세요. 뭘 원하는지 압니다.
+fmv,18D.TXT:60:1,18D.TXT,60,"Because of all the Consortium activity of late, ",요즘 컨소시엄 활동이 워낙 심해서
+fmv,18D.TXT:120:2,18D.TXT,120,"the shipment I was expecting, it didn't make it. No.",기다리던 물량이 못 왔어요. 못 왔다고요.
+fmv,18D.TXT:180:3,18D.TXT,180,"My stocks are extremely low, you might not find everything.",재고가 바닥이라 원하는 게 전부 있진 않을 겁니다.
+fmv,18D.TXT:240:4,18D.TXT,240,"I`m sorry about that. But these things happen, you know?",죄송합니다. 하지만 이런 일도 있는 법이잖아요?
+fmv,18D.TXT:300:5,18D.TXT,300,Do you see anything you like?,마음에 드는 게 있습니까?
+fmv,18E.TXT:0:0,18E.TXT,0,"What's a businessman to do these days, I ask you?",요즘 같은 때 장사꾼이 뭘 어쩌겠습니까?
+fmv,18E.TXT:60:1,18E.TXT,60,No help from the Resistance. I can't go to the Consortium ,"저항군은 지원도 안 해 주고, 그렇다고 컨소시엄에"
+fmv,18E.TXT:120:2,18E.TXT,120,"for a small business loan, now can I?",소상공인 대출을 신청할 수도 없잖아요?
+fmv,18E.TXT:180:3,18E.TXT,180,That's a good idea!,그거 괜찮은 생각이네요!
+fmv,18E.TXT:240:4,18E.TXT,240,"Until times change, this is all I've got for you, Captain.","세상이 나아질 때까진 이게 전부입니다, 대장님."
+fmv,18E.TXT:300:5,18E.TXT,300,Please buy something to help poor Weasel? Would you? ,불쌍한 위즐 돕는다고 생각하고 하나 사 주시죠?
+fmv,18F.TXT:0:0,18F.TXT,0,"Oh, poor timing, Captain.","아이고, 때가 안 좋군요, 대장님."
+fmv,18F.TXT:60:1,18F.TXT,60,"Ah, good!","아, 좋습니다!"
+fmv,18F.TXT:110:2,18F.TXT,110,I've been doing big business with your compatriots lately.,요즘 대장님 동료들하고 장사가 아주 잘됐거든요.
+fmv,18F.TXT:170:3,18F.TXT,170,"Shh, careful.","쉿, 조심하세요."
+fmv,18F.TXT:210:4,18F.TXT,210,I just can't keep enough stocked for the way you fight.,여러분 전투 속도엔 재고가 따라가질 못해요.
+fmv,18F.TXT:270:5,18F.TXT,270,"So, everything's pretty picked over.",그래서 물건이 거의 다 빠졌어요.
+fmv,18F.TXT:330:6,18F.TXT,330,But you're welcome to look around.,그래도 편하게 둘러보세요.
+fmv,18F.TXT:390:7,18F.TXT,390,What'll it be?,뭘 드릴까요?
+fmv,19A.TXT:0:0,19A.TXT,0,"Yes, yes. Excellent choice. Excellent choice, Captain!","네, 네. 좋은 선택입니다. 정말 좋은 선택이에요, 대장님!"
+fmv,19A.TXT:60:1,19A.TXT,60,I sell quite a number of those.,그 물건은 꽤 많이 나갑니다.
+fmv,19A.TXT:120:2,19A.TXT,120,How many do you want? I can get them by the gross.,몇 개나 필요하세요? 대량으로도 구해 드릴 수 있어요.
+fmv,19B.TXT:30:0,19B.TXT,30,Very good choice. That's one of the finest items I carry.,아주 좋은 선택입니다. 제가 파는 물건 중에서도 최고급이죠.
+fmv,19B.TXT:90:1,19B.TXT,90,"Quite a demand for them, you know what I mean?",수요가 꽤 많아요. 무슨 말인지 아시죠?
+fmv,19B.TXT:150:2,19B.TXT,150,I'm not sure how many I have left...  ,몇 개 남았는지 잘 모르겠네요...
+fmv,19B.TXT:210:3,19B.TXT,210,How many will you be needing?,몇 개나 필요하십니까?
+fmv,19C.TXT:25:0,19C.TXT,25,Let's not waste each other's time. Buy something or move on!,서로 시간 낭비하지 맙시다. 살 거면 사고 아니면 가세요!
+fmv,19C.TXT:130:1,19C.TXT,130,There are other customers waiting. There. There. There. ,"기다리는 손님이 또 있습니다. 저기, 저기, 저기예요."
+fmv,19C.TXT:190:2,19C.TXT,190,"So, what'll it be? Are you interested or not?","그래서 어떻게 하시겠어요? 관심 있습니까, 없습니까?"
+fmv,19D.TXT:20:0,19D.TXT,20,"Listen, I wouldn't be so picky, if I were you, Captain.",제가 대장님이라면 그렇게 까다롭게 굴진 않겠습니다.
+fmv,19D.TXT:80:1,19D.TXT,80,"Not the best merchandise, but it's the only deal in town.",최고급은 아니지만 이 동네에선 이것뿐입니다.
+fmv,19D.TXT:140:2,19D.TXT,140,"The Consortium has better equipment, but their pension plan ",컨소시엄 장비가 더 좋긴 하지만 거긴 연금 제도가
+fmv,19D.TXT:200:3,19D.TXT,200,"sucks, sucks! You know what I mean? Sucks! ","형편없죠, 형편없어! 아시겠어요? 진짜 형편없다고요!"
+fmv,19D.TXT:260:4,19D.TXT,260,So maybe you'd like something else instead?,그러니 대신 다른 물건은 어떻습니까?
+fmv,19E.TXT:0:0,19E.TXT,0,"Excellent choice, Captain. I sell quite a number of those.","훌륭한 선택입니다, 대장님. 그건 꽤 많이 팔리는 물건이죠."
+fmv,19E.TXT:60:1,19E.TXT,60,How many do you want?,몇 개나 원하세요?
+fmv,20A.TXT:0:0,20A.TXT,0,Very well.,좋습니다.
+fmv,20A.TXT:45:1,20A.TXT,45,As soon as I get confirmation that this little transaction ,이 거래가 계좌에서
+fmv,20A.TXT:105:2,20A.TXT,105,"has cleared your account, I'll have it dropped off.",승인됐다는 확인이 오면 바로 보내 드리죠.
+fmv,20A.TXT:200:3,20A.TXT,200,Standard procedure. It doesn't pay to be too trusting.,원래 절차죠. 사람을 너무 믿으면 손해를 보죠.
+fmv,20B.TXT:0:0,20B.TXT,0,It's a pleasure to do business with such a good customer.,이렇게 좋은 손님과 거래하는 건 언제나 즐겁죠.
+fmv,20B.TXT:60:1,20B.TXT,60,"You, you. ","대장님, 바로 대장님 말입니다."
+fmv,20B.TXT:120:2,20B.TXT,120,I'll have your purchase unloaded and delivered to you.,구매하신 물건을 내려서 바로 보내 드리겠습니다.
+fmv,20B.TXT:180:3,20B.TXT,180,"Service with a smile, that's what I always say...",웃으며 모시는 게 제 신조죠...
+fmv,20C.TXT:0:0,20C.TXT,0,"Sorry, Captain, but I don't take the Consortium Express Card.","죄송하지만 컨소시엄 익스프레스 카드는 안 받습니다, 대장님."
+fmv,20C.TXT:70:1,20C.TXT,70,"Just cold, hard credits, if you please.",현금처럼 확실한 크레딧만 받죠.
+fmv,20C.TXT:150:2,20C.TXT,150,Perhaps there's something else I could interest you in... ,대신 다른 걸 권해 드릴 수도 있죠...
+fmv,20C.TXT:220:3,20C.TXT,220,"Something you could afford, maybe.",지금 형편에 맞는 물건으로요.
+fmv,20D.TXT:25:0,20D.TXT,25,"I`m sorry, but I'm afraid that won't clear your account.  ",죄송하지만 잔액이 모자라겠는데요.
+fmv,20D.TXT:85:1,20D.TXT,85,"I'd let you owe me, but it's just not good business, you know?",외상도 해 드리고 싶지만 장사란 게 그렇잖아요?
+fmv,20D.TXT:145:2,20D.TXT,145,"Big darkness, come soon.",큰 어둠이 곧 온다.
+fmv,20D.TXT:240:3,20D.TXT,240,Perhaps there's something a little less... ,조금 덜...
+fmv,20D.TXT:300:4,20D.TXT,300,pricey you'd care for right now?,비싼 걸로 보시겠어요?
+fmv,21A.TXT:60:0,21A.TXT,60,"So, have you made up your mind? Is this what you want?","자, 결정하셨습니까? 이걸 원하시는 거죠?"
+fmv,21B.TXT:25:0,21B.TXT,25,"You do understand it, don`t you? I don't accept returns. ",아시죠? 반품은 안 됩니다.
+fmv,21B.TXT:85:1,21B.TXT,85,"So, you're sure about this?",정말 이걸로 하시겠습니까?
+fmv,21B.TXT:145:2,21B.TXT,145,Baby?,우리 아가?
+fmv,21C.TXT:0:0,21C.TXT,0,"Ah, another satisfied customer.","아, 또 한 분의 만족한 고객이군요."
+fmv,21C.TXT:50:1,21C.TXT,50,It's always a pleasure serving the Resistance. I hate those. ,저항군을 모시는 건 언제나 즐겁습니다. 난 저놈들이 싫거든요.
+fmv,21C.TXT:110:2,21C.TXT,110,"Anything else I can do for you, Captain?","더 필요한 건 없으십니까, 대장님?"
+fmv,21D.TXT:0:0,21D.TXT,0,"Only the best for you, Captain! Remember, tell your friends:",대장님께는 최고만 드립니다! 친구들에게도 말해 주세요.
+fmv,21D.TXT:60:1,21D.TXT,60,Come see Weasel for your one stop weapons shop.  ,무기는 위즐 한 곳이면 끝이라고요.
+fmv,21D.TXT:120:2,21D.TXT,120,Is there anything else I could provide for you today?,오늘 더 필요한 건 없으세요?
+fmv,21E.TXT:0:0,21E.TXT,0,I should have known. I should have known. ,이럴 줄 알았어. 이럴 줄 알았다니까.
+fmv,21E.TXT:60:1,21E.TXT,60,"I know it's hard to make up your mind, but I need to go on.",결정하기 어렵겠지만 저도 장사는 계속해야죠.
+fmv,21E.TXT:120:2,21E.TXT,120,Can`t you see? They`re here now. ,안 보여요? 놈들이 지금 여기 와 있다고요.
+fmv,21E.TXT:230:3,21E.TXT,230,Is there something else you're interested in right now?  ,다른 물건도 한 번 보시겠어요?
+fmv,21F.TXT:0:0,21F.TXT,0,"Changed your mind, huh?  ",마음이 바뀌셨군요?
+fmv,21F.TXT:80:1,21F.TXT,80,"Well, everyone's got the right, I guess. ","뭐, 누구나 그럴 권리는 있겠죠."
+fmv,21F.TXT:140:2,21F.TXT,140,Captain?,대장님?
+fmv,H01.TXT:0:0,H01.TXT,0,"Rebel headquarters, Echo Sector.","저항군 본부, 에코 구역."
+fmv,O01.TXT:600:0,O01.TXT,600,Congratulations traitor. You have unraveled my plans,"축하한다, 배신자. 저항군을 분쇄하려던 내 계획을"
+fmv,O01.TXT:670:1,O01.TXT,670,to crush the Resistance ... for now. I shall be,망쳐 놨군... 지금은 말이지. 덕분에 난
+fmv,O01.TXT:730:2,O01.TXT,730,forced to spend months in Senate hearings about Kiev's,"키이우 파괴 건으로 몇 달씩 상원 청문회에 끌려다니게 됐고,"
+fmv,O01.TXT:790:3,O01.TXT,790,"destruction, not to mention reinforcing the public's",게다가 이번 사태에서 고티에 대통령의 조치가
+fmv,O01.TXT:850:4,O01.TXT,850,opinion of President Gauthier's actions in this matter.,옳았다는 여론까지 굳어지겠지.
+fmv,O01.TXT:920:5,O01.TXT,920,"So, as a way of expressing my gratitude for your",그러니 때맞춰 수고해 준 데 대한
+fmv,O01.TXT:980:6,O01.TXT,980,"timely service, I shall allow you your small victory.","감사로, 이번 작은 승리는 허락해 주마."
+fmv,O01.TXT:1040:7,O01.TXT,1040,"But rest assured, Silencer, I shall not","하지만 명심해라, 사일런서."
+fmv,O01.TXT:1100:8,O01.TXT,1100,forget about you ... and the world is a,난 널 잊지 않을 거다...
+fmv,O01.TXT:1160:9,O01.TXT,1160,small place to hide.,이 세상은 숨기엔 아주 좁으니까.
+fmv,T02.TXT:150:0,T02.TXT,150,What good will that do?,그게 무슨 소용인데?
+fmv,T02.TXT:185:1,T02.TXT,185,"Oh, man! We shouldn't have let them go.",이런... 그들을 그냥 보내 주지 말았어야 했어.
+fmv,T02.TXT:235:2,T02.TXT,235,"Shut up, Vittek! They were civilians, not rebels.  ","닥쳐, 비텍! 그 사람들은 민간인이었어. 반군이 아니었다고."
+fmv,T02.TXT:285:3,T02.TXT,285,You keep makin' noise and Command will nail us.,네가 계속 떠들면 지휘부가 우릴 조질 거야.
+fmv,T02.TXT:335:4,T02.TXT,335,Command ordered the vetron unit to take out our team!,너 탄피 봤지? 그건 반군의 기습이 아니야. 지휘부가 베트론을 보내 우리 팀을 제거하려 한 거야!
+fmv,T02.TXT:385:5,T02.TXT,385,Friendly fire. They just stepped into the wrong line.,"아군 오사야, 그놈들이 사선에 잘못 들어온 것뿐이라고."
+fmv,T02.TXT:435:6,T02.TXT,435,Friendly fire! Command tried to kill us for letting them go. ,아군 오사라고? 그 사람들을 놓아줬다고 지휘부가 우릴 죽이려 한 거야!
+fmv,T02.TXT:485:7,T02.TXT,485,"Oh man, we've done it now. We'll be fragged for sure!","맙소사, 이제 우리 진짜 큰일 났다. 우린 틀림없이 처형당할 거야!"
+fmv,T02.TXT:535:8,T02.TXT,535,Quiet! Nobody's going down! Just keep your motion ...,조용히 해! 아무도 죽지 않을 거야! 아무튼 계속 움직여...
+fmv,T02.TXT:585:9,T02.TXT,585,We can't go home! You heard what happened to Owens when...,우린 돌아갈 수 없어! 너도 오웬스가 어떻게 됐는지 들었잖아...
+fmv,T02.TXT:635:10,T02.TXT,635,"Yes we can! All right. We didn't find any rebels, ","돌아갈 수 있어! 좋아. 우린 반군을 발견하지 못한 거고,"
+fmv,T02.TXT:685:11,T02.TXT,685,"so we couldn't have let them go, right?",그러니 놓아준 반군도 없는 거야. 알겠어?
+fmv,T02.TXT:715:12,T02.TXT,715,I got a bad feeling about this.,이거 안 좋은 예감이 드는데...
+fmv,Z01.TXT:0:0,Z01.TXT,0,"Hello, Captain. Would you care to join me for a drink?","안녕하세요, 대장. 한잔 같이하시겠어요?"
+fmv,Z02.TXT:0:0,Z02.TXT,0,"So, Tin Man. How was your day?","그래, 양철 나무꾼. 오늘 하루는 어땠어?"

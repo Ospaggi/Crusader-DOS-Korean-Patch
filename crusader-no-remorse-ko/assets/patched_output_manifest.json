@@ -1,0 +1,573 @@
+{
+  "version": "0.10.78",
+  "file_count": 139,
+  "policy": {
+    "include": "deterministic patched game files only",
+    "exclude": [
+      "CRUSADER.CFG",
+      "SAVEGAME",
+      "backup directories",
+      "source media",
+      "patcher files"
+    ]
+  },
+  "files": {
+    "CRUSADER.EXE": {
+      "sha256": "b2cae0dd8d3438f937e4b48acb310a135a12d4d3d8c09fa4b771cf630b807bc6",
+      "size": 1002512
+    },
+    "USECODE/EUSECODE.FLX": {
+      "sha256": "7023eef2807e93d453449a5d522821ab06d174f729f81a002068c3ebe92f51f0",
+      "size": 556613
+    },
+    "STATIC/FONTS.FLX": {
+      "sha256": "3065907c12bf004a89b5ce2b30c512da7a97017569a94745256d4898dfbf17a1",
+      "size": 748897
+    },
+    "STATIC/GUMPS.FLX": {
+      "sha256": "da31053c50faf8f054168a78be349179aba19537b3ec543926323024049780d0",
+      "size": 519259
+    },
+    "FLICS/01A.TXT": {
+      "sha256": "281318bbaf85e82019f3c0fc3df6295104c4dfc85fa156e619eae464f41172fd",
+      "size": 856
+    },
+    "FLICS/01B.TXT": {
+      "sha256": "4910e112fb7004805a38dcda488b542f1bb8cc196e833dc3f94bbc01ef257168",
+      "size": 435
+    },
+    "FLICS/01C.TXT": {
+      "sha256": "d682da8c2081cbe4d2545a0886d7ec2376f5445bfaffcc79c51614da84070ed7",
+      "size": 384
+    },
+    "FLICS/01D.TXT": {
+      "sha256": "404f2f643fefd0a0becf351e6fa80c4e98a09b86c2ba5d0b154c85d70d2cc9bd",
+      "size": 1062
+    },
+    "FLICS/01E.TXT": {
+      "sha256": "1bbf27e286cc7dc207ca361672e3a0a5b41892afeaab35f01e9b86bc18f95ce1",
+      "size": 362
+    },
+    "FLICS/02B.TXT": {
+      "sha256": "4fbdc01adde4e5a566a7c1087fd97a97dc57a795e6172b78fa5ac53e75aceebf",
+      "size": 699
+    },
+    "FLICS/02C.TXT": {
+      "sha256": "48ceee9716c5242ff9f29c49952ab235e7b8ef6faf05f1403a3394c1a7c3ae32",
+      "size": 438
+    },
+    "FLICS/02D.TXT": {
+      "sha256": "d2d35ca205d29db2ad0f004cf47bc0069abd95cfeb20067cda27121ee03e83ee",
+      "size": 232
+    },
+    "FLICS/02E.TXT": {
+      "sha256": "16c1e94c9c9b350a2b3838c144a3404b091856e5a2ad49c8120c1b48027ce532",
+      "size": 445
+    },
+    "FLICS/02F.TXT": {
+      "sha256": "606e7016c433a158a71218a63386e88c28e0ed6fdb682eae56767e535804e8bd",
+      "size": 637
+    },
+    "FLICS/02G.TXT": {
+      "sha256": "e156f817999ce8526f27926f28574ffa745c271c20b0a494b32219f5eb91b8de",
+      "size": 384
+    },
+    "FLICS/02H.TXT": {
+      "sha256": "9b8dfbcb7d4164794f520159bcf80cb2d5d87b7cde0629652257087016b0a625",
+      "size": 586
+    },
+    "FLICS/02I.TXT": {
+      "sha256": "dff1485642c31837e969674e02a105f27628fa8dd652049ab22aebcc6c66d3d1",
+      "size": 498
+    },
+    "FLICS/02J.TXT": {
+      "sha256": "77ccb07ec71e09fdfae070de9bb34fbe48aa42ca32e1ea2e3704f217e36a9cb5",
+      "size": 292
+    },
+    "FLICS/02K.TXT": {
+      "sha256": "ef1920c1ac893039cfae470b0654938f9522bb81f140600fa4b9e4c2cebc711a",
+      "size": 316
+    },
+    "FLICS/03A.TXT": {
+      "sha256": "1d2de0bda15af8419bb79d961d60ff459de32850760cf590ba69f3bd64ce7c17",
+      "size": 146
+    },
+    "FLICS/03C.TXT": {
+      "sha256": "c71f9136453b0d27efc0ab4d1673b8498b2759fb21c0cb2d19a50aafe3b34118",
+      "size": 591
+    },
+    "FLICS/03D.TXT": {
+      "sha256": "a99102f59e4c4e2689a747134d43089ac55ec87bdcc44befb3660f1443d13001",
+      "size": 415
+    },
+    "FLICS/03E.TXT": {
+      "sha256": "6401e23fcfffceb973ceb9a4eceeec11ff55c3e97c405baf07e84cc16436d6b6",
+      "size": 244
+    },
+    "FLICS/03F.TXT": {
+      "sha256": "d9fd9597f0ebdd11f83a1d56e53023e77a6a36e066e6e3c1b691d468c9b5b16d",
+      "size": 779
+    },
+    "FLICS/03G.TXT": {
+      "sha256": "2fd9566855a51ac340eed663af4c947a4d9badfc9e2032a9a2a88830a21cfd95",
+      "size": 398
+    },
+    "FLICS/03H.TXT": {
+      "sha256": "2de07300834b48f002e59257b1f505a2724e54e115cb4d02b7ac9cfe368f810f",
+      "size": 622
+    },
+    "FLICS/03I.TXT": {
+      "sha256": "693301eaedb546c2d2d2abeb9461efb60c4a005dbd5da1c04245809b71452053",
+      "size": 269
+    },
+    "FLICS/03J.TXT": {
+      "sha256": "b36d06a89fca12cc3e359095c83b38b9bd62d37737afdd58a435783ea93c9a4b",
+      "size": 304
+    },
+    "FLICS/04A.TXT": {
+      "sha256": "75d85d1e6cc099fb335af59918d5a178f3aa453411387762bbd9b29ebc9914c2",
+      "size": 498
+    },
+    "FLICS/04B.TXT": {
+      "sha256": "6743846ad1b0078bd38614125dabdccdf7b4b800bae1106fd27365e346af1c0c",
+      "size": 539
+    },
+    "FLICS/04C.TXT": {
+      "sha256": "3e42abd0194c773a4923493e8b5500e25e41ef333164b43d8556926a8e445e84",
+      "size": 736
+    },
+    "FLICS/04D.TXT": {
+      "sha256": "442e927236b4550b1f148a4aaf6cec7cc9002270142d027d85a3c8c9f4d52a61",
+      "size": 625
+    },
+    "FLICS/04E.TXT": {
+      "sha256": "6356777ed12be56c6a5bf4a115fd30c75639c2dc2b0912b863ec408733e7194d",
+      "size": 987
+    },
+    "FLICS/04F.TXT": {
+      "sha256": "c8dc3b03e6742806724c7e60e1471e687651ccb8c7050acdd818d113afc6bee5",
+      "size": 470
+    },
+    "FLICS/04G.TXT": {
+      "sha256": "a612e3f51735ed8ec563b8e5864d0f8c0a60cf342ed203b7aa6e7bad5e4328a6",
+      "size": 654
+    },
+    "FLICS/04H.TXT": {
+      "sha256": "e95c081649cdde795dad8843b5ef15b680998315cd668991add76bcd41624e27",
+      "size": 492
+    },
+    "FLICS/05A.TXT": {
+      "sha256": "830f4f21a7e837f8da4be0388cb4d8269b2a1198f149eb61579057705095529f",
+      "size": 471
+    },
+    "FLICS/05B.TXT": {
+      "sha256": "f65930ce54264f015dee9dfb6b8386cbee3d37c1d9a302e559e39274be51adf6",
+      "size": 431
+    },
+    "FLICS/05C.TXT": {
+      "sha256": "f101298b472adf453d7c40c56a2a22292a45e848b8c81aef9701fd8e7b7db957",
+      "size": 600
+    },
+    "FLICS/05D.TXT": {
+      "sha256": "d769391955004b45a09a17466c653f0d9465145c13cfe1caca1006fed6ffbb54",
+      "size": 325
+    },
+    "FLICS/05E.TXT": {
+      "sha256": "348f3bb1df7b81c11c0a0f1a0c9f5178934abaade7806a0e0e0683aafaa8db11",
+      "size": 923
+    },
+    "FLICS/05F.TXT": {
+      "sha256": "bc019ecae4b6e9e51950bd5b40492e6169266b8250e82fca21495f3213bbc02a",
+      "size": 585
+    },
+    "FLICS/05G.TXT": {
+      "sha256": "b3fca3c2c203acdb001243a6c77c4bec22bd6bea5b719355e517266f61d16bee",
+      "size": 785
+    },
+    "FLICS/05H.TXT": {
+      "sha256": "75d83340be292b9a7db73005f4bfe069113c6c041272430aa8ae59b57ca8dff9",
+      "size": 493
+    },
+    "FLICS/06A.TXT": {
+      "sha256": "5630baa7c47bb31bd01f974139abd0f47811e503f6b462f8bd6dc977dc471354",
+      "size": 727
+    },
+    "FLICS/06B.TXT": {
+      "sha256": "2613bf1c9a30a71ccad5ba50a3d623fbf14dc1bcfc4f3eda06fc5dc102b968da",
+      "size": 450
+    },
+    "FLICS/06D.TXT": {
+      "sha256": "5daf9d850aa005b854a745997837c29a2001180c28bbeb8f2148fff0548ad9bc",
+      "size": 373
+    },
+    "FLICS/06E.TXT": {
+      "sha256": "0be0be8389ff3f734c798a5a0935db741eeb1973bb0363bd206a1089cd8e6a0c",
+      "size": 729
+    },
+    "FLICS/06F.TXT": {
+      "sha256": "7b2b3eb49d08430e0a9bed4d9050c424438724656c401d1155beaf6597e016d8",
+      "size": 253
+    },
+    "FLICS/06G.TXT": {
+      "sha256": "f89f7218796d1281bbc60493e3908658fa9d02a00c0a8d4eff184f261ef92200",
+      "size": 572
+    },
+    "FLICS/06H.TXT": {
+      "sha256": "932677f4e8c6f7105b8bddd83dd8a385f44356b22ab8fd15150488cf95f72287",
+      "size": 357
+    },
+    "FLICS/06I.TXT": {
+      "sha256": "d701ac5571f0c7fa9c26b15391e47825785131a0d1f48bd93678a95f78c0d095",
+      "size": 211
+    },
+    "FLICS/06J.TXT": {
+      "sha256": "d0f7f830cd12071ea15ddd243ea789fcd37541d22af4ae439f0f9ace497c16e7",
+      "size": 485
+    },
+    "FLICS/07A.TXT": {
+      "sha256": "459aca3bb82982987b33f3ea3728ec988d1996aaebc7e992f634921f3b8b8923",
+      "size": 515
+    },
+    "FLICS/07B.TXT": {
+      "sha256": "da2ebfe4bae2c1c1cf82cb80066a55ceeb30bc6d74c0ad73de9cba3c8bc6c9fc",
+      "size": 415
+    },
+    "FLICS/07C.TXT": {
+      "sha256": "051353b0fe36dc0fdb056c19b3f1f97861b6bc7016ffd6a298e5d105e63952e6",
+      "size": 669
+    },
+    "FLICS/07D.TXT": {
+      "sha256": "37167b562f4bfb6ec066e26493360f2a8b7fd87271a2553d361c30987ef6d039",
+      "size": 644
+    },
+    "FLICS/07E.TXT": {
+      "sha256": "8238687182f7e8ec53d95aa632762f190401314493413c3f3f038b39c845cc8a",
+      "size": 453
+    },
+    "FLICS/07F.TXT": {
+      "sha256": "cd1a9ba6baccb1599347ece827d0cde49aa39740a695d882dd6e00fb45be6cc0",
+      "size": 583
+    },
+    "FLICS/08A.TXT": {
+      "sha256": "273fd5e10edca85e44bca4cdae88b2df910466a8b04c6dca332c9619f735afe9",
+      "size": 780
+    },
+    "FLICS/08B.TXT": {
+      "sha256": "f571168a32d94b4dc9b6785dfa84fdc57af29c47a3d4e0d578bd84c137b3d2d7",
+      "size": 480
+    },
+    "FLICS/08C.TXT": {
+      "sha256": "794a3dd0d0409dc9e052bf2df5b19233ea1003ccf26fd205cce2210d7665dbb7",
+      "size": 312
+    },
+    "FLICS/08D.TXT": {
+      "sha256": "788419762d0c7b7e5897541444c6a6a5ce5ed3ec5755afba525af21b14a3aace",
+      "size": 735
+    },
+    "FLICS/08E.TXT": {
+      "sha256": "2ad7b23ecc43629b2f60fe2b1c1c1bfa21e64579b1245316e3f1636e4374f1ee",
+      "size": 430
+    },
+    "FLICS/08F.TXT": {
+      "sha256": "95215344934186f80181dbb8044c66c47e89a7c39f5182cf43c2b085de1ca39a",
+      "size": 410
+    },
+    "FLICS/08G.TXT": {
+      "sha256": "f63c1d7b22936b4f0da5a82705b0058d8ebffec1fb79cff05422fda6f1c656b9",
+      "size": 104
+    },
+    "FLICS/08H.TXT": {
+      "sha256": "65e0b54ea76e71447293d0e504576a1044516360ab5057ad02f581564e0025c9",
+      "size": 435
+    },
+    "FLICS/08I.TXT": {
+      "sha256": "ce8124a748bd86d494a381242bb208ce37f7d9f765c18e2c4db1ca17b521b1ae",
+      "size": 1767
+    },
+    "FLICS/08J.TXT": {
+      "sha256": "f87b1f7b56ac03832fbb9d13c67e4f45cfcb4ed4f8d6a58109a8dcace73e4acd",
+      "size": 380
+    },
+    "FLICS/09A.TXT": {
+      "sha256": "b89708f72f63257ebdf6250f4063dd7e8a5dbb47d21a58d2657128c5f37828c2",
+      "size": 410
+    },
+    "FLICS/09B.TXT": {
+      "sha256": "b053719089f77bc1fe82742eda5e43254bdf2bd83f4637e6d7aad6aad30af8ce",
+      "size": 228
+    },
+    "FLICS/09C.TXT": {
+      "sha256": "ab9554fcbead297194654c60bd64117146d9fdc32d9f6455b5904a2f4df1d165",
+      "size": 349
+    },
+    "FLICS/09D.TXT": {
+      "sha256": "289053aa89e634f3d07b0fb6158bc88f741c523c4b73b7dfba25471662c7c47a",
+      "size": 579
+    },
+    "FLICS/09E.TXT": {
+      "sha256": "532b13ff9401e3c851be7362a3ece31c6e0f835ff06a9cbc65638976b5c4cf4c",
+      "size": 1067
+    },
+    "FLICS/09F.TXT": {
+      "sha256": "0981f1f8f546d207886b69b49b0f2affd8348932e50f6857aeaf6d6d04da19c6",
+      "size": 315
+    },
+    "FLICS/09G.TXT": {
+      "sha256": "6e49d39ca0bc95c9e9276d414283852f069cac9171a97d6c59cc227853486a47",
+      "size": 332
+    },
+    "FLICS/10A.TXT": {
+      "sha256": "9e56681bbcf74a1572355badee70cf525fbe42a958f7ce04f72d740390f8ccf3",
+      "size": 559
+    },
+    "FLICS/10B.TXT": {
+      "sha256": "cc18b573cb8c9114426102863ff603f43daa289f4aea64bc600eecc766617f7a",
+      "size": 420
+    },
+    "FLICS/10D.TXT": {
+      "sha256": "d5076b62565b76adeca3c9627025bcc64b59864164923df5931685821aa6e3ba",
+      "size": 657
+    },
+    "FLICS/10E.TXT": {
+      "sha256": "9562450ade1a75d6b1b4332e68f38366195065733d9699c1f73e5c51faceadd4",
+      "size": 565
+    },
+    "FLICS/10F.TXT": {
+      "sha256": "88bec67e7d4ec7e3bd94933a55833f3fab66a349a6223ea103e0a8bf39ff2ad4",
+      "size": 110
+    },
+    "FLICS/10G.TXT": {
+      "sha256": "600aeb8af73e5cb5454dc218ae8c2fcc303ce7d2aaaad9176ad64362909e4206",
+      "size": 376
+    },
+    "FLICS/10H.TXT": {
+      "sha256": "afc9aa4e5ab92be9c9f221177908b78e9449dc91f3db147f2feb46abd4eb4c04",
+      "size": 415
+    },
+    "FLICS/11A.TXT": {
+      "sha256": "bab9e927e66b8b87b4b159a95454cb01ab0120295e8fe975cee881d8b9815a09",
+      "size": 504
+    },
+    "FLICS/11B.TXT": {
+      "sha256": "cb65be57e0179cc0723c71ebfc2e024fbe2dd91f8294109355751ced0f431f09",
+      "size": 567
+    },
+    "FLICS/11D.TXT": {
+      "sha256": "89c44d4290bb0577aad5952e9af6a008a75447a4ebfe08e722455aa63985ef86",
+      "size": 415
+    },
+    "FLICS/11E.TXT": {
+      "sha256": "7299d042e66c2a3059f25830c62cc51ae5b50d959fa18e81918154779509941c",
+      "size": 798
+    },
+    "FLICS/11F.TXT": {
+      "sha256": "dd6ac2ba88ccfcedff15c530b7b992dd8f4f0ed89ea2305d274f436437e816c9",
+      "size": 305
+    },
+    "FLICS/11G.TXT": {
+      "sha256": "9fd8b87da4222aef6e1ae92688f07e71a8d66cc43c91c4a8945dc977fcbb1ff3",
+      "size": 196
+    },
+    "FLICS/11H.TXT": {
+      "sha256": "a309ba05867c4bb305eaef5d5d3bfb4121ab6218115a453637f31c725f5e2f6b",
+      "size": 344
+    },
+    "FLICS/12A.TXT": {
+      "sha256": "7b39cb76bf53231529f6eadf7755907743363e3c3440830465404c3e161506ae",
+      "size": 572
+    },
+    "FLICS/12B.TXT": {
+      "sha256": "834b51e87531a9e71dbe26aa4ad8299164fd652dbb44790b41585d6600b2d2aa",
+      "size": 420
+    },
+    "FLICS/12C.TXT": {
+      "sha256": "bf623d4f0decbb5790cf41750ee2541b41eedc6380aed1cf4956b6c28e2fa413",
+      "size": 326
+    },
+    "FLICS/12D.TXT": {
+      "sha256": "4b7ce7dd08855f3974eef6aabbb7275808dd03d86cb1b4e12f9e2b15c78a4316",
+      "size": 856
+    },
+    "FLICS/12E.TXT": {
+      "sha256": "09053c09318e96d0bb661b26bb14a2b8c0d30790d872c85f8caad525580b8304",
+      "size": 394
+    },
+    "FLICS/12F.TXT": {
+      "sha256": "ce35a5e2bf1db0d47fc7cccb72d72ac67968ea1b7aa3be648a432e8a642e2e36",
+      "size": 455
+    },
+    "FLICS/12G.TXT": {
+      "sha256": "573c23d5ce6196b8db02b8276610a5f7338647dcabc76e6c19ef5035aceeb3bc",
+      "size": 398
+    },
+    "FLICS/13A.TXT": {
+      "sha256": "8f904f44091d3f5155e3db8c5d82300c65d5d8a978cca2540354720b0e9a92fc",
+      "size": 425
+    },
+    "FLICS/13C.TXT": {
+      "sha256": "64393355fcd7e2a65df3b76a2c215ea116992190564c27c9dbdec151424b55b8",
+      "size": 493
+    },
+    "FLICS/13D.TXT": {
+      "sha256": "9c8c40c83c6c04b07c4d3253b1e689ee88cc7e91d9a705caa2c4abb833d1fe44",
+      "size": 857
+    },
+    "FLICS/13E.TXT": {
+      "sha256": "329d65f32698f77063ae09d423fd97730b705fc522be4b5ba2e81f435c9ea7ff",
+      "size": 280
+    },
+    "FLICS/13F.TXT": {
+      "sha256": "aa151243d18d6349fb33cf607be4c87938e047def3d888969d774d0937d0cc0e",
+      "size": 142
+    },
+    "FLICS/14A.TXT": {
+      "sha256": "2cf2b57b65ca326f2ff8d383affe9a3387cd3a91c557bef739764c522e3378dc",
+      "size": 872
+    },
+    "FLICS/14B.TXT": {
+      "sha256": "b57fb2e4236074c9ba3468702dd7f55c4366d594954dc52688d47582b48bbf09",
+      "size": 705
+    },
+    "FLICS/14D.TXT": {
+      "sha256": "6c2e151450a01e796e4b67f5bfe65708a7a9cb5c72deffb8d7b625a8baf7ef30",
+      "size": 476
+    },
+    "FLICS/14E.TXT": {
+      "sha256": "168804670c5ae7eef3ae1b084b1c1c7ff69a3b18e8bc187cdc3c6df9cdbac028",
+      "size": 494
+    },
+    "FLICS/15A.TXT": {
+      "sha256": "4663a163b780f4d3a221decb478b52cbbda528c12bb5c9b6cd3468dca5b45799",
+      "size": 1155
+    },
+    "FLICS/15B.TXT": {
+      "sha256": "ba5520f84f16584afc0c122a3c6ab16167366b9a8fcd0a90ee8fa8254c3cc696",
+      "size": 318
+    },
+    "FLICS/15C.TXT": {
+      "sha256": "ac8eb566cce5a2bbc52e861f013bc677b125efce41ba92507645e92107ffbd35",
+      "size": 257
+    },
+    "FLICS/15D.TXT": {
+      "sha256": "cd245e2bafdb2b2a6df16351f629be33aad47ad1ec72bf70c5220ce8dafee045",
+      "size": 661
+    },
+    "FLICS/15E.TXT": {
+      "sha256": "287d2ee830dd331a163b6f20c953f1bfc8e69066a772aa0f840fdf8eeef886df",
+      "size": 518
+    },
+    "FLICS/17A.TXT": {
+      "sha256": "edbd19824b02c3d59e281794d19ad79de347fb6cd0843835105a417901de160a",
+      "size": 439
+    },
+    "FLICS/18A.TXT": {
+      "sha256": "9a20987e662b7470a5024d9144469902842e759f8e2479a6db8a78caa6ccc8d6",
+      "size": 279
+    },
+    "FLICS/18B.TXT": {
+      "sha256": "9829bc69c734795b3c8f96915aa2adaf9914f20674c5ab5c6fd5b2be43620f56",
+      "size": 280
+    },
+    "FLICS/18C.TXT": {
+      "sha256": "f4b34b03ba7d3535b698068595d00411a7d89a95e28135e9d4694464c56ce96e",
+      "size": 397
+    },
+    "FLICS/18D.TXT": {
+      "sha256": "fe947706201104bff5bab54d42949a86a9bab1ebca7db4c6b2ed859b86e74f07",
+      "size": 346
+    },
+    "FLICS/18E.TXT": {
+      "sha256": "c495e071fccd16d39642b1ecbbef88912b021ac84fe7c596eeb6336278ada5b8",
+      "size": 345
+    },
+    "FLICS/18F.TXT": {
+      "sha256": "9446ca55b85a5e0869128cb0ad14f713b6d10031e4b7545d9f5beefb12cfed35",
+      "size": 357
+    },
+    "FLICS/19A.TXT": {
+      "sha256": "b10cafbdba57b26bfaf501bf874c9ba27847e39045f38e05981564c751fb1757",
+      "size": 192
+    },
+    "FLICS/19B.TXT": {
+      "sha256": "a73c5ded2f4c0a0232274ed2a31e633d1158bdd1d0b4b052c048e442d2476094",
+      "size": 233
+    },
+    "FLICS/19C.TXT": {
+      "sha256": "4b83da0bed82a4e98ffc080cc1b0505bb487c4058584746c6ba7367ad2d9ff27",
+      "size": 239
+    },
+    "FLICS/19D.TXT": {
+      "sha256": "619764d691baff95fd53419ac9ec2cde53a5ffbf7eea7dbde8f745d7331203c5",
+      "size": 328
+    },
+    "FLICS/19E.TXT": {
+      "sha256": "4a1ec82db612122d20e0e4e449165fbfb3eac2ac646b6ccdaa1adeb00745b1c0",
+      "size": 116
+    },
+    "FLICS/20A.TXT": {
+      "sha256": "c2891fca8538fcd292986b847860632dd6b58792cd8a8e08afea0e2c793c402b",
+      "size": 199
+    },
+    "FLICS/20B.TXT": {
+      "sha256": "58beddbaf78001e853aca7edb95d6a73aea14638d4a53ccef94694e07cbe1ca2",
+      "size": 227
+    },
+    "FLICS/20C.TXT": {
+      "sha256": "25159790a46695aa820dcb36c54d0d20b36f7e7a95398c5711aee5d74de7da59",
+      "size": 241
+    },
+    "FLICS/20D.TXT": {
+      "sha256": "fa8226dfe2bdb5754134ab4beec67e7d798f55d4fb7177ed3c664b661a5c7353",
+      "size": 244
+    },
+    "FLICS/21A.TXT": {
+      "sha256": "4d006da15726872b06cc261fd60367b64151b76a64ed02556aff3f2190e1603f",
+      "size": 77
+    },
+    "FLICS/21B.TXT": {
+      "sha256": "affbb822ebdaba86e105e1828c4093bd7b033488674cd607f9b2abc6a9121e57",
+      "size": 131
+    },
+    "FLICS/21C.TXT": {
+      "sha256": "9a3bf06b4ac20c705352522a0a630c085932c8983c4f9f2ed5b5890f8ca437dd",
+      "size": 184
+    },
+    "FLICS/21D.TXT": {
+      "sha256": "7847bd71e8797923515109f85bb59370d1d75a3bc92c4503a87835461abaf26a",
+      "size": 173
+    },
+    "FLICS/21E.TXT": {
+      "sha256": "548c79f0341d007c26e63ff1fa732c45f24039c0cfb5c9ae2e03ba411f0ed0d8",
+      "size": 235
+    },
+    "FLICS/21F.TXT": {
+      "sha256": "b785f67830f7916d25432b5b3587def3297af4056fc368ad7d0554b429672082",
+      "size": 126
+    },
+    "FLICS/H01.TXT": {
+      "sha256": "e65c2df8c72853f853cadef4d89ad21d67fc65c97ab17d3addbb44a8e4bf1c41",
+      "size": 49
+    },
+    "FLICS/O01.TXT": {
+      "sha256": "4d16f21477252ad2b60b873fbc917c8c63c9195e8d29ee745aa14da17e8b2bed",
+      "size": 564
+    },
+    "FLICS/T02.TXT": {
+      "sha256": "71d342eedf7fef4bcbd8c1d9928eed5570ad11437c91f2ff931ec37e8d61861c",
+      "size": 915
+    },
+    "FLICS/Z01.TXT": {
+      "sha256": "0eab0177b4012fd7bd6dce92579e767a764fce260444638e601893ef01231346",
+      "size": 65
+    },
+    "FLICS/Z02.TXT": {
+      "sha256": "6b73def4e4774055baf7f597e74bc22ccf5d6b6ae57b8d85798974200564834d",
+      "size": 63
+    },
+    "FLICS/Z03.TXT": {
+      "sha256": "414ee5e61d24f79d3e0b9b1e1fade0f5a6b2ddcc5f673764e779e0d84a1879a8",
+      "size": 8
+    }
+  },
+  "profile": "cd_v123"
+}

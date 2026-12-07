@@ -1,0 +1,83 @@
+Crusader: No Remorse 한국어 패치 v0.10.78 — 디지털판 호환 QA
+================================================================
+작성 기준: 2026-12-06
+기준 소스: v0.10.77 GitHub 공개용 정리판 (MIT / 제3자 권리 고지 유지)
+상태: 설치·정적 구조·복원 검증 PASS / 실제 DOSBox 재생 미검증
+
+[지원 판본 및 입력]
+cd_v123: 기존 CD v1.23 지원판
+digital_145: 제공된 Crusader No Remorse.zip의 설치본.
+Steam 관련 클라우드/입력 파일 및 GOG 관련 지원 안내가 존재함.
+별도 GOG 설치본이나 다른 Steam 배포 리비전은 독립 확인하지 못함.
+스토어 이름이 아니라 아래 4개 파일의 정확한 해시 조합으로 판별.
+
+CD v1.23:
+  CRUSADER.EXE: dd0e9eea3547ee0c61a7f016a19978a4222ac37ba2def169c2a216d4231acbe3
+  USECODE/EUSECODE.FLX: 1e1bb254c921d9d34189baa50e93f931e593242419fc968bcbea154857bf43c3
+  STATIC/GUMPS.FLX: 81561d76f6531e77bb4a2dfbf9ed05b4d679f5ba0bd67c7859806a4bc50c558c
+  STATIC/FONTS.FLX: 68e9f062b2e1ff103cd3d5dbf8d6db9eee48aa58e3f61391dff044492251665e
+
+디지털판:
+  CRUSADER.EXE: 60dfc1b3deac042e9a177b60a612f3a76828f6206995bcc4740cc7b35ab15636
+  USECODE/EUSECODE.FLX: 1e1bb254c921d9d34189baa50e93f931e593242419fc968bcbea154857bf43c3
+  STATIC/GUMPS.FLX: 81561d76f6531e77bb4a2dfbf9ed05b4d679f5ba0bd67c7859806a4bc50c558c
+  STATIC/FONTS.FLX: db811c7d7f538f4a264223267c0b9777ef46a6f27ed38a2e06248175e66883e3
+
+[변경 내역]
+- runtime_patch.py: 145세그먼트 디지털 NE/DS 프로파일 추가.
+  기존 CD판의 146세그먼트 구조와 별도로 선택하며 원본 EXE 전체 해시를 검사.
+  주요 대응 세그먼트는 기존 번호 -1 (예: 15→14, 22→21, 143→142).
+  기존 DBCS scratch 8E10h 대신 8DBCh 사용.
+  디지털판의 마지막 파일 기반 자동 데이터 세그먼트 확장 시
+  리로케이션 테이블을 보존하고 EOF를 9바이트 확장.
+  폰트 핸들/캐시/pickup/폰트 테이블 주소를 해당 판본에 맞춰 수정.
+  EXE 35개 문자열 위치를 원본 문자열 guard와 함께 별도 등록.
+- patch_core.py: 4개 핵심 파일의 전체 해시 조합으로 판본 판별.
+  CD/디지털 출력 manifest 분리; 판본별 백업, 재적용, 복원 및 export.
+  혼합 판본 및 알 수 없는 원본은 기존 고정 오프셋 패치를 적용하지 않음.
+- FMV 정적 진단 도구를 두 판본에 맞춰 확장.
+- GUI/README/CHANGELOG/manifest 및 회귀 테스트 갱신.
+- 원본 게임 파일, CD 이미지 및 실행용 DOSBox 파일은 배포 ZIP에 포함하지 않음.
+
+[실제 테스트 — 첨부 디지털판 전체 설치본 복제]
+- 전체 ZIP 추출: 파일 51개.
+- 원본 FLICS 폴더 없이 패치 적용 PASS.
+- 기존 파일 4개만 변경, 나머지 47개 SHA-256 일치.
+  GAME.BIN, DOSBox 설정, CRUSADER.CFG(첨부본 subtitles=true),
+  Steam 클라우드/저장 파일 및 기타 기존 파일 포함.
+- 한국어 TXT 135개 생성; 문장 1004, 타임라인 1280, 최대 594px.
+- GAME.BIN ISO9660 원본 TXT 이름 135/135, @frame 순서 및 값 1280/1280 일치.
+- DBCS 문자 740, EXE 35슬롯, USECODE 305슬롯, 단말기 257건.
+- FONTS 15개 폰트 객체 적용, 구조 검증 PASS.
+- GUMP 41/41 사용자 이미지 픽셀 검사 PASS.
+- FMV 13개 리로케이션 및 캐시 래퍼 바이트 독립 검사 PASS.
+- 배포 출력 139/139 SHA-256 및 크기 PASS; export ZIP CRC/내용 검증 PASS.
+- 동일 버전 재적용 후 모든 파일 스냅샷 동일 PASS.
+- 원본 복원 후 신규 FLICS 제거 및 기존 51/51 파일 SHA-256 일치 PASS.
+- 혼합 판본 거부 및 대상 파일 미변경 PASS.
+
+[기존 CD판 회귀]
+- 순정 CD 원본 핵심 4개 + CFG/팔레트 파일로 구성한 복제 시험 폴더.
+- 패치 적용 후 v0.10.77 기준 출력 139/139 일치.
+- 원본 복원 및 순정 판본 재인식 PASS.
+- FMV 13개 리로케이션 및 래퍼 바이트 독립 검사 PASS.
+- 두 판본 출력 중 서로 다른 파일은 EXE와 FONTS.FLX 2개뿐.
+  나머지 USECODE/GUMP/135 TXT는 동일.
+
+[기타 검증]
+- 단위 테스트 13/13 PASS.
+- Python 소스/GUI 14개 컴파일 PASS.
+- GUI --self-test PASS.
+- 이전 GitHub ZIP의 기존 번역/관련 자산 48/48 바이트 동일.
+- 게임 내 영상, 소리, 상점, 전투, 저장 불러오기 및 실제 Steam/GOG
+  런처를 통한 실행은 미검증. 기존 FMV 간헐 정지 문제는 해결로 판정하지 않음.
+
+[판본별 패치 출력]
+  CRUSADER.EXE: CD 1002512 B / b2cae0dd8d3438f937e4b48acb310a135a12d4d3d8c09fa4b771cf630b807bc6
+               DIGITAL 991887 B / af74689707487cd3d950007a58128f78bb3fdd1c74638be048258b2532cb4a5b
+  USECODE/EUSECODE.FLX: CD 556613 B / 7023eef2807e93d453449a5d522821ab06d174f729f81a002068c3ebe92f51f0
+               DIGITAL 556613 B / 7023eef2807e93d453449a5d522821ab06d174f729f81a002068c3ebe92f51f0
+  STATIC/GUMPS.FLX: CD 519259 B / da31053c50faf8f054168a78be349179aba19537b3ec543926323024049780d0
+               DIGITAL 519259 B / da31053c50faf8f054168a78be349179aba19537b3ec543926323024049780d0
+  STATIC/FONTS.FLX: CD 748897 B / 3065907c12bf004a89b5ce2b30c512da7a97017569a94745256d4898dfbf17a1
+               DIGITAL 748881 B / 4d9278378e4eecc9c60fa63cb26befa20277d6195112eee98ea5695247a049bf

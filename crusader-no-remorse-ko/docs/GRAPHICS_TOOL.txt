@@ -1,0 +1,59 @@
+Crusader GUMP 그래픽 편집 도구 v1.2
+===================================
+
+목적
+----
+STATIC/GUMPS.FLX 안의 UI 그래픽을 Crusader가 실제 사용하는 256색 팔레트로 indexed PNG로 추출하고,
+외부 편집기에서 수정한 PNG를 원래 GUMP frame에 다시 넣는 보조 도구입니다.
+
+중요: 현재 한국어 패치의 메뉴는 gumps_ko.csv나 자동 글자 렌더링을 사용하지 않습니다.
+패키지의 assets/user_gumps 아래 41개 사용자 제작 PNG가 메뉴/GUMP의 authoritative visual source입니다. 
+그래픽 도구는 별도 수동 편집용이며 패처의 41개 번들 PNG를 자동으로 다시 디자인하지 않습니다.
+
+실행
+----
+run_graphics_tool.bat
+
+팔레트 프로필
+-------------
+Crusader는 모든 GUMP에서 같은 PAL을 사용하지 않습니다.
+v0.10.61부터 유지 중인 사용자 제작 PNG와 실제 원본 GUMP를 대조한 결과, 번들 사용자 GUMP는 다음 규칙을 사용합니다.
+
+- GUMP 58~72 = MISC.PAL
+- 그 외 번들 사용자 GUMP = GAMEPAL.PAL
+
+특히 저장/불러오기 계열 64~72도 MISC.PAL입니다.
+그래픽 툴의 자동 팔레트 규칙도 58~72를 MISC.PAL로 처리하도록 수정했습니다.
+
+그래픽 툴에서 GAMEPAL.PAL / MISC.PAL / MISC2.PAL / STAR.PAL / DIFF.PAL을 수동 선택할 수도 있습니다.
+추출 시 각 PNG의 workspace metadata에 실제 사용한 palette_file이 저장됩니다.
+
+PNG/양자화/디더링
+-----------------
+- GUMP 투명색은 palette index 255 / alpha 0입니다.
+- PNG가 대상 Crusader 팔레트의 색을 정확히 사용하면 불필요한 디더링 없이 exact palette index로 변환합니다.
+- RGB/RGBA 편집 결과에 팔레트 밖 색이 있으면 가장 가까운 색 단순 치환 대신 serpentine Floyd-Steinberg error diffusion을 사용할 수 있습니다.
+- 일반 번들 GUMP는 adaptive mode를 사용해, 정확한 팔레트 픽셀 아트는 그대로 보존하고 필요한 경우에만 디더링합니다.
+- 단, GAMEPAL 모달 UI GUMP 15~21 및 78~80의 관련 프레임은 순정 게임이 실제 사용하는 palette-index ramp로 제한합니다. 이 프레임은 error diffusion을 사용하지 않아 퀵로드/퀵세이브 질문문과 예/아니요 선택 상태가 실기 팔레트 변환에서 다색 잡음으로 깨지는 현상을 방지합니다.
+- 디더링 오차는 투명 픽셀을 가로질러 전파하지 않으며 palette index 255는 투명 전용으로 보존합니다.
+
+권장 작업 순서
+--------------
+1) 한국어 패치를 먼저 적용합니다.
+2) 그래픽 툴에서 CRUSADER.EXE가 있는 게임 폴더를 선택합니다.
+3) 팔레트는 우선 '자동'을 선택합니다.
+4) 원하는 GUMP를 추출합니다.
+5) gump_###_frame_###.png를 Photoshop/GIMP/Aseprite 등으로 수정합니다.
+6) PNG의 가로/세로 크기는 바꾸지 않습니다.
+7) 수정 PNG를 적용합니다.
+8) 게임에서 실제 색상과 frame 상태를 확인합니다.
+
+크기/위치
+---------
+GUMP frame의 width/height/x/y offset은 게임 배치와 연결될 수 있으므로 PNG 크기가 원본과 다르면 적용을 거부합니다.
+패처의 번들 사용자 GUMP 경로는 encode 후 다시 decode하여 frame count, width/height/xoff/yoff와 픽셀 결과를 검증합니다.
+
+백업
+----
+그래픽 도구의 수동 백업은 _CRUSADER_GRAPHICS_BACKUP/GUMPS.FLX를 사용하며,
+한국어 패처의 원본 복원 백업과는 별개입니다.

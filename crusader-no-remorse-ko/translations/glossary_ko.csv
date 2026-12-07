@@ -1,0 +1,40 @@
+﻿section,en,ko,note
+character,The Captain / Captain,대장,플레이어 캐릭터. 계급 직역 '대위' 대신 호칭 '대장'으로 통일.
+character,Tin Man,양철 나무꾼,위저드 등이 주인공에게 쓰는 별명.
+character,Red Tin Man,빨간 양철 나무꾼,사용자 지정 표기. 실제 No Remorse 자막에는 주로 Tin Man으로 등장.
+character,Gen. Quentin Maxis,쿠엔틴 맥시스 / 맥시스 장군,
+character,Col. Stephon Ely,스테폰 일리 / 일리 대령,
+character,"Cpl. Troy ""Wizard"" Reaves",트로이 리브스 / 위저드,
+character,Maj. Jo Anne Vargas,조앤 바르가스 / 바르가스 소령,
+character,Sgt. Shannon Brooks,섀넌 브룩스 / 브룩스 하사,
+character,"Nicholas ""Yo-Yo"" Cardova",니컬러스 카르도바 / 요요,
+character,Chairman Nathaniel Draygan,너새니얼 드레이건 / 드레이건 의장,
+character,Senator Everette Snell,에버렛 스넬 / 스넬 의원,
+character,Derrick Andrews,데릭 앤드류스,
+character,Prof. Joseph Willmar,조지프 윌마르 / 윌마르 교수,
+character,Dr. Gregor Hoffman,그레고르 호프먼 / 호프먼 박사,
+character,President Gauthier,고티에 대통령,
+character,Owens,오웬스,오프닝 원문 철자는 Owens. '오원스/오언스' 사용하지 않음.
+character,Marcus Vittek,마커스 비텍 / 비텍,
+character,Anton Zurovec,안톤 주로벡 / 주로벡,
+character,Weasel,위즐,
+term,World Economic Consortium (WEC),세계 경제 컨소시엄 / WEC,
+term,Consortium,컨소시엄,
+term,Resistance,저항군,
+term,Central,중앙부,
+term,Silencer,사일런서,
+term,Vigilance Platform,비질런스 플랫폼,
+term,DataLink,데이터링크,
+term,ComLink,컴링크,
+term,Teleport Pad,텔레포트 패드,
+term,Jump Pad,점프 패드,
+term,Mech,메크,SF 군사용 분류명. 설명식 번역 대신 '메크'로 음역 통일.
+term,Vetron,베트론,
+term,Cypher chip,사이퍼 칩,
+term,WorldView,월드뷰,
+term,Det PAC / DetPac,기폭 팩,일반 장비 DET PAC. BLAST PAC(폭파 팩)과 구분.
+term,Blast PAC / BlastPac,폭파 팩,임무용 특수 폭파 장비. DET PAC(기폭 팩)과 구분.
+term,Fusion PAC / FusionPac,퓨전 팩,
+term,Nerve gas,신경 가스,맞춤법/띄어쓰기 통일.
+term,Insertion Reconnaissance,투입 정찰,작전 지역에 투입하기 위한 사전 정찰/좌표 확인 임무. 침투 정찰·침투 좌표로 번역하지 않음.
+term,Insertion coordinates,투입 좌표,텔레포트 등으로 작전 지역에 투입할 좌표. 단순 coordinates는 문맥상 필요한 경우 그냥 좌표로 번역.

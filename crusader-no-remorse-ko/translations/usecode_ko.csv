@@ -1,0 +1,746 @@
+﻿kind,id,class,offset,max_bytes,meaningful,en,ko
+usecode,260:633,260,633,60,true,There is more than one Value box in range with the same link,같은 링크의 Value 박스가^범위 안에 둘 이상 있습니다
+usecode,359:633,359,633,60,true,There is more than one Value box in range with the same link,같은 링크의 Value 박스가^범위 안에 둘 이상 있습니다
+usecode,477:1604,477,1604,3,false,R01,
+usecode,477:1705,477,1705,3,false,B01,
+usecode,477:1806,477,1806,3,false,wec,
+usecode,477:1850,477,1850,2,false,1d,
+usecode,477:1995,477,1995,3,false,14a,
+usecode,790:460,790,460,2,false,2c,
+usecode,790:518,790,518,2,false,3e,
+usecode,790:576,790,576,2,false,4c,
+usecode,790:624,790,624,2,false,1b,
+usecode,792:460,792,460,2,false,2d,
+usecode,792:518,792,518,2,false,3a,
+usecode,792:576,792,576,2,false,4d,
+usecode,792:634,792,634,2,false,5d,
+usecode,792:692,792,692,2,false,9b,
+usecode,792:750,792,750,3,false,10b,
+usecode,866:460,866,460,2,false,2e,
+usecode,866:518,866,518,2,false,8b,
+usecode,866:576,866,576,3,false,12b,
+usecode,867:2531,867,2531,3,false,10e,
+usecode,867:7110,867,7110,3,false,o01,
+usecode,867:7562,867,7562,5,false,mva3b,
+usecode,867:7642,867,7642,2,false,3h,
+usecode,867:7869,867,7869,3,false,13d,
+usecode,867:7983,867,7983,3,false,13e,
+usecode,873:312,873,312,32,true,KILL BOARD:^-----------^Guards: ,처치 기록:^-----------^경비병: 
+usecode,873:366,873,366,11,true,^Soldiers: ,^병사: 
+usecode,873:934,873,934,3,false,11b,
+usecode,873:993,873,993,3,false,12a,
+usecode,873:1052,873,1052,3,false,14a,
+usecode,925:2682,925,2682,2,false,1c,
+usecode,925:3488,925,3488,2,false,4g,
+usecode,926:1396,926,1396,2,false,7E,
+usecode,957:313,957,313,5,false,mva5b,
+usecode,957:361,957,361,2,false,5g,
+usecode,958:340,958,340,6,false,mva11b,
+usecode,958:539,958,539,3,false,11g,
+usecode,958:751,958,751,6,false,mva12b,
+usecode,1007:311,1007,311,2,false,1e,
+usecode,1007:369,1007,369,2,false,2k,
+usecode,1007:427,1007,427,2,false,3j,
+usecode,1007:485,1007,485,2,false,4h,
+usecode,1007:543,1007,543,2,false,5h,
+usecode,1007:601,1007,601,2,false,6j,
+usecode,1007:659,1007,659,2,false,7f,
+usecode,1007:717,1007,717,2,false,8j,
+usecode,1007:775,1007,775,2,false,9g,
+usecode,1007:833,1007,833,3,false,10h,
+usecode,1007:892,1007,892,3,false,11h,
+usecode,1007:951,1007,951,3,false,12f,
+usecode,1007:1000,1007,1000,3,false,12g,
+usecode,1092:436,1092,436,2,false,9d,
+usecode,1092:494,1092,494,3,false,10d,
+usecode,1092:553,1092,553,3,false,11e,
+usecode,1092:612,1092,612,3,false,12d,
+usecode,1092:671,1092,671,3,false,13c,
+usecode,1092:720,1092,720,3,false,10d,
+usecode,1105:436,1105,436,2,false,2f,
+usecode,1105:494,1105,494,2,false,3f,
+usecode,1105:552,1105,552,2,false,4e,
+usecode,1105:610,1105,610,2,false,5e,
+usecode,1105:668,1105,668,2,false,6e,
+usecode,1105:726,1105,726,2,false,7d,
+usecode,1105:784,1105,784,2,false,8d,
+usecode,1105:842,1105,842,2,false,9d,
+usecode,1118:460,1118,460,2,false,3c,
+usecode,1118:518,1118,518,2,false,4b,
+usecode,1118:576,1118,576,2,false,6b,
+usecode,1118:634,1118,634,2,false,7b,
+usecode,1118:692,1118,692,2,false,9a,
+usecode,1224:2208,1224,2208,2,false,3j,
+usecode,1238:245,1238,245,21,true,MISSION OBJECTIVES:^*,임무 목표:^*
+usecode,1238:353,1238,353,4,false,mva1,
+usecode,1238:406,1238,406,36,true,^)Gain keycard from rebel informant.,^)반군 정보원에게 키카드를 얻는다.
+usecode,1238:467,1238,467,75,true,^)Locate Thermal Coupler on level four and destroy objective with BlastPac.,^)4층 열 결합기를 찾아 폭파 팩으로 파괴한다.
+usecode,1238:577,1238,577,58,true,^)Locate telepad on fourth level and return to rebel base.,^)4층 텔레패드를 찾아 반군 기지로 귀환한다.
+usecode,1238:704,1238,704,76,true,^)PFC. Andrews to confirm coordinates before teleportation into prison area.,^)교도소 구역 전송 전에 앤드류스 일병이 좌표를 확인한다.
+usecode,1238:811,1238,811,34,true,^)Locate and free rebel soldiers. ,^)반군 병사를 찾아 구출한다. 
+usecode,1238:853,1238,853,50,true,^Prisoners rumored to be held for experimentation ,^포로들은 실험 대상으로 억류되었다고 한다. 
+usecode,1238:911,1238,911,21,true,in Dr. Hoffman's lab.,호프먼 연구실에 있다.
+usecode,1238:967,1238,967,58,true,^)Locate telepad on prison level and return to rebel base.,^)교도소 구역의 텔레패드를 찾아 반군 기지로 귀환한다.
+usecode,1238:1088,1238,1088,5,false,mva3a,
+usecode,1238:1142,1238,1142,83,true,^)PFC. Cardova to confirm coordinates before teleportation into industrial complex.,^)산업 단지 전송 전에 카르도바 일병이 좌표를 확인한다.
+usecode,1238:1250,1238,1250,61,true,^)Locate PHIR computer and download latest prototypes' plans.,^)PHIR 컴퓨터에서 최신 시제품 설계도를 내려받는다.
+usecode,1238:1346,1238,1346,53,true,^)Locate telepad on level 1 and return to rebel base.,^)1층 텔레패드를 찾아 반군 기지로 귀환한다.
+usecode,1238:1462,1238,1462,4,false,mva4,
+usecode,1238:1515,1238,1515,77,true,^)PFC. Andrews to bring down defense screens before objective can be reached.,^)목표에 접근하기 전 앤드류스 일병에게 방어막 해제를 요청한다.
+usecode,1238:1617,1238,1617,65,true,^)Locate SORC computer on level 3 and destroy it with a BlastPac.,^)3층 SORC 컴퓨터를 찾아 폭파 팩으로 파괴한다.
+usecode,1238:1717,1238,1717,53,true,^)Locate telepad on level 4 and return to rebel base.,^)4층 텔레패드를 찾아 반군 기지로 귀환한다.
+usecode,1238:1833,1238,1833,5,false,mva5a,
+usecode,1238:1887,1238,1887,36,true,^)Gain keycard from rebel informant.,^)반군 정보원에게 키카드를 얻는다.
+usecode,1238:1948,1238,1948,79,true,"^)Locate MELF computer in Science Wing, level 5 and download Cypher chip plans.",^)과학동 5층 MELF 컴퓨터에서 사이퍼 칩 설계도를 내려받는다.
+usecode,1238:2062,1238,2062,67,true,"^)Locate telepad in Science Wing, level 4 and return to rebel base.",^)과학동 4층 텔레패드를 찾아 반군 기지로 귀환한다.
+usecode,1238:2192,1238,2192,4,false,mva6,
+usecode,1238:2245,1238,2245,75,true,^)Sgt. Brooks to confirm teleportation coordinates into government complex.,^)정부 단지 전송 좌표를 브룩스 하사가 확인한다.
+usecode,1238:2348,1238,2348,52,true,^)Locate office of Senator Everett Snell on level 2.,^)2층 에버렛 스넬 의원의 사무실을 찾는다.
+usecode,1238:2408,1238,2408,54,true,Transport the senator back to Central for questioning.,심문을 위해 상원의원을 중앙부로 데려간다.
+usecode,1238:2497,1238,2497,23,true,^)Return to rebel base.,^)반군 기지로 귀환한다.
+usecode,1238:2583,1238,2583,4,false,mva7,
+usecode,1238:2639,1238,2639,52,true,^)Locate EEOD nerve gas containment unit on level 7.,^)7층 EEOD 신경 가스 격리 장치를 찾는다.
+usecode,1238:2699,1238,2699,33,true,Destroy objective with FusionPac.,퓨전 팩으로 목표물을 파괴한다.
+usecode,1238:2756,1238,2756,56,true,^)Locate teleporter on level 7 and return to rebel base.,^)7층 텔레포터를 찾아 반군 기지로 귀환한다.
+usecode,1238:2875,1238,2875,4,false,mva8,
+usecode,1238:2928,1238,2928,45,true,^)Liberate Professor Willmar from WEC prison.,^)WEC 교도소에서 윌마르 교수를 구출한다.
+usecode,1238:2990,1238,2990,56,true,^)Locate teleporter on level 3 and return to rebel base.,^)3층 텔레포터를 찾아 반군 기지로 귀환한다.
+usecode,1238:3109,1238,3109,4,false,mva9,
+usecode,1238:3162,1238,3162,66,true,^)Infiltrate governement complex and spy on congressional meeting.,^)정부 단지에 잠입해 의회 회의를 엿듣는다.
+usecode,1238:3252,1238,3252,68,true,^)Return to your original telepad for extraction back to rebel base.,^)원래 텔레패드로 돌아가 반군 기지로 철수한다.
+usecode,1238:3383,1238,3383,5,false,mva10,
+usecode,1238:3437,1238,3437,64,true,^)Locate plans for new experimental weapon in Dr. Hoffman's lab.,^)호프먼 박사 연구실에서 신형 실험 무기 설계도를 찾는다.
+usecode,1238:3528,1238,3528,70,true,^)Destroy as many of the experimental Silencer prototypes as possible.,^)실험형 사일런서 시제품을 가능한 한 많이 파괴한다.
+usecode,1238:3606,1238,3606,51,true,^Locate telepad on level 3 to return to rebel base.,^3층 텔레패드를 찾아 반군 기지로 귀환한다.
+usecode,1238:3720,1238,3720,6,false,mva11a,
+usecode,1238:3775,1238,3775,54,true,^)PFC. Cardova to bring down teleport defense screens.,^)카르도바 일병에게 텔레포트 방어막 해제를 요청한다.
+usecode,1238:3854,1238,3854,68,true,^)Locate OPTS computer and download plans to the Vigilance Platform.,^)OPTS 컴퓨터에서 비질런스 플랫폼 설계도를 내려받는다.
+usecode,1238:3946,1238,3946,56,true,^)Locate teleporter on level 4 and return to rebel base.,^)4층 텔레포터를 찾아 반군 기지로 귀환한다.
+usecode,1238:4065,1238,4065,6,false,mva12a,
+usecode,1238:4120,1238,4120,60,true,^)Locate OPC computer and upload new targeting coordinates. ,^)OPC 컴퓨터를 찾아 새 표적 좌표를 업로드한다.
+usecode,1238:4204,1238,4204,56,true,^)Locate teleporter on level 3 and return to rebel base.,^)3층 텔레포터를 찾아 반군 기지로 귀환한다.
+usecode,1238:4323,1238,4323,5,false,mva13,
+usecode,1238:4377,1238,4377,34,true,^)Rescue Col. Ely from WEC prison.,^)WEC 감옥에서 일리 대령을 구한다.
+usecode,1238:4428,1238,4428,45,true,^)Locate teleporter and return to rebel base.,^)텔레포터를 찾아 반군 기지로 귀환한다.
+usecode,1238:4525,1238,4525,5,false,mva14,
+usecode,1238:4579,1238,4579,101,true,^)Locate shuttle to Vigilance Platform.^)Await troop transfer.^)Lead hit squad to Vigilance Platform.,^)비질런스 플랫폼행 셔틀을 찾는다.^)병력 이동을 기다린다.^)타격대를 비질런스 플랫폼으로 이끈다.
+usecode,1238:4697,1238,4697,37,true,^)Take shuttle to Vigilance Platform.,^)셔틀로 비질런스 플랫폼에 간다.
+usecode,1238:4808,1238,4808,6,false,mva15a,
+usecode,1238:4852,1238,4852,74,true,"^)Locate and deactivate SATARG system, then destroy weapon control system.",^)SATARG 시스템을 비활성화하고 무기 제어 시스템을 파괴한다.
+usecode,1238:4969,1238,4969,6,false,mva15c,
+usecode,1238:5013,1238,5013,54,true,^)Locate and destroy Lithium Power Core with BlastPac.,^)리튬 동력 코어를 찾아 폭파 팩으로 파괴한다.
+usecode,1238:5091,1238,5091,62,true,^)Locate escape pod on level 10 and escape Vigilance Platform.,^)10층 탈출 포드를 찾아 비질런스 플랫폼에서 탈출한다.
+usecode,1245:460,1245,460,2,false,3d,
+usecode,1245:518,1245,518,2,false,6d,
+usecode,1245:576,1245,576,2,false,7c,
+usecode,1245:634,1245,634,2,false,8c,
+usecode,1245:692,1245,692,2,false,9c,
+usecode,1245:750,1245,750,3,false,11d,
+usecode,1245:809,1245,809,3,false,12c,
+usecode,1245:868,1245,868,3,false,13a,
+usecode,1248:554,1248,554,3,false,13d,
+usecode,1248:2194,1248,2194,2,false,3j,
+usecode,1281:375,1281,375,3,false,12e,
+usecode,1355:471,1355,471,6,false,mva15b,
+usecode,1355:1124,1355,1124,3,false,15d,
+usecode,2313:537,2313,537,3,false,wec,
+usecode,2313:583,2313,583,2,false,8i,
+usecode,2313:656,2313,656,3,false,H01,
+usecode,2313:2324,2313,2324,2,false,2b,
+usecode,2313:2604,2313,2604,2,false,5a,
+usecode,2313:2652,2313,2652,2,false,5b,
+usecode,2313:2984,2313,2984,3,false,10a,
+usecode,2313:3033,2313,3033,3,false,11a,
+usecode,2313:3383,2313,3383,3,false,14B,
+usecode,2314:254,2314,254,2,false,3f,
+usecode,2314:327,2314,327,2,false,3h,
+usecode,2314:400,2314,400,2,false,3e,
+usecode,2314:473,2314,473,2,false,3i,
+usecode,2319:2079,2319,2079,2,false,1c,
+usecode,2319:3311,2319,3311,2,false,1b,
+usecode,2319:4709,2319,4709,2,false,1a,
+usecode,2320:8204,2320,8204,2,false,2j,
+usecode,2320:8680,2320,8680,2,false,2g,
+usecode,2320:8864,2320,8864,3,false,02i,
+usecode,2321:314,2321,314,2,false,3g,
+usecode,2321:398,2321,398,2,false,3i,
+usecode,2321:470,2321,470,2,false,3h,
+usecode,2322:346,2322,346,2,false,4f,
+usecode,2323:1679,2323,1679,2,false,5f,
+usecode,2324:1357,2324,1357,2,false,6g,
+usecode,2324:1402,2324,1402,2,false,6h,
+usecode,2324:1447,2324,1447,2,false,6i,
+usecode,2324:1935,2324,1935,2,false,6f,
+usecode,2326:850,2326,850,2,false,8e,
+usecode,2326:1132,2326,1132,2,false,8f,
+usecode,2326:2108,2326,2108,2,false,8h,
+usecode,2327:1097,2327,1097,2,false,9e,
+usecode,2327:1408,2327,1408,2,false,9f,
+usecode,2328:324,2328,324,3,false,10g,
+usecode,2329:305,2329,305,3,false,11f,
+usecode,2329:398,2329,398,3,false,11g,
+usecode,2330:322,2330,322,3,false,12e,
+usecode,2331:1107,2331,1107,3,false,13f,
+usecode,2332:517,2332,517,3,false,S01,
+usecode,2332:563,2332,563,3,false,15A,
+usecode,2332:652,2332,652,3,false,14d,
+usecode,2332:726,2332,726,3,false,14e,
+usecode,2333:450,2333,450,3,false,15b,
+usecode,2333:921,2333,921,3,false,15c,
+usecode,2333:1114,2333,1114,3,false,15e,
+usecode,2574:1341,2574,1341,3,false,o02,
+usecode,2574:1699,2574,1699,3,false,b01,
+usecode,2585:825,2585,825,133,true,"Due to recent rebel activity, the T-300 lines have failed. *^Do NOT attempt to access the WEC network at this time.^END OF MESSAGE...",최근 반군 활동으로 T-300 회선에 장애가 발생했습니다.*^현재 WEC 네트워크에 접속하지 마십시오.^메시지 끝...
+usecode,2585:983,2585,983,128,true,The use of WEC equipment for playing computerized entertainment software is strictly prohibited!* Return to work IMMEDIATELY!***,WEC 장비에서 오락용 소프트웨어를 사용하는 것은 엄격히 금지됩니다!* 즉시 업무에 복귀하십시오!***
+usecode,2585:1136,2585,1136,110,true,All workers must display their badges at ALL TIMES!* Failure to comply will result in immediate termination!*^,모든 직원은 신분증을 항상 잘 보이게 착용해야 합니다!* 위반 시 즉시 해고됩니다!*^
+usecode,2585:1271,2585,1271,143,true,"Report all unauthorized use of WEC equipment immediately! Remember, your co-workers could be rebel sympathizers! Collect big cash rewards too!*",WEC 장비의 무단 사용을 발견하면 즉시 신고하십시오! 동료가 반군 동조자일 수도 있습니다! 신고자에게는 거액의 포상금이 지급됩니다!*
+usecode,2585:1439,2585,1439,189,true,Unauthorized access of this terminal constitutes a violation of WEC security code 1701-D. Please report yourself to the nearest WEC security officer for correctional measures IMMEDIATELY.*^,이 단말기에 무단 접속하면 WEC 보안 규정 1701-D 위반입니다. 즉시 가까운 WEC 보안 요원에게 자진 신고하고 교정 조치를 받으십시오.*^
+usecode,2585:1653,2585,1653,88,true,The WEC network is exp*erien^*cing*^ slight dif^*ficulties.^Please st$#@**%^#@!*)(*^%$#^,WEC 네트워크에 약*간의^*문*^제가^발생했습$#@**%^#@!*)(*^%$#^
+usecode,2585:1766,2585,1766,175,true,"The carrying of unregistered radiation detection devices is strictly prohibited by the WEC. Register yours today. Remember, the WEC is just like family, and we care about you!",WEC는 미등록 방사선 탐지 장비의 소지를 엄격히 금지합니다. 오늘 바로 등록하십시오. 기억하십시오. WEC는 가족과 같으며 여러분을 보살핍니다!
+usecode,2585:1963,2585,1963,32,true,WEC T-300/SYS out of disk space^,WEC T-300/SYS 디스크 공간 부족^
+usecode,2585:2020,2585,2020,118,true,Consortium-wide meeting tomorrow at 1330. WedgeRoom 1501. This is a mandatory meeting! All Branch Leaders must attend!,컨소시엄 전체 회의가 내일 1330시 WedgeRoom 1501에서 열립니다. 필수 참석입니다! 모든 지부 책임자는 반드시 참석하십시오!
+usecode,2585:2163,2585,2163,141,true,The WEC Regulatory Commission requires reports of your daily activities. Failure to submit these reports may result in immediate termination.,WEC 규제 위원회 규정에 따라 일일 활동 보고서를 제출해야 합니다. 미제출 시 즉시 해고될 수 있습니다.
+usecode,2585:2321,2585,2321,75,true,The WEC network is experiencing slight difficulties.^Please stand by*.*.*.^,WEC 네트워크에 약간의 장애가 발생했습니다.^잠시만 기다려 주십시오*.*.*.^
+usecode,2585:2418,2585,2418,24,true,Doors have been opened.^,문이 열렸습니다.^
+usecode,2585:2464,2585,2464,25,true,Force field deactivated.^,포스 필드 해제.^
+usecode,2585:2511,2585,2511,28,true,Electronic bridge extended.^,전자 다리가 펼쳐졌습니다.^
+usecode,2585:2561,2585,2561,28,true,Security systems activated.^,보안 시스템 작동.^
+usecode,2585:2611,2585,2611,31,true,Security systems de-activated.^,보안 시스템 해제.^
+usecode,2585:2682,2585,2682,42,true,All alarm systems have been de-activated.^,모든 경보 시스템이 해제되었습니다.^
+usecode,2585:2752,2585,2752,103,true,"From: Security^______________^Due to recent rebel activity, the code to operations has been changed to ",발신: 보안부^______________^최근 반군 활동으로 작전실 암호가 다음과 같이 변경되었습니다:
+usecode,2585:2875,2585,2875,53,true,"^Remember, delete this message! Spies are everywhere!",^이 메시지는 꼭 지우세요! 스파이는 어디에나 있어요!
+usecode,2585:2954,2585,2954,92,true,Security Cartel HQD^___________________^*^Accessing system:*.*.*.*^^Thresher Cannon: *ACTIVE,보안 카르텔 HQD^___________________^*^시스템 접속 중:*.*.*.*^^스레셔 캐논: *활성
+usecode,2585:3071,2585,3071,167,true,To all Refinery Ops^2nd Class Tech Stokes has once again started a fire in the thermalcoupler area.^We ask again that all employees smoke only in the authorized areas.,정유 공정 전 직원에게^2급 기술자 스톡스가 또 열 결합기 구역에서 화재를 냈습니다.^다시 안내드립니다. 흡연은 지정 구역에서만 해 주십시오.
+usecode,2585:3263,2585,3263,143,true,To all Refinery Ops^3rd Class Tech Brandt has contaminated the fifth level with dangerous^plutonium isotopes again. Be careful where you step.^,정유 공정 전 직원에게^3급 기술자 브란트가 또 5층을 위험한 플루토늄 동위원소로 오염시켰습니다. 이동 시 발밑을 조심하십시오.^
+usecode,2585:3431,2585,3431,120,true,Security Cartel:^________________^Remote viewing facility.^*Thermal Coupler power system.^^Watch Station: ^*<NOW ACTIVE>,보안 카르텔:^________________^원격 관측 시설.^*열 결합기 전력 시스템.^^감시소: ^*<현재 활성>
+usecode,2585:3576,2585,3576,130,true,Refinery Operations:^____________________^Now interfacing with remote service droid...*^Thermatron ZC90201^^Unit is now *-ONLINE-.,정유 공정:^____________________^원격 서비스 드로이드 연결 중...*^Thermatron ZC90201^^장치 상태: *-온라인-.
+usecode,2585:3731,2585,3731,98,true,Security Cartel: ^^Remote alarm panel^User ID <TZ81664>^*^Area is secured:*^Stand down from alert.,보안 카르텔: ^^원격 경보 패널^사용자 ID <TZ81664>^*^구역 안전 확인:*^경계 해제.
+usecode,2585:3854,2585,3854,83,true,Security Cartel:^__________________^Remote Operations^Watch Station: ^*<NOW ACTIVE>,보안 카르텔:^__________________^원격 작전^감시소: ^*<현재 활성>
+usecode,2585:3962,2585,3962,249,true,"From: DBEYER^______________^Due to the alert, I have hidden my keycard. Do not open the safe unless it's of absolute ^importance, for there could be rebel saboteurs about. Keep in mind that this may not be a drill, this could be for real this time.^",발신: DBEYER^______________^경보 때문에 키카드를 숨겼습니다. 꼭 필요한 경우가 아니면 금고를 열지 마십시오. 주변에 반군 파괴 공작원이 있을 수 있습니다. 이번에는 훈련이 아니라 실제 상황일 수도 있습니다.^
+usecode,2585:4228,2585,4228,25,true, is this week's passcode., 가 이번 주 암호입니다.
+usecode,2585:4282,2585,4282,117,true,From: MGREENE^______________^*You will have to learn to write down the new passcodes.^I can't keep giving these out!^,발신: MGREENE^______________^*새 암호는 꼭 적어 두세요. 계속 알려 줄 수는 없어요!^
+usecode,2585:4416,2585,4416,25,true, is this week's passcode., 가 이번 주 암호예요.
+usecode,2585:4449,2585,4449,34,true,"^This is the last time, Philbert!^","^필버트, 정말 마지막이에요!^"
+usecode,2585:4509,2585,4509,88,true,NOTICE:^^To: All Personnel^Please remember to keep your keycards with you at all times.^,공지:^^수신: 전 직원^키카드는 항상 몸에 지니십시오.^
+usecode,2585:4622,2585,4622,95,true,Security Cartel: ^Operations Center.^User ID T*Z*1*6*^^Area is secured:*^Stand down from Alert.,보안 카르텔: ^작전 센터.^사용자 ID T*Z*1*6*^^구역 안전 확인:*^경계 해제.
+usecode,2585:4742,2585,4742,177,true,"Security Cartel: ^Operations Center.*^User ID T*Z*1*6*^^Due to malfunctions within the security grid, the telepad is inoperative. Please use the backup telepad in the west wing.",보안 카르텔: ^작전 센터.*^사용자 ID T*Z*1*6*^^보안망 오류로 텔레패드를 사용할 수 없습니다. 서관의 예비 텔레패드를 이용하십시오.
+usecode,2585:4941,2585,4941,62,true,Phase one of the impassable laser field has been de-activated.,차단 레이저 필드 1단계가 비활성화되었습니다.
+usecode,2585:5028,2585,5028,78,true,NOTICE: To all Techs - ^The passcode to Dr. Hoffman's lab has been changed to^,공지: 기술자 전원 - ^호프먼 박사 연구실 암호가 다음과 같이 변경되었습니다^
+usecode,2585:5126,2585,5126,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2585:5192,2585,5192,30,true,Mission 2 Generic Message 0-9^,미션 2 공용 메시지 0-9^
+usecode,2585:5250,2585,5250,115,true,Attention Plant Workers:^There has been a change in security procedures. The security passcode has been changed to ,공장 근무자 전원에게:^보안 절차가 변경되었습니다. 새 보안 암호:
+usecode,2585:5385,2585,5385,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2585:5430,2585,5430,124,true,Thermatron Assembly Line:^_____________^Now interfacing with remote droid *.*.*.^<Thermatron> VTK944^^Unit is now *-ONLINE-.,Thermatron 조립 라인:^_____________^원격 드로이드 연결 중 *.*.*.^<Thermatron> VTK944^^장치 상태: *-온라인-.
+usecode,2585:5576,2585,5576,45,true,Thermatron Manufacturing Plant:^_____________,Thermatron 제조 공장:^_____________
+usecode,2585:5646,2585,5646,86,true,Refinery Operations:^____________^Remote viewing facility.^*Restricted Access*^Granted,정유 공정:^____________^원격 관측 시설.^*제한 구역*^접근 허가
+usecode,2585:5757,2585,5757,90,true,Security Cartel:^________________^Remote viewing facility.^*Production Line^*<DEACTIVATED>,보안 카르텔:^________________^원격 관측 시설.^*생산 라인^*<비활성화>
+usecode,2585:5872,2585,5872,113,true,Security Cartel:^________________^*Auxiliary Production Line^*<ACTIVE>^Shut down requires Security Card Clearance,보안 카르텔:^________________^*보조 생산 라인^*<가동 중>^중단하려면 보안 카드 승인이 필요합니다
+usecode,2585:6007,2585,6007,46,true,Thermatron Auxiliary Production Line:^________,테르마트론 보조 생산 라인:^________
+usecode,2585:6078,2585,6078,61,true,Security Cartel:^________________^*Laser Field^*<DEACTIVATED>,보안 카르텔:^________________^*레이저 필드^*<해제>
+usecode,2585:6164,2585,6164,129,true,Security Cartel:^________________^Remote viewing facility.^*Laser Field^*<ACTIVE>^Security card clearance required to de-activate,보안 카르텔:^________________^원격 감시 시설.^*레이저 필드^*<작동 중>^해제하려면 보안 카드 승인이 필요합니다
+usecode,2585:6321,2585,6321,101,true,"Thermatron Assembly Line Vault:^____To access the Thermatron design plans, use the new security code ",테르마트론 조립 라인 금고:^____테르마트론 설계도를 보려면 새 보안 암호를 입력하세요: 
+usecode,2585:6442,2585,6442,57,true,^Memorize the code and delete this message immediately! <,^암호를 잘 기억하고 이 메시지는 즉시 삭제하세요! <
+usecode,2585:6525,2585,6525,61,true,Security Cartel:^________________^*Laser Field^*<DEACTIVATED>,보안 카르텔:^________________^*레이저 필드^*<해제>
+usecode,2585:6611,2585,6611,118,true,Remote Security Op:^_____________^Now interfacing with remote droid *.*.*.^<Thermatron> ATK656^^Unit is now *-ONLINE-.,원격 보안 제어:^_____________^원격 드로이드 접속 중 *.*.*.^<테르마트론> ATK656^^기체 *-접속 성공-.
+usecode,2585:6754,2585,6754,61,true,^Security Control:^_______________^^*Laser Field^*<ACTIVATED>,^보안 제어:^_______________^^*레이저 필드^*<작동 중>
+usecode,2585:6840,2585,6840,92,true,Security Cartel HQD^___________________^*^Accessing system:*.*.*.*^^Thresher Cannon: *ACTIVE,보안 카르텔 HQD^___________________^*^시스템 접속 중:*.*.*.*^^트레셔 포: *가동 중
+usecode,2585:6957,2585,6957,123,true,Security Cartel HQD^___________________^*^Accessing system:*.*.*.*^^SORC Monitoring station security field:^^*<DEACTIVATED>,보안 카르텔 HQD^___________________^*^시스템 접속 중:*.*.*.*^^SORC 감시소 보안 필드:^^*<해제>
+usecode,2585:7114,2585,7114,84,true,Security Station 5:^^The passcode to the Sector Y15 blast door has been changed to: ,보안 기지 5:^^Y15 구역 방폭문의 암호가 변경되었습니다: 
+usecode,2585:7218,2585,7218,6,true,*.*.*.,*.*.*.
+usecode,2585:7232,2585,7232,35,true,^^Spies are everywhere so be alert!,^^스파이를 경계하세요!
+usecode,2585:7293,2585,7293,373,true,"^* WEC Email^^To: Prof. Coulson^^From: Sev Dorren,^Security Chief^^Professor, I have installed a force-field at the entrance to the SORC station as you instructed. If there is anything further required please let me know. ^PS: The only way to access the force-field is through the central computer, so I am sure it will be quite safe from any saboteurs. .^*End of Message <","^* WEC 메일^^수신: Coulson 교수^^발신: 세브 도렌,^보안 책임자^^교수님, 지시대로 SORC 기지 입구에 포스 필드를 설치했습니다. 추가로 필요한 일이 있으면 알려 주십시오.^추신: 이 필드는 중앙 컴퓨터로만 제어할 수 있어, 파괴 공작으로부터 안전합니다.^*메시지 끝 <"
+usecode,2585:7697,2585,7697,124,true,^*Private Journal:^Sev Dorren^^Note to remind myself about the SORC station. I have changed the force field access code to: ,^*개인 일지:^세브 도렌^^SORC 기지 관련 메모. 포스 필드 접근 암호를 다음과 같이 변경했다: 
+usecode,2585:7841,2585,7841,18,true,^*End of Message <,^*메시지 끝 <
+usecode,2585:7885,2585,7885,46,true,Security code to Level 4 express elevator is: ,4층 고속 승강기 보안 암호: 
+usecode,2585:7969,2585,7969,41,true,Code to Security Station forcebridge is: ,보안 기지 포스 브리지 암호: 
+usecode,2585:8068,2585,8068,130,true,"Matt - Since you're new, and most likely unfamiliar with all of these new numbers, I thought I'd give you this one for free. It's ","Matt, 처음 온 사람에게는 암호가 너무 많겠지. 이번 것은 알려 줄게. 암호는 "
+usecode,2585:8218,2585,8218,6,true,. J.J.,. J.J.
+usecode,2585:8242,2585,8242,44,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*,WEC 보안 시스템:^^원격 카메라: 작동 중*
+usecode,2585:8311,2585,8311,248,true,"Dr. Watson:^Since we no longer produce the 37x18 Chip at the Snell Memorial Science Center, you can expect to receive the remaining chips for meltdown this afternoon. See that no chips find their way out of your facility.^L. Probst^End of Message <","Watson 박사님:^Snell Memorial 과학 센터에서 37x18 칩 생산을 중단했으니, 현재 보유한 칩은 오늘 오후 처리 시설로 운반합니다. 칩을 시설에서 가지고 나가는 일이 없게 확인해 주십시오.^L. Probst^메시지 끝 <"
+usecode,2585:8584,2585,8584,202,true,"Ms. Ashcraft - *It has come to my attention that you have had problems with your platform elevator. Just put an Out of Order sign on it, and I'll send a maintenance worker out to fix it A.S.A.P. Larson ",애시크래프트 님 - *승강기 문제가 있다는 보고를 받았습니다. 고장 안내문을 표시해 두세요. 수리 담당자를 보내 즉시 고치겠습니다. Larson 
+usecode,2585:8811,2585,8811,61,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^M.E.L.F. Station,WEC 보안 시스템:^^원격 카메라: 작동 중*^M.E.L.F. 기지
+usecode,2585:8897,2585,8897,71,true,WEC SECURITY SYSTEM:^^Remote Camera: *ACTIVE^Teleporter Room^Level Four,WEC 보안 시스템:^^원격 카메라: *작동 중^텔레포트실^4층
+usecode,2585:8993,2585,8993,68,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Security System^*ACTIVE,WEC 보안 시스템:^^원격 카메라: 작동 중*^보안 시스템^*작동 중
+usecode,2585:9106,2585,9106,139,true,Dear Dr. Soose:^A new keypad for your very own safe I have now put in its very own place With its very own numbers^ And its very own code (,"수스 박사님께:^박사님 금고에 새 키패드를 달았습니다. 숫자도 박사님 전용, 암호도 박사님 전용입니다 ("
+usecode,2585:9272,2585,9272,37,true,Now you can store your very own load!,이제 박사님 물건도 마음껏 보관하세요!
+usecode,2585:9327,2585,9327,90,true,WEC SECURITY SYSTEM:^Remote Camera: ACTIVE*^Security System^*ACTIVE^Forcefield Deactivated,WEC 보안 시스템:^원격 카메라: 활성*^보안 시스템^*활성^포스 필드 비활성화
+usecode,2591:269,2591,269,183,true,To: Senator Templin^From: Security^Due to recent rebel threats Senator Manderfeld's office has changed his teleportation coordinates.^Your Speed-Tele will have to be reprogrammed to: ,수신: 템플린 상원의원^발신: 보안부^최근 반군 위협으로 맨더펠드 의원실의 전송 좌표가 변경되었습니다.^Speed-Tele을 다음 좌표로 재설정하십시오:
+usecode,2591:472,2591,472,23,true,.^*And Have a Nice Day.,.^*좋은 하루 되십시오.
+usecode,2591:510,2591,510,30,true,Congressional Office Security^,의회 사무실 보안부^
+usecode,2591:585,2591,585,173,true,"To: Senator Manderfeld^From: Security^Due to recent rebel threats, the Courtroom has changed its teleportation coordinates.^Your Speed-Tele will have to be reprogrammed to: ",수신: 맨더펠드 상원의원^발신: 보안부^최근 반군 위협으로 법정의 전송 좌표가 변경되었습니다.^Speed-Tele을 다음 좌표로 재설정하십시오:
+usecode,2591:778,2591,778,23,true,.^*And Have a Nice Day.,.^*좋은 하루 되십시오.
+usecode,2591:816,2591,816,30,true,Congressional Office Security^,의회 사무실 보안부^
+usecode,2591:891,2591,891,196,true,"To: Senator Sheffield^ From: Congressional Security^ Due to recent rebel threats, the Clerical Division has changed its teleportation coordinates. Your Speed-Tele will have to be reprogrammed to: ",수신: 셰필드 상원의원^발신: 의회 보안부^최근 반군 위협으로 사무국의 전송 좌표가 변경되었습니다. Speed-Tele을 다음 좌표로 재설정하십시오:
+usecode,2591:1107,2591,1107,26,true,^*And ** Have a Nice Day.<,^* ** 좋은 하루 되십시오.<
+usecode,2591:1148,2591,1148,30,true,Congressional Office Security^,의회 사무실 보안부^
+usecode,2591:1223,2591,1223,200,true,"To: Senator Blayne^ From: Congressional Security^^Per your request for additional security, we have changed your teleportation coordinates to the auditorium. Your Speed-Tele has been reprogrammed to: ",수신: 블레인 상원의원^발신: 의회 보안부^^추가 보안 요청에 따라 강당 전송 좌표를 변경했습니다. Speed-Tele은 다음 좌표로 재설정되었습니다:
+usecode,2591:1443,2591,1443,19,true,.^Have a Nice Day.<,.^좋은 하루.<
+usecode,2591:1477,2591,1477,30,true,Congressional Office Security^,의회 사무실 보안부^
+usecode,2591:1532,2591,1532,473,true,"To: all WEC Secretaries, G Level^ From: Senator Snell^ To maintain a high security rating, and to protect all of *YOU* people from spies and saboteurs, we have added a few more security precautions. Vetrons have been added to the usual security forces. They are here only as an added protective measure. Be very careful, and wear your security badges at ALL times.^Moreover, anyone entering a secure area without proper ID will be terminated on the spot.^Have a nice day...",수신: G층 WEC 비서 전원^발신: 스넬 상원의원^높은 보안 등급을 유지하고 여러분 *모두*를 스파이와 파괴 공작원으로부터 보호하기 위해 보안 조치를 강화했습니다. 기존 경비 병력에 베트론도 추가 배치했습니다. 이는 여러분을 보호하기 위한 조치이니 항상 신분증을 착용하고 각별히 주의하십시오.^또한 신분증 없이 보안 구역에 들어오면 현장에서 즉시 처분됩니다.^좋은 하루 되십시오...
+usecode,2591:2030,2591,2030,76,true,"Due to rebel infiltration, the combination to the safe has been changed to: ",반군 침투로 금고 암호가 변경되었습니다. 새 암호:
+usecode,2591:2185,2591,2185,115,true,"To: All Senators^ From: Congressional Security^ ^Due to recent rebel threats,^  the passcode has been changed^  to ",수신: 상원의원 전원^발신: 의회 보안부^^최근 반군 위협으로 암호가 변경되었습니다. 새 암호: 
+usecode,2591:2320,2591,2320,27,true,.^*And ** Have a Nice Day.<,.^* ** 좋은 하루 되십시오.<
+usecode,2591:2355,2591,2355,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2591:2389,2591,2389,30,true,Congressional Office Security^,의회 사무실 보안부^
+usecode,2591:2444,2591,2444,56,true,WEC Security System *  EEOD Nerve Gas   Storage Facility,WEC 보안 시스템 *  EEOD 신경 가스 저장 시설
+usecode,2591:2528,2591,2528,87,true,"Karl, I know it sounds silly, but I forgot the passcode to the EEOD Facility. Isn't it ","칼, 우습게 들리겠지만 EEOD 시설 암호를 잊어버렸어. 암호가"
+usecode,2591:2635,2591,2635,28,true,?^ Darrin ^*End of Message <, 맞지?^ 대린 ^*메시지 끝 <
+usecode,2591:2686,2591,2686,24,true,The Cheese Man Cometh...,치즈맨이 온다...
+usecode,2591:2735,2591,2735,149,true,"Tony, I've found that standing too close to the EEOD for extended time periods does funny things to my hair. Have you had any problems lately? ^Phil ","토니, EEOD 가까이에 오래 있으면 머리카락이 이상해지는 걸 알았어. 너도 요즘 그런 문제 있어?^필 "
+usecode,2591:2909,2591,2909,156,true,"Phil, the only problem I've been having is that my hair is kinda hard and falls off at a certain length. It's sorta like a porcupine,whatever that is. ^Tony","필, 내 문제라곤 머리카락이 딱딱해지고 어느 정도 길어지면 빠지는 것뿐이야. 고슴도치처럼 보이는데, 그게 뭔지는 잘 모르겠지만.^토니"
+usecode,2591:3090,2591,3090,150,true,"Warning: It has recently been discovered that prolonged exposure to the EEOD may cause bad hair problems. Limit time spent in the area, please. WECHC^",경고: EEOD에 오래 노출되면 머리카락에 이상이 생길 수 있다는 사실이 최근 확인되었습니다. 해당 구역에 오래 머물지 마십시오. WECHC^
+usecode,2591:3288,2591,3288,52,true,Bad command or file name...^Message is out of range.,명령 또는 파일명 오류...^메시지 범위 초과.
+usecode,2591:3359,2591,3359,55,true,Phase One of Three of Laser Beam deactivation initiated,레이저 빔 해제 3단계 중 1단계를 시작합니다.
+usecode,2591:3436,2591,3436,50,true,Alarm Deactivated. Security system will now reset.,경보가 해제되었습니다. 보안 시스템을 재설정합니다.
+usecode,2591:3508,2591,3508,41,true,All system alarms are currently inactive.,모든 시스템 경보가 꺼져 있습니다.
+usecode,2591:3571,2591,3571,66,true,Retrieving remote location security access.^* * * ^Access cleared.,원격 구역 보안 권한 확인 중.^* * * ^접근 허가.
+usecode,2591:3659,2591,3659,55,true,Security camera for level 4 firing range now activated.,4층 사격장 보안 카메라가 활성화되었습니다.
+usecode,2591:3736,2591,3736,73,true,Security camera for level 2 information and briefing center now activated,2층 정보 및 브리핑 센터 보안 카메라가 활성화되었습니다
+usecode,2591:3831,2591,3831,37,true,Level 1 Security Access now activated,1층 보안 접근 권한이 활성화되었습니다
+usecode,2591:3890,2591,3890,55,true,Phase Two of Three of Laser Beam deactivation initiated,레이저 빔 해제 3단계 중 2단계를 시작합니다.
+usecode,2591:3967,2591,3967,57,true,Phase Three of Three of Laser Beam deactivation initiated,레이저 빔 해제 3단계 중 3단계를 시작합니다.
+usecode,2591:4046,2591,4046,41,true,Storage Facility Security now deactivated,저장 시설 보안이 해제되었습니다.
+usecode,2591:4138,2591,4138,127,true,Senator Spector: I had Maintenance install a new security keypad in the secret entrance to the Detention Hall. The passcode is ,스펙터 상원의원: 시설부에 구금실 비밀 입구의 보안 키패드를 새로 설치하게 했습니다. 암호는 
+usecode,2591:4291,2591,4291,30,true,Please keep this to yourself. ,이 내용은 비밀로 해 주세요. 
+usecode,2591:4329,2591,4329,8,false,^Richard,^리처드
+usecode,2591:4345,2591,4345,18,true,^*End of Message <,^*메시지 끝 <
+usecode,2591:4381,2591,4381,90,true,"The WEC T305i is currently off-line, and will not be back on-line until 0300 hours. WECTS^",WEC T305i는 현재 오프라인이며 0300시까지는 복구되지 않습니다. WECTS^
+usecode,2591:4516,2591,4516,97,true,"Tony, I think that the WECTS changed all passcodes in this building. AGAIN. I think yours is now ","토니, WECTS가 이 건물의 모든 암호를 또 바꾼 것 같아. 네 암호는 이제"
+usecode,2591:4633,2591,4633,9,true,. Jassica,. 제시카
+usecode,2591:4660,2591,4660,58,true,WEC SECURITY SYSTEM:^Remote Camera: ACTIVE** Schmooze Room,WEC 보안 시스템:^원격 카메라: 활성** 접대실
+usecode,2591:4766,2591,4766,97,true,"Hey, John. Since you're doing security again tonight, you'll need to know today's passcode. It's ","존, 안녕. 오늘 밤에도 보안 근무라면 오늘 암호를 알아야 해. 암호는"
+usecode,2591:4883,2591,4883,44,true,. I don't think it'll change until sometime ,. 아마 내일이나 모레까지는
+usecode,2591:4935,2591,4935,29,true,tomorrow or the next day. Ted,안 변할 거야. 테드
+usecode,2591:4982,2591,4982,64,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^*WEC Detention Hall,WEC 보안 시스템:^^원격 카메라: 활성*^*WEC 구금실
+usecode,2591:5071,2591,5071,70,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Office of Senator B. Pete,WEC 보안 시스템:^^원격 카메라: 활성*^B. 피트 상원의원 사무실
+usecode,2591:5186,2591,5186,121,true,To all Departmental Supervisors: I am requiring individual meetings with each of you today. The passcode to my office is ,모든 부서 감독관에게: 오늘 여러분과 개별 면담을 하겠습니다. 제 사무실 암호는 
+usecode,2591:5327,2591,5327,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2591:5364,2591,5364,309,true,"To all Departmental Supervisors: According to new WEC Policy #7461, We are now requiring that all teleporters be deactivated during the new 16 hour work schedule. We believe that this will increase productivity, as we will be able to prohibit extraneous teleporting between the hours of 6:00am and 10:00pm. D.",모든 부서 감독관에게: 새 WEC 정책 #7461에 따라 16시간 근무제 동안 모든 텔레포터를 비활성화합니다. 오전 6시부터 오후 10시까지 불필요한 텔레포트를 막아 생산성을 높일 수 있을 것으로 판단합니다. D.
+usecode,2591:5715,2591,5715,29,true,*Security Shield *DEACTIVATED,*보안 실드 *비활성화
+usecode,2591:5761,2591,5761,139,true,To all Supervisors: Please keep in mind that no employees are to leave the building between the hours of 6:00am and 10:00pm Thank you. L.P.,모든 감독관에게: 오전 6시부터 오후 10시까지는 어떤 직원도 건물을 나갈 수 없습니다. 이 점에 유의해 주십시오. 감사합니다. L.P.
+usecode,2591:5942,2591,5942,60,true,*Security Shield *DEACTIVATED Please re-activate immediately,*보안 실드 *해제 상태 즉시 다시 작동시키십시오
+usecode,2591:6019,2591,6019,179,true,Maire -^We've got to quit playing that experimental music over the system. It's only causing more troubles in my sector. Do you know if there's anything that can be done? Laura B.,메어 -^실험용 소리를 방송에 내보내지 말아야겠어. 우리 구역에 문제만 늘고 있어. 중단할 방법이 없을까? 로라 B.
+usecode,2591:6240,2591,6240,29,true,*Security Shield *DEACTIVATED,*보안 실드 *해제 상태
+usecode,2591:6286,2591,6286,201,true,"Laura - No, we can't stop that music. Draygan has made it a mandatory treatment to go along with those new glass barriers. I guess it's just some more of that mind control stuff he likes so much. Maire",로라 - 그 방송은 중단할 수 없어. 드레이건이 새 유리 장벽에 더해 필수 치료로 지정했어. 정신 제어 실험이 또 시작한 것 같아. 메어
+usecode,2591:6512,2591,6512,405,true,"OSI Writer, Ver 121.c^*The Tale of Rancid ^Rancid the swamprat was a big pain and especially fond of his wonderful drain. But rats of this sort should not boast quite like that, for just entering the sewer was a swampcat! With a growl and a hiss, the cat made his leap - and Rancid the swamprat ran back to his keep. A huffing and puffing, the swampcat did blow, but Rancid the swamprat knew where to go! ",OSI 문서 도구 121.c^*Rancid 이야기^습지에 사는 Rancid는 늘 문제를 일으키며 자기가 사는 하수구를 좋아했다. 하지만 큰소리를 치자 사나운 짐승이 나타나고 말았다! 짐승이 달려들자 Rancid는 집으로 달렸다. 짐승도 따라 달렸지만 Rancid는 도망갈 길을 알고 있었다! 
+usecode,2591:6942,2591,6942,443,true,"So up to the gutter, a few feet away, he ran and he ran, as the cat made his play, 'Forget this chasing, it's just not for me, a gun's more my style, and much easier you see,' And as he pulled the trigger, there was a huge flash, that smoked and caught fire, and singed that cats' ass! 'Ha Ha, Ha ha,' laughed swamprat, 'You are so fun! 'Cause not every cat can shoot a capgun!'*^hmmm...this is pretty bad. Maybe I won't send it to everyone...","Rancid는 조금 먼 배수로까지 달렸다. 짐승은 계속 따라갔다. ""따라가는 건 이제 그만! 무기가 더 좋아!"" 짐승이 무기를 발사하자 큰 불이 나서 자신의 몸을 태우고 말았다! Rancid가 말했다. ""하하! 정말 재미있어! 그런 작은 무기를 들다니!""*^음... 이야기가 별로네. 모두에게 보내지는 말아야겠어..."
+usecode,2591:7433,2591,7433,48,true,DECLAN! The passcode hasn't changed! It's STILL ,Declan! 암호는 변하지 않았어! 아직도 
+usecode,2591:7501,2591,7501,23,true,. ^Now QUIT bugging me!,. ^이제 그만 물어봐!
+usecode,2591:7532,2591,7532,6,true,^ Alec,^ Alec
+usecode,2591:7556,2591,7556,63,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Cloning Studio #1A,WEC 보안 시스템:^^원격 카메라: 작동 중*^복제 연구실 #1A
+usecode,2591:7644,2591,7644,64,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #1A,WEC 보안 시스템:^^원격 카메라: 작동 중*^부화 준비실 #1A
+usecode,2591:7756,2591,7756,108,true,"Okay, Declan, it seems you keep relying on me to supply you with the passcode for Cloning Studio #1A. It is ","Declan, 복제 연구실 #1A 암호를 매번 나에게 물어보는구나. 암호는 "
+usecode,2591:7884,2591,7884,32,true,. Please don't forget it again. ,. 다음에는 꼭 기억해. 
+usecode,2591:7924,2591,7924,6,true, ^Alec, ^Alec
+usecode,2591:7948,2591,7948,61,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Hatching Chamber,WEC 보안 시스템:^^원격 카메라: 작동 중*^부화실
+usecode,2591:8034,2591,8034,63,true,WEC SECURITY SYSTEM:^Remote Camera: ACTIVE*^Incubation Room #2A,WEC 보안 시스템:^원격 카메라: 작동 중*^부화 준비실 #2A
+usecode,2591:8122,2591,8122,230,true,"Dr. Rosillos,^I have good news about my latest endeavor. I now have several pods in the hatching chamber, and I believe they will soon reach their final term and be ready for testing within days.^^You should come see them. ^Gregor","로실로스 박사님,^새 연구가 잘되고 있습니다. 부화실에 포드 여러 개를 설치했고 성장 단계를 마친 후 바로 실험할 수 있을 것으로 예상합니다.^^직접 와서 봐 주십시오. ^그레고르"
+usecode,2591:8377,2591,8377,190,true,"Guardsman on duty: ^Keep watch over the hatching chambers and Dr. Hoffman. Nothing is to happen to any of the new prototype Enforcers, or to Dr. Hoffman. Monitor him frequently.^Cptn. Quince",경비 담당자에게:^부화실과 호프만 박사를 철저히 감시하라. 새 집행관 시제품과 박사에게 문제가 생기면 절대 용납할 수 없다. 박사도 자주 확인하라.^Quince 대장
+usecode,2591:8592,2591,8592,187,true,"Troopers: ^It is imperative that we maintain security in this area. My new experiment is in a delicate stage of development and simply cannot be disturbed. ^Thank you, ^Dr. Gregor Hoffman",전투 요원에게:^이 구역의 보안을 철저히 유지해야 합니다. 내 새 실험은 매우 중요한 단계라 어떤 방해도 용납할 수 없습니다.^감사합니다.^그레고르 호프만 박사
+usecode,2591:8804,2591,8804,312,true,"Dr. Seiler - ^Greetings! I think our new weapon will prove to be fatal to those nasty rebels. I now have the equivalent to a small army nearing completion, and hope to unleash them very soon. I think they're my greatest creation yet. Isn't it fascinating what one can do with just a few tiny human cells? ^Gregor",자일러 박사님 -^좋은 보고입니다! 새 무기는 반군을 확실히 제거할 수 있을 것입니다. 이제 소규모 군대와 같은 병력이 제작 단계에 들어갔고 바로 투입할 수 있기를 기대합니다. 지금까지 만든 것 중 최고입니다. 사람 세포 일부로 이런 성과를 얻다니 정말 대단하지 않습니까? ^그레고르
+usecode,2591:9141,2591,9141,182,true,Guardsman on Duty: ^We are currently under alert due to suspected rebel activity in the area. Under no circumstance is there to be rebel infiltration of this installation.^Cpt. Ayers,당직 경비병:^현재 인근에서 반군 활동이 의심되어 경계 상태입니다. 어떤 일이 있어도 반군이 이 시설에 침투하도록 내버려 둬선 안 됩니다.^에이어스 대위
+usecode,2591:9348,2591,9348,61,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Hatching Chamber,WEC 보안 시스템:^^원격 카메라: 활성*^부화실
+usecode,2591:9439,2591,9439,49,true,Bad command or file name...^File is out of range.,명령 또는 파일명 오류...^파일 범위 초과.
+usecode,2593:246,2593,246,84,true,WARNING:^The laser field has been deactivated for thirty seconds. ^*End of Message <,경고:^레이저 필드가 30초 동안 해제됩니다.^*메시지 끝 <
+usecode,2593:381,2593,381,58,true,ALERT:^Code to deactivate laser barrier in quadrant two:^ ,경보:^2사분면 레이저 장벽 해제 코드:^ 
+usecode,2593:459,2593,459,31,true,^Priority Yellow alert issued. ,^황색 경보 발령.
+usecode,2593:498,2593,498,18,true,^*End of Message <,^*메시지 끝 <
+usecode,2593:531,2593,531,25,true,Kimball Research Facility,킴볼 연구 시설
+usecode,2593:610,2593,610,50,true,Code to deactivate Laser barrier in quadrant one: ,1사분면 레이저 장벽 해제 코드: 
+usecode,2593:680,2593,680,20,true,"*^WARNING, WARNING: ","*^경고, 경고: "
+usecode,2593:708,2593,708,31,true,^Access to facility unimpeded. ,^시설 접근 제한 해제.
+usecode,2593:747,2593,747,27,true,Priority RED alert issued. ,적색 경보 발령. 
+usecode,2593:789,2593,789,25,true,Kimball Research Facility,킴볼 연구 시설
+usecode,2593:859,2593,859,65,true,The code to the force fields has been changed. The new code is:^ ,포스 필드 암호가 변경되었습니다. 새 암호:^ 
+usecode,2593:951,2593,951,25,true,Kimball Research Facility,킴볼 연구 시설
+usecode,2593:1007,2593,1007,66,true,The access code to the computer storage room has been changed to: ,컴퓨터 저장실 접근 암호가 다음과 같이 변경되었습니다:
+usecode,2593:1093,2593,1093,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2593:1144,2593,1144,40,true,^** dleckl... code to security safe is: ,^** dleckl... 보안 금고 암호:
+usecode,2593:1204,2593,1204,13,true,.^**Message <,.^**메시지 <
+usecode,2593:1246,2593,1246,160,true,"From: Marcus Watten, ^Chief of Security To: Bleys Ochoa We've had to restructure the whole system.  As of 0530 today, the new passcode to the security room is: ","발신: 마커스 와튼, 보안 책임자^수신: 블레이스 오초아. 시스템을 전면 재구성했습니다. 오늘 0530시부터 보안실 새 암호는: "
+usecode,2593:1473,2593,1473,92,true,"Dr. Tyrell, I have finished for the night and have locked up the lab. I changed the code to ","타이렐 박사님, 일을 마치고 연구실을 잠갔습니다. 직원들이 물건을 훔치지 못하게 암호를 "
+usecode,2593:1585,2593,1585,41,true, keep the other employees from pilfering., 로 바꾸었습니다.
+usecode,2593:1634,2593,1634,8,true,.^^J.F.S,.^^J.F.S
+usecode,2593:1657,2593,1657,26,true,Kimball Research Facility^,킴볼 연구 시설^
+usecode,2593:1708,2593,1708,64,true,Force field^blocking access^to telepad 5 ^has been deactivated. ,텔레패드 5로 가는 길을 막던 포스 필드가 해제되었습니다. 
+usecode,2593:1794,2593,1794,44,true,Access to^restricted area^has been granted. ,제한 구역 접근이 허가되었습니다. 
+usecode,2593:1852,2593,1852,49,true,Bad command or file name...^File is out of range.,명령 또는 파일명 오류...^파일 범위 초과.
+usecode,2593:1949,2593,1949,155,true,"To: All Employees^From: OWP Security^The OWP Research Facility is under a maximum security threat from rebel forces.Take note, the newest security code is ",수신: 전 직원^발신: OWP 보안부^OWP 연구 시설은 반군의 공격 위협으로 최고 경계 상태입니다. 최신 보안 암호는 
+usecode,2593:2124,2593,2124,44,true,.^This message will be deleted in 24 hours <,.^이 메시지는 24시간 후 삭제됩니다 <
+usecode,2593:2176,2593,2176,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2593:2210,2593,2210,26,true,The OWP Research Facility^,OWP 연구 시설^
+usecode,2593:2261,2593,2261,111,true,OWP Operations:^____________________^Now interfacing with remote service droid...*^Unit ZC90201^^Now *-ONLINE-.,OWP 작전:^____________________^원격 서비스 드로이드 연결 중...*^장치 ZC90201^^현재 *-온라인-.
+usecode,2593:2397,2593,2397,111,true,OWP Operations:^____________________^Now interfacing with remote service droid...*^Unit MXZ2391^^Now *-ONLINE-.,OWP 작전:^____________________^원격 서비스 드로이드 연결 중...*^장치 MXZ2391^^현재 *-온라인-.
+usecode,2593:2536,2593,2536,26,true,The OWP Research Facility^,OWP 연구 시설^
+usecode,2593:2584,2593,2584,37,true,Maximum Security Systems:^*Activated.,최고 보안 시스템:^*활성화.
+usecode,2593:2692,2593,2692,156,true,"To: All Employees^From: OWP Security^The OWP Research Facility is under a maximum security threat from rebel forces. Take note, the newest security code is ",수신: 전 직원^발신: OWP 보안부^OWP 연구 시설은 반군의 공격 위협으로 최고 경계 상태입니다. 최신 보안 암호는 
+usecode,2593:2868,2593,2868,45,true,.^This message will be deleted in 24 hours ^<,.^이 메시지는 24시간 후 삭제됩니다 ^<
+usecode,2593:2921,2593,2921,18,true,.*End of Message <,.*메시지 끝 <
+usecode,2593:2954,2593,2954,26,true,The OWP Research Facility^,OWP 연구 시설^
+usecode,2593:3003,2593,3003,33,true,Draygan Correctional Institution^,드레이건 교정 시설^
+usecode,2593:3059,2593,3059,21,true,Surveillance Central^,중앙 감시실^
+usecode,2593:3106,2593,3106,47,true,Maximum Security Surveillance Tower^Open Access,최고 보안 감시탑^접근 허용
+usecode,2593:3179,2593,3179,29,true,Enforcer Barracks^Open Access,집행관 막사^접근 허용
+usecode,2593:3234,2593,3234,65,true,Draygan Correctional Institution^Maximum Security Cell: 1^*Secure,드레이건 교정 시설^최고 보안 감방: 1^*보안 유지
+usecode,2593:3322,2593,3322,18,true,Lift: *^ACTIVATED^,승강기: *^활성화^
+usecode,2593:3363,2593,3363,24,true,Force Wall De-activated^,포스 월 해제^
+usecode,2593:3413,2593,3413,79,true,Draygan Correctional Institution^Maximum Security Cell: 1^*Security deactivated,드레이건 교정 시설^최고 보안 감방: 1^*보안 해제
+usecode,2593:3518,2593,3518,49,true,Receiving WEC transmision^Establishing vid-link**,WEC 전송 수신 중^영상 링크 연결 중**
+usecode,2593:3590,2593,3590,33,true,Draygan Correctional Institution^,드레이건 교정 시설^
+usecode,2593:3649,2593,3649,53,true,Door is now ajar.^ Have a nice day.^*End of Message <,문이 열렸습니다.^좋은 하루 보내십시오.^*메시지 끝 <
+usecode,2593:3728,2593,3728,129,true,Welcome to:^ The Asylum BBS^^      ///^      o o^  --m--U--m--^ |Your Sysop:|^ |   E---    |^  ----------- ^      / &^     ~   ~^,환영합니다:^ The Asylum BBS^^      ///^      o o^  --m--U--m--^ |시삽:|^ |   E---    |^  ----------- ^      / &^     ~   ~^
+usecode,2593:3880,2593,3880,43,true,The power to the electric walls is now off.,전기 벽 전원이 차단되었습니다.
+usecode,2593:3946,2593,3946,28,true,Electric walls re-activated.,전기 벽 재가동.
+usecode,2593:4003,2593,4003,75,true,ATTENTION ALL GUARDS:^The passcode to the office area has been changed to: ,경비병 전원 주목:^사무실 구역 암호가 변경되었습니다. 새 암호: 
+usecode,2593:4098,2593,4098,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2593:4150,2593,4150,86,true,Professor T. Rooney:^I need to talk to you right away. Come to my office.^The code is:,T. 루니 교수님께:^급히 할 말이 있습니다. 제 사무실로 오십시오.^암호:
+usecode,2593:4256,2593,4256,32,true,^Signed:^Senator J.W. Gault III^,^서명:^J.W. 골트 3세 상원의원^
+usecode,2593:4296,2593,4296,18,true,^*End of Message <,^*메시지 끝 <
+usecode,2593:4344,2593,4344,107,true,NOTICE:^The impassable laser field has been activated. All guards needing to get through can use passcode: ,안내:^통행을 막는 레이저 필드가 작동 중입니다. 통과해야 하는 경비원은 다음 암호를 사용하세요: 
+usecode,2593:4471,2593,4471,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2593:4517,2593,4517,96,true,WARNING:^Computer Security Failure.^Alerting all guards and security systems.^^*End of Message <,경고:^컴퓨터 보안 장애.^경비원과 보안 시스템에 경보를 전송합니다.^^*메시지 끝 <
+usecode,2593:4642,2593,4642,52,true,The New Extra-Special Super Secret passcode is now :,새 최고 비밀 암호는 다음과 같습니다:
+usecode,2593:4714,2593,4714,19,true,.^*End of Message <,.^*메시지 끝 <
+usecode,2593:4757,2593,4757,39,true,Welcome to Hell.^Here comes the Cheese!,지옥에 온 걸 환영해.^이제 시작이야!
+usecode,2593:4825,2593,4825,116,true,"From: Station Security:*^Due to a possible infiltrator, the passcode to the Enforcers' quarters has been changed to ",발신: 시설 보안부:*^침입자에 대비해 집행관 거주 구역 암호를 
+usecode,2593:4958,2593,4958,12,true, to prevent ,로 변경. 
+usecode,2593:4978,2593,4978,45,true,disloyal workers from gaining weapons! ^<EOM>,무기 접근 제한! ^<EOM>
+usecode,2593:5053,2593,5053,119,true,"From: Station Security:*^Due to a possible saboteur, the passcode to the senators' conference room has been changed to ",발신: 시설 보안부:*^파괴 공작 가능성에 대비해 상원 회의실 암호를 
+usecode,2593:5189,2593,5189,12,true, to prevent ,로 변경. 
+usecode,2593:5209,2593,5209,39,true,possible assassins from gaining access!,암살자의 접근을 막기 위한 조치입니다!
+usecode,2593:5275,2593,5275,118,true,Security Cartel ^Droid Manual Overide:*^Networking to *<XHT1138>*Overide of servomech confirmed...^*^*Happy Hunting...,보안 카르텔^드로이드 수동 제어:*^*<XHT1138>*에 접속 중^구동계 제어 성공...^*^*공격을 시작하세요...
+usecode,2593:5419,2593,5419,186,true,Security Cartel Network Base:^^Alpha Alarm Overide...Alarms triggered in this area were a result of a substandard networking interface.^Area is secured. No threats or breaches reported.*,보안 카르텔 네트워크 기지:^^알파 경보 수동 해제...이 구역의 경보는 네트워크 장비 문제로 발생했습니다.^구역은 안전합니다. 위협이나 침입은 발견되지 않았습니다.*
+usecode,2593:5631,2593,5631,169,true,"Though there is no need for panic, everyone must head for the nearest life pod by which to evacuate the space station.^Obey WEC protocol. Congressmen and Senators first!",당황할 필요는 없습니다. 모두 가까운 탈출 포드로 이동해 우주 기지에서 대피하십시오.^WEC 규정을 따르십시오. 의원과 상원의원이 먼저입니다!
+usecode,2593:5826,2593,5826,170,true,"Security Cartel: ^Auxiliary Command Terminal.^Force field control system.^Field will remain intact, unless auxiliary code is *NOT re-entered via Primary Command terminal.",보안 카르텔:^보조 명령 단말기.^포스 필드 제어 시스템.^주 명령 단말기에서 보조 암호를 다시 입력하지 않는 한 필드는 유지됩니다.
+usecode,2593:6022,2593,6022,142,true,"Command Terminal:^Due to Security Level Alpha ^the engineering defenses are now active.^*For safety, keep a 10 meter distance from blast area.",명령 단말기:^보안 등급 알파로 인해^기술 구역 방어 시스템이 작동 중입니다.^*안전을 위해 폭파 구역에서 10미터 이상 거리를 두십시오.
+usecode,2593:6190,2593,6190,100,true,^Auxiliary Command Terminal.^*Netlink connected to barracks 1029-B.^*Accessing connecting passage...,^보조 명령 단말기.^*네트워크: 병영 1029-B 접속.^*연결 통로를 열고 있습니다...
+usecode,2593:6316,2593,6316,128,true,^Auxiliary Command Terminal.^*Netlink connected to Engineering Nine.^*Passcode: 512-555-2788...^*Accessing connecting passage...,^보조 명령 단말기.^*네트워크: 기술 구역 9 접속.^*암호: 512-555-2788...^*연결 통로를 열고 있습니다...
+usecode,2593:6470,2593,6470,137,true,"^Auxiliary Command Terminal:^Due to high levels of radioactive output, excessive durations within the containment room are not advisable.",^보조 명령 단말기:^방사선 수치가 높으니 격리실에 오래 머물지 마십시오.
+usecode,2593:6633,2593,6633,87,true,WEC SECURITY SYSTEM:^Alternate^Security^System^^Remote Vetron:*.*.*. ALL SYSTEMS ACTIVE,WEC 보안 시스템:^보조^보안^시스템^^원격 베트론:*.*.*. 모든 시스템 작동 중
+usecode,2593:6769,2593,6769,63,true,The passcode for the North Entrance Incubation Room #3A is now ,부화 준비실 #3A N 출입구 암호는 
+usecode,2593:6849,2593,6849,14,true,", because too ",입니다. 
+usecode,2593:6871,2593,6871,36,true,many people were sharing passcodes. ,암호 공유가 너무 많았기 때문입니다. 
+usecode,2593:6915,2593,6915,30,true,"Remember, keep it to yourself!",암호는 비밀로 하십시오!
+usecode,2593:6963,2593,6963,64,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #3A,WEC 보안 시스템:^^원격 카메라: 작동 중*^부화 준비실 #3A
+usecode,2593:7076,2593,7076,108,true,Earl - The new passcode reader for the East Entrance to Incubation Room #3A isn't working well. I know it's ,Earl - 부화 준비실 #3A 동문의 새 암호 장치가 제대로 작동하지 않아. 암호가 
+usecode,2593:7201,2593,7201,18,true,", but I can't get ",인 건 아는데 
+usecode,2593:7227,2593,7227,43,true,it to open all the time. Could you fix it? ,문이 늘 열리지는 않아. 고쳐 줄 수 있어? 
+usecode,2593:7278,2593,7278,5,true,Norma,노마
+usecode,2593:7301,2593,7301,64,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^Incubation Room #4A,WEC 보안 시스템:^^원격 카메라: 작동 중*^부화 준비실 #4A
+usecode,2593:7391,2593,7391,72,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*^BioWaste Reclamation Center,WEC 보안 시스템:^^원격 카메라: 작동 중*^생물 오염물 처리장
+usecode,2593:7492,2593,7492,234,true,"^Doyle, this new breed of Silencer does not have any of the 'morality' problems of the previous generation. Soon the WEC will be able to crush the pitiful resistance! *^*Oh, due to a possible rebel invasion the passcode is changed to ","^도일, 새 사일런서는 이전 세대의 인간성 문제가 없어. 이제 WEC가 반군을 모두 제거할 수 있을 거야! *^*아, 반군 침입 가능성 때문에 암호를 "
+usecode,2593:7771,2593,7771,122,true,"Audrey, Please come to my private chamber. I've got a new, larger specimen to show you. You will be most pleased! - Greggy","오드리, 내 개인실로 와 줘. 새로 들어온 더 큰 표본을 보여 주고 싶어. 아주 마음에 들 거야! - 그레기"
+usecode,2593:7919,2593,7919,95,true,Accessing Security Com 2341 ^*Please Wait ^Security Shields Down ^*Chrysalis Chambers Now Open ,보안 통신 2341 접속 중 ^*잠시 기다려 주십시오 ^보안 실드 해제 ^*크리설리스 격실 개방 
+usecode,2593:8040,2593,8040,113,true,From: M. Galway^To: R. Renteria^You're not cool enough to to have Sonex panels. Return them immediately! Or else!,발신: M. 골웨이^수신: R. 렌테리아^Sonex 패널은 네 수준에 안 맞아. 당장 돌려놔! 안 그러면 두고 봐!
+usecode,2593:8179,2593,8179,90,true,From: DSNELL^______________^*You're Fired!^*^*^Turn in your badge and collect your things!,발신: D. 스넬^______________^*해고다!^*^*^배지를 반납하고 짐을 챙겨라!
+usecode,2593:8295,2593,8295,196,true,"Security Cartel:^______________^Due to a possible infiltrator in the refinery, Alpha level will remain in effect.All high clearance areas will only be accessible via the network. ^<End of Message>",보안 카르텔:^______________^정유 시설에 침입자가 있을 가능성이 있어 알파 경계를 계속 유지합니다. 보안 등급이 높은 구역은 네트워크를 통해서만 접근할 수 있습니다.^<메시지 끝>
+usecode,2593:8523,2593,8523,86,true,From: HSMITH^______________^I think some one at the head office has screwed up again.^,발신: HSMITH^______________^본사에서 누군가 또 일을 망친 것 같아.^
+usecode,2593:8629,2593,8629,31,true, is still this week's passcode., 가 아직 이번 주 암호야.
+usecode,2593:8668,2593,8668,55,true,^It would serve them right if the rebels got in here...,^반군이 여기까지 들어오면 그 사람들 꼴 좋겠네...
+usecode,2593:8750,2593,8750,153,true,"WEC Central Co*mma*@^#$%.*.*.*^^RESISTNET: *^Welcome, Rebel...^We have hidden some items for you in the safe.^Keep up the good work...^     The Designers","WEC 중앙 통*신*@^#$%.*.*.*^^RESISTNET: *^환영한다, 반군...^금고 안에 물품을 숨겨 두었다.^계속 잘해 줘...^     개발진"
+usecode,2593:8929,2593,8929,127,true,Refinery Operations:^____________________^Now interfacing with remote service droid...*^<Roaming Susan>^^Unit is now *-ONLINE-.,정유 공정:^____________________^원격 서비스 드로이드 연결 중...*^<Roaming Susan>^^장치 상태: *-온라인-.
+usecode,2593:9082,2593,9082,72,true,Security Operations:^____________________^Lithium Power Core*^Level Nine,보안 작전:^________________^리튬 동력 코어*^9층
+usecode,2593:9180,2593,9180,82,true,SATELLITE TARGETING:^____________________<SATARG>*^^Weapons Operations^Level Seven,위성 조준:^____________________<SATARG>*^^무기 작전^7층
+usecode,2593:9288,2593,9288,63,true,Security Cartel:^________________^*Production Line^*<ACTIVATED>,보안 카르텔:^________________^*생산 라인^*<활성화>
+usecode,2593:9377,2593,9377,79,true,Security Cartel:^________________^*Production Line Force Barrier^*<DEACTIVATED>,보안 카르텔:^________________^*생산 라인 포스 장벽^*<비활성화>
+usecode,2593:9482,2593,9482,118,true,NOTICE:^The impassable laser field has been activated. The laser fields must be reactivated after use.^*End of Message,공지:^차단 레이저 필드가 활성화되었습니다. 사용 후에는 레이저 필드를 다시 활성화해야 합니다.^*메시지 끝
+usecode,2593:9626,2593,9626,44,true,WEC SECURITY SYSTEM:^^Remote Camera: ACTIVE*,WEC 보안 시스템:^^원격 카메라: 활성*
+usecode,2593:9684,2593,9684,49,true,Bad command or file name...^File is out of range.,명령 또는 파일명 오류...^파일 범위 초과.
+usecode,2593:9760,2593,9760,49,true,Bad command or file name...^File is out of range.,명령 또는 파일명 오류...^파일 범위 초과.
+usecode,2594:280,2594,280,3,false,01a,
+usecode,2594:337,2594,337,3,false,01b,
+usecode,2594:394,2594,394,3,false,01c,
+usecode,2594:451,2594,451,3,false,01d,
+usecode,2594:508,2594,508,3,false,01e,
+usecode,2594:565,2594,565,3,false,02b,
+usecode,2594:622,2594,622,3,false,02c,
+usecode,2594:679,2594,679,3,false,02d,
+usecode,2594:736,2594,736,3,false,02e,
+usecode,2594:793,2594,793,3,false,02f,
+usecode,2594:850,2594,850,3,false,02g,
+usecode,2594:907,2594,907,3,false,02h,
+usecode,2594:964,2594,964,3,false,02i,
+usecode,2594:1021,2594,1021,3,false,02j,
+usecode,2594:1078,2594,1078,3,false,02k,
+usecode,2594:1135,2594,1135,3,false,03a,
+usecode,2594:1192,2594,1192,3,false,03b,
+usecode,2594:1249,2594,1249,3,false,03c,
+usecode,2594:1306,2594,1306,3,false,03d,
+usecode,2594:1363,2594,1363,3,false,03e,
+usecode,2594:1420,2594,1420,3,false,03f,
+usecode,2594:1477,2594,1477,3,false,03g,
+usecode,2594:1534,2594,1534,3,false,03h,
+usecode,2594:1591,2594,1591,3,false,03i,
+usecode,2594:1648,2594,1648,3,false,03j,
+usecode,2594:1705,2594,1705,3,false,04a,
+usecode,2594:1762,2594,1762,3,false,04b,
+usecode,2594:1819,2594,1819,3,false,04c,
+usecode,2594:1876,2594,1876,3,false,04d,
+usecode,2594:1933,2594,1933,3,false,04e,
+usecode,2594:1990,2594,1990,3,false,04f,
+usecode,2594:2047,2594,2047,3,false,04g,
+usecode,2594:2104,2594,2104,3,false,04h,
+usecode,2594:2161,2594,2161,3,false,05a,
+usecode,2594:2218,2594,2218,3,false,05b,
+usecode,2594:2275,2594,2275,3,false,05c,
+usecode,2594:2332,2594,2332,3,false,05d,
+usecode,2594:2389,2594,2389,3,false,05e,
+usecode,2594:2446,2594,2446,3,false,05f,
+usecode,2594:2503,2594,2503,3,false,05g,
+usecode,2594:2560,2594,2560,3,false,05h,
+usecode,2594:2617,2594,2617,3,false,06a,
+usecode,2594:2674,2594,2674,3,false,06b,
+usecode,2594:2731,2594,2731,3,false,06c,
+usecode,2594:2788,2594,2788,3,false,06d,
+usecode,2594:2845,2594,2845,3,false,06e,
+usecode,2594:2902,2594,2902,3,false,06f,
+usecode,2594:2959,2594,2959,3,false,06g,
+usecode,2594:3016,2594,3016,3,false,06h,
+usecode,2594:3073,2594,3073,3,false,06i,
+usecode,2594:3130,2594,3130,3,false,06j,
+usecode,2594:3187,2594,3187,3,false,07a,
+usecode,2594:3244,2594,3244,3,false,07b,
+usecode,2594:3301,2594,3301,3,false,07c,
+usecode,2594:3358,2594,3358,3,false,07d,
+usecode,2594:3415,2594,3415,3,false,07e,
+usecode,2594:3472,2594,3472,3,false,07f,
+usecode,2594:3529,2594,3529,3,false,08a,
+usecode,2594:3586,2594,3586,3,false,08b,
+usecode,2594:3643,2594,3643,3,false,08c,
+usecode,2594:3700,2594,3700,3,false,08d,
+usecode,2594:3757,2594,3757,3,false,08e,
+usecode,2594:3814,2594,3814,3,false,08f,
+usecode,2594:3871,2594,3871,3,false,08h,
+usecode,2594:3928,2594,3928,3,false,08i,
+usecode,2594:3985,2594,3985,3,false,09a,
+usecode,2594:4042,2594,4042,3,false,09b,
+usecode,2594:4099,2594,4099,3,false,09c,
+usecode,2594:4156,2594,4156,3,false,09d,
+usecode,2594:4213,2594,4213,3,false,09e,
+usecode,2594:4270,2594,4270,3,false,09f,
+usecode,2594:4327,2594,4327,3,false,09g,
+usecode,2594:4384,2594,4384,3,false,10a,
+usecode,2594:4441,2594,4441,3,false,10b,
+usecode,2594:4498,2594,4498,3,false,10c,
+usecode,2594:4555,2594,4555,3,false,10d,
+usecode,2594:4612,2594,4612,3,false,10e,
+usecode,2594:4669,2594,4669,3,false,10f,
+usecode,2594:4726,2594,4726,3,false,10g,
+usecode,2594:4783,2594,4783,3,false,10h,
+usecode,2594:4840,2594,4840,3,false,11a,
+usecode,2594:4897,2594,4897,3,false,11b,
+usecode,2594:4954,2594,4954,3,false,11c,
+usecode,2594:5011,2594,5011,3,false,11d,
+usecode,2594:5068,2594,5068,3,false,11e,
+usecode,2594:5125,2594,5125,3,false,11f,
+usecode,2594:5182,2594,5182,3,false,11g,
+usecode,2594:5239,2594,5239,3,false,11h,
+usecode,2594:5296,2594,5296,3,false,12a,
+usecode,2594:5353,2594,5353,3,false,12b,
+usecode,2594:5410,2594,5410,3,false,12c,
+usecode,2594:5467,2594,5467,3,false,12d,
+usecode,2594:5524,2594,5524,3,false,12e,
+usecode,2594:5581,2594,5581,3,false,12f,
+usecode,2594:5638,2594,5638,3,false,12g,
+usecode,2594:5695,2594,5695,3,false,13a,
+usecode,2594:5752,2594,5752,3,false,13b,
+usecode,2594:5809,2594,5809,3,false,13c,
+usecode,2594:5866,2594,5866,3,false,13d,
+usecode,2594:5923,2594,5923,3,false,13e,
+usecode,2594:5980,2594,5980,3,false,13f,
+usecode,2594:6037,2594,6037,3,false,14a,
+usecode,2594:6094,2594,6094,3,false,14b,
+usecode,2594:6151,2594,6151,3,false,14c,
+usecode,2594:6208,2594,6208,3,false,14d,
+usecode,2594:6265,2594,6265,3,false,14e,
+usecode,2594:6322,2594,6322,3,false,15a,
+usecode,2594:6379,2594,6379,3,false,15b,
+usecode,2594:6436,2594,6436,3,false,15c,
+usecode,2594:6493,2594,6493,3,false,15d,
+usecode,2594:6550,2594,6550,3,false,15e,
+usecode,2594:6607,2594,6607,3,false,16a,
+usecode,2594:6664,2594,6664,3,false,17a,
+usecode,2594:6721,2594,6721,3,false,18a,
+usecode,2594:6778,2594,6778,3,false,18b,
+usecode,2594:6835,2594,6835,3,false,18c,
+usecode,2594:6892,2594,6892,3,false,18d,
+usecode,2594:6949,2594,6949,3,false,18e,
+usecode,2594:7006,2594,7006,3,false,18f,
+usecode,2594:7063,2594,7063,3,false,19a,
+usecode,2594:7120,2594,7120,3,false,19b,
+usecode,2594:7177,2594,7177,3,false,19c,
+usecode,2594:7234,2594,7234,3,false,19d,
+usecode,2594:7291,2594,7291,3,false,19e,
+usecode,2594:7348,2594,7348,3,false,20a,
+usecode,2594:7405,2594,7405,3,false,20b,
+usecode,2594:7462,2594,7462,3,false,20c,
+usecode,2594:7520,2594,7520,3,false,20d,
+usecode,2594:7578,2594,7578,3,false,21a,
+usecode,2594:7636,2594,7636,3,false,21b,
+usecode,2594:7694,2594,7694,3,false,21c,
+usecode,2594:7752,2594,7752,3,false,21d,
+usecode,2594:7810,2594,7810,3,false,21e,
+usecode,2594:7868,2594,7868,3,false,21f,
+usecode,2594:7926,2594,7926,3,false,h01,
+usecode,2594:7984,2594,7984,8,false,hideoutx,
+usecode,2594:8047,2594,8047,3,false,m03,
+usecode,2594:8105,2594,8105,3,false,m04,
+usecode,2594:8163,2594,8163,5,false,mva01,
+usecode,2594:8223,2594,8223,6,false,mva03a,
+usecode,2594:8284,2594,8284,6,false,mva03b,
+usecode,2594:8345,2594,8345,5,false,mva04,
+usecode,2594:8405,2594,8405,6,false,mva05a,
+usecode,2594:8466,2594,8466,6,false,mva05b,
+usecode,2594:8527,2594,8527,5,false,mva06,
+usecode,2594:8587,2594,8587,5,false,mva07,
+usecode,2594:8647,2594,8647,5,false,mva08,
+usecode,2594:8707,2594,8707,5,false,mva09,
+usecode,2594:8767,2594,8767,5,false,mva10,
+usecode,2594:8827,2594,8827,6,false,mva11a,
+usecode,2594:8888,2594,8888,6,false,mva11b,
+usecode,2594:8949,2594,8949,6,false,mva12a,
+usecode,2594:9010,2594,9010,6,false,mva12b,
+usecode,2594:9071,2594,9071,5,false,mva13,
+usecode,2594:9131,2594,9131,5,false,mva14,
+usecode,2594:9191,2594,9191,6,false,mva15a,
+usecode,2594:9252,2594,9252,6,false,mva15b,
+usecode,2594:9313,2594,9313,6,false,mva15c,
+usecode,2594:9374,2594,9374,3,false,o01,
+usecode,2594:9432,2594,9432,3,false,r01,
+usecode,2594:9490,2594,9490,3,false,s01,
+usecode,2594:9548,2594,9548,3,false,t01,
+usecode,2594:9606,2594,9606,8,false,t02-03es,
+usecode,2594:9669,2594,9669,3,false,t02,
+usecode,2594:9727,2594,9727,4,false,test,
+usecode,2594:9786,2594,9786,2,false,z1,
+usecode,2594:9843,2594,9843,2,false,z2,
+usecode,2594:9900,2594,9900,2,false,z3,
+usecode,2594:9957,2594,9957,3,false,wec,
+usecode,2594:10015,2594,10015,3,false,o02,
+usecode,2594:10073,2594,10073,3,false,b01,
+usecode,2594:10185,2594,10185,3,false,01a,
+usecode,2594:10242,2594,10242,3,false,01b,
+usecode,2594:10299,2594,10299,3,false,01c,
+usecode,2594:10356,2594,10356,3,false,01d,
+usecode,2594:10413,2594,10413,3,false,01e,
+usecode,2594:10470,2594,10470,3,false,02b,
+usecode,2594:10527,2594,10527,3,false,02c,
+usecode,2594:10584,2594,10584,3,false,02d,
+usecode,2594:10641,2594,10641,3,false,02e,
+usecode,2594:10698,2594,10698,3,false,02f,
+usecode,2594:10755,2594,10755,3,false,02g,
+usecode,2594:10812,2594,10812,3,false,02h,
+usecode,2594:10869,2594,10869,3,false,02i,
+usecode,2594:10926,2594,10926,3,false,02j,
+usecode,2594:10983,2594,10983,3,false,02k,
+usecode,2594:11040,2594,11040,3,false,03a,
+usecode,2594:11097,2594,11097,3,false,03b,
+usecode,2594:11154,2594,11154,3,false,03c,
+usecode,2594:11211,2594,11211,3,false,03d,
+usecode,2594:11268,2594,11268,3,false,03e,
+usecode,2594:11325,2594,11325,3,false,03f,
+usecode,2594:11382,2594,11382,3,false,03g,
+usecode,2594:11439,2594,11439,3,false,03h,
+usecode,2594:11496,2594,11496,3,false,03i,
+usecode,2594:11553,2594,11553,3,false,03j,
+usecode,2594:11610,2594,11610,3,false,04a,
+usecode,2594:11667,2594,11667,3,false,04b,
+usecode,2594:11724,2594,11724,3,false,04c,
+usecode,2594:11781,2594,11781,3,false,04d,
+usecode,2594:11838,2594,11838,3,false,04e,
+usecode,2594:11895,2594,11895,3,false,04f,
+usecode,2594:11952,2594,11952,3,false,04g,
+usecode,2594:12009,2594,12009,3,false,04h,
+usecode,2594:12066,2594,12066,3,false,05a,
+usecode,2594:12123,2594,12123,3,false,05b,
+usecode,2594:12180,2594,12180,3,false,05c,
+usecode,2594:12237,2594,12237,3,false,05d,
+usecode,2594:12294,2594,12294,3,false,05e,
+usecode,2594:12351,2594,12351,3,false,05f,
+usecode,2594:12408,2594,12408,3,false,05g,
+usecode,2594:12465,2594,12465,3,false,05h,
+usecode,2594:12522,2594,12522,3,false,06a,
+usecode,2594:12579,2594,12579,3,false,06b,
+usecode,2594:12636,2594,12636,3,false,06c,
+usecode,2594:12693,2594,12693,3,false,06d,
+usecode,2594:12750,2594,12750,3,false,06e,
+usecode,2594:12807,2594,12807,3,false,06f,
+usecode,2594:12864,2594,12864,3,false,06g,
+usecode,2594:12921,2594,12921,3,false,06h,
+usecode,2594:12978,2594,12978,3,false,06i,
+usecode,2594:13035,2594,13035,3,false,06j,
+usecode,2594:13092,2594,13092,3,false,07a,
+usecode,2594:13149,2594,13149,3,false,07b,
+usecode,2594:13206,2594,13206,3,false,07c,
+usecode,2594:13263,2594,13263,3,false,07d,
+usecode,2594:13320,2594,13320,3,false,07e,
+usecode,2594:13377,2594,13377,3,false,07f,
+usecode,2594:13434,2594,13434,3,false,08a,
+usecode,2594:13491,2594,13491,3,false,08b,
+usecode,2594:13548,2594,13548,3,false,08c,
+usecode,2594:13605,2594,13605,3,false,08d,
+usecode,2594:13662,2594,13662,3,false,08e,
+usecode,2594:13719,2594,13719,3,false,08f,
+usecode,2594:13776,2594,13776,3,false,08h,
+usecode,2594:13833,2594,13833,3,false,08i,
+usecode,2594:13890,2594,13890,3,false,09a,
+usecode,2594:13947,2594,13947,3,false,09b,
+usecode,2594:14004,2594,14004,3,false,09c,
+usecode,2594:14061,2594,14061,3,false,09d,
+usecode,2594:14118,2594,14118,3,false,09e,
+usecode,2594:14175,2594,14175,3,false,09f,
+usecode,2594:14232,2594,14232,3,false,09g,
+usecode,2594:14289,2594,14289,3,false,10a,
+usecode,2594:14346,2594,14346,3,false,10b,
+usecode,2594:14403,2594,14403,3,false,10c,
+usecode,2594:14460,2594,14460,3,false,10d,
+usecode,2594:14517,2594,14517,3,false,10e,
+usecode,2594:14574,2594,14574,3,false,10f,
+usecode,2594:14631,2594,14631,3,false,10g,
+usecode,2594:14688,2594,14688,3,false,10h,
+usecode,2594:14745,2594,14745,3,false,11a,
+usecode,2594:14802,2594,14802,3,false,11b,
+usecode,2594:14859,2594,14859,3,false,11c,
+usecode,2594:14916,2594,14916,3,false,11d,
+usecode,2594:14973,2594,14973,3,false,11e,
+usecode,2594:15030,2594,15030,3,false,11f,
+usecode,2594:15087,2594,15087,3,false,11g,
+usecode,2594:15144,2594,15144,3,false,11h,
+usecode,2594:15201,2594,15201,3,false,12a,
+usecode,2594:15258,2594,15258,3,false,12b,
+usecode,2594:15315,2594,15315,3,false,12c,
+usecode,2594:15372,2594,15372,3,false,12d,
+usecode,2594:15429,2594,15429,3,false,12e,
+usecode,2594:15486,2594,15486,3,false,12f,
+usecode,2594:15543,2594,15543,3,false,12g,
+usecode,2594:15600,2594,15600,3,false,13a,
+usecode,2594:15657,2594,15657,3,false,13b,
+usecode,2594:15714,2594,15714,3,false,13c,
+usecode,2594:15771,2594,15771,3,false,13d,
+usecode,2594:15828,2594,15828,3,false,13e,
+usecode,2594:15885,2594,15885,3,false,13f,
+usecode,2594:15942,2594,15942,3,false,14a,
+usecode,2594:15999,2594,15999,3,false,14b,
+usecode,2594:16056,2594,16056,3,false,14c,
+usecode,2594:16113,2594,16113,3,false,14d,
+usecode,2594:16170,2594,16170,3,false,14e,
+usecode,2594:16227,2594,16227,3,false,15a,
+usecode,2594:16284,2594,16284,3,false,15b,
+usecode,2594:16341,2594,16341,3,false,15c,
+usecode,2594:16398,2594,16398,3,false,15d,
+usecode,2594:19096,2594,19096,6,false,mva15a,
+usecode,2594:19157,2594,19157,6,false,mva15b,
+usecode,2594:19218,2594,19218,6,false,mva15c,
+usecode,2594:19279,2594,19279,3,false,o01,
+usecode,2594:19337,2594,19337,3,false,r01,
+usecode,2594:19395,2594,19395,3,false,s01,
+usecode,2594:19453,2594,19453,3,false,t01,
+usecode,2594:19511,2594,19511,8,false,t02-03es,
+usecode,2594:19574,2594,19574,3,false,t02,
+usecode,2594:19632,2594,19632,4,false,test,
+usecode,2594:19691,2594,19691,2,false,z1,
+usecode,2594:19748,2594,19748,2,false,z2,
+usecode,2594:19805,2594,19805,2,false,z3,
+usecode,2594:19862,2594,19862,3,false,wec,
+usecode,2594:19920,2594,19920,3,false,o02,
+usecode,2594:19978,2594,19978,3,false,b01,
