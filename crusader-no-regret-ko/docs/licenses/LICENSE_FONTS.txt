@@ -1,0 +1,20 @@
+Crusader: No Regret R10 — raster font attribution
+================================================
+
+Used as sources for the raster/bitmap profiles in this package:
+* MonaS10 Regular / MonaS10-Regular
+  Copyright (c) 2025, Monad ABXY.
+  SHA256 of user-supplied TTF: 9d706932011d32bead004159e2c833628aa50177cda81478af00c55cd20d59a9
+  SIL Open Font License 1.1. Project: https://github.com/MonadABXY/mona-font
+* Galmuri7 Regular / Galmuri7-Regular
+  Copyright (c) 2019-2025, Lee Minseo (quiple@quiple.dev).
+  SHA256 of user-supplied TTF: c845c6bf6f7236ed370aed4a8f8d9b4f25e6a18f63515777fe4153d287c32917
+  SIL Open Font License 1.1. Project: https://github.com/quiple/galmuri
+
+The enclosed precomputed pixel raster profiles and game bitmap patch derived
+from these font sources are distributed with the SIL OFL 1.1 notice/license
+in SIL_OFL_1.1.txt. Source font binaries themselves are NOT distributed.
+R17 item font13 uses MonaS10 at an unscaled 10-pixel size in an 11x10 cell.
+FMV keeps the previously tested MonaS10 10px font3; Computer keeps Galmuri7 8px font6.
+User-provided TTF files are NOT in the release package. Only precomputed bitmap
+font patch frames and font attribution are included under SIL OFL 1.1.

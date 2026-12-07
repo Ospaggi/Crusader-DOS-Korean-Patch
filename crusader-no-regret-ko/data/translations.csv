@@ -1,0 +1,1394 @@
+id,category,english,current,status,frame
+260:00271,SYSTEM_MESSAGE,LMC SECURITY SYSTEM-----------------^^Unable to Access Monitor^Red Alert in Progress,LMC 보안 시스템-----------------         ^^모니터 접속 불가             ^적색경보 발령 중         ,출력 미검증,
+260:00672,SYSTEM_MESSAGE,There is more than one Value box in range with the same link,같은 링크에 연결된 값 상자가 유효 범위 안에 둘 이상 있어.             ,출력 미검증,
+359:00271,SYSTEM_MESSAGE,LMC SECURITY SYSTEM-----------------^^Unable to Access Monitor^Red Alert in Progress,LMC 보안 시스템-----------------         ^^모니터 접속 불가             ^적색경보 발령 중         ,출력 미검증,
+359:00672,SYSTEM_MESSAGE,There is more than one Value box in range with the same link,같은 링크에 연결된 값 상자가 유효 범위 안에 둘 이상 있어.             ,출력 미검증,
+402:00355,REVIEW_REQUIRED,Quality is less than 100!,품질이 100 미만입니다!      ,출력 미검증,
+402:02128,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2f,2f,내부 식별자,
+402:02296,SCRIPT_IDENTIFIER,anim02,anim02,내부 식별자,
+402:02385,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8c,8c,내부 식별자,
+402:02529,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7e,7e,내부 식별자,
+477:00772,REVIEW_REQUIRED,"SORRY, NO CODE!","미안, 암호가 없어!  ",출력 미검증,
+477:01103,SCRIPT_IDENTIFIER,anim03,anim03,내부 식별자,
+477:01124,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1i,1i,내부 식별자,
+633:00242,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4a,4a,내부 식별자,
+633:00262,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6b,6b,내부 식별자,
+873:00528,REVIEW_REQUIRED,There is more than one Value box in range with the same link,같은 링크에 연결된 값 상자가 유효 범위 안에 둘 이상 있어.             ,출력 미검증,
+1021:00984,SYSTEM_MESSAGE,NETLINK BUSY. ^^Attempt to connect at a later time.,접속 대기^^다시 접속해.                                     ,출력 미검증,
+1021:01115,SYSTEM_MESSAGE,OUT OF ORDER,고장          ,출력 미검증,
+1080:00528,REVIEW_REQUIRED,There is more than one Value box in range with the same link,같은 링크에 연결된 값 상자가 유효 범위 안에 둘 이상 있어.             ,출력 미검증,
+1087:00984,SYSTEM_MESSAGE,NETLIMK BUSY. ^^Attempt to connect at a later time.,접속 대기^^다시 접속해.                                     ,출력 미검증,
+1087:01115,SYSTEM_MESSAGE,OUT OF ORDER,고장          ,출력 미검증,
+1101:00401,MENU_EXCLUDED,Cheaters Menu^_____________^^Select a mission^number (1-10)^and Col. Shepherd^will assign it to you.,치트 메뉴       ^_____________^^임무를 선택해.       ^번호 (1~10)  ^셰퍼드 대령이        ^임무를 배정할 거야.       ,출력 미검증,
+1101:00557,MENU_EXCLUDED,Wow! Mission ,와! 임무 번호   ,출력 미검증,
+1101:00584,MENU_EXCLUDED, sounds fun. Good luck!, 재미있겠군. 행운을 빌어!  ,출력 미검증,
+1101:00701,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4b,4b,내부 식별자,
+1101:00731,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5a,5a,내부 식별자,
+1101:00761,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6b,6b,내부 식별자,
+1101:00798,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7a,7a,내부 식별자,
+1101:00818,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7b,7b,내부 식별자,
+1101:00848,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8a,8a,내부 식별자,
+1101:00878,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9a,9a,내부 식별자,
+1101:00908,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10a,10a,내부 식별자,
+1101:00990,MENU_EXCLUDED,VIDEO PLAYER^_____________^^Mission video 0-72^Mission MVAs 73-89^Game Flicks  90-102,영상 재생기  ^_____________^^임무 영상 0~72     ^임무 MVA 73~89     ^게임 영상 90~102    ,출력 미검증,
+1124:00232,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6a,6a,내부 식별자,
+1125:00248,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4b,4b,내부 식별자,
+1125:00278,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5a,5a,내부 식별자,
+1125:00308,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6c,6c,내부 식별자,
+1125:00345,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7a,7a,내부 식별자,
+1125:00365,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7b,7b,내부 식별자,
+1125:00395,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8a,8a,내부 식별자,
+1125:00425,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9a,9a,내부 식별자,
+1125:00455,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10a,10a,내부 식별자,
+1224:00483,SYSTEM_MESSAGE,SECURITY OPS^_____________^^CODE RED IN PROGRESS.^UNABLE TO ACCESS CENTRAL SECURITY.,보안 작전부^_____________^^적색경보 발령 중.^중앙 보안 시스템 접속 불가.                               ,출력 미검증,
+1238:00419,MISSION_OBJECTIVE,MISSION OBJECTIVE:^------------------^^,    임무 목표         ^------------------^^,출력 미검증,
+1238:00516,MISSION_OBJECTIVE,Locate and make contact with any possible operatives.,요원을 찾아 접선하라.                                         ,출력 미검증,
+1238:00574,MISSION_OBJECTIVE,^Secure transport back to Earth and make contact with General Maxis.,^지구로 돌아갈 수단을 확보하고 맥시스 장군에게 연락하라.                                    ,출력 미검증,
+1238:00672,SCRIPT_IDENTIFIER,fretumva,fretumva,내부 식별자,
+1238:00695,MISSION_OBJECTIVE,Destroy Plasma Turbine on level 5.,5층의 플라스마 터빈을 파괴하라.                ,출력 미검증,
+1238:00751,MISSION_OBJECTIVE,Locate telepad on level 5 to transport ,5층의 텔레포트 패드를 찾아                      ,출력 미검증,
+1238:00795,MISSION_OBJECTIVE,to the LMC Lunar Mining Base.,LMC 달 채굴 기지로 이동하라.           ,출력 미검증,
+1238:00876,MISSION_OBJECTIVE,Locate elevator on level 4 to rendezvous with the rebels' colonel.,4층의 승강기를 찾아 저항군 대령과 합류하라.                                         ,출력 미검증,
+1238:01002,SCRIPT_IDENTIFIER,atgsmva,atgsmva,내부 식별자,
+1238:01024,MISSION_OBJECTIVE,Locate Tubeway Guidance Terminal on level 3.,3층의 튜브웨이 유도 단말기를 찾아라.                       ,출력 미검증,
+1238:01073,MISSION_OBJECTIVE,^^Insert Trojan Horse program into TGT system.,^^TGT 시스템에 트로이 목마 프로그램을 삽입하라.                 ,출력 미검증,
+1238:01141,MISSION_OBJECTIVE,Locate transit station and take next available tram.,튜브웨이 역을 찾아 다음 전차에 탑승하라.                             ,출력 미검증,
+1238:01198,MISSION_OBJECTIVE,^Take the tram to rebels' rendezvous point.,^전차를 타고 저항군 집결지로 이동하라.                     ,출력 미검증,
+1238:01301,SCRIPT_IDENTIFIER,anatsmva,anatsmva,내부 식별자,
+1238:01324,MISSION_OBJECTIVE,Locate Network Access Terminal^on level 2.,2층의 접속 단말기를^찾아라.                          ,출력 미검증,
+1238:01371,MISSION_OBJECTIVE,^^Download rebel prisoner files from LMC security system.,^^LMC 보안 시스템의 저항군 포로 기록을 확보하라.                          ,출력 미검증,
+1238:01450,MISSION_OBJECTIVE,Locate closest transit station.,가장 가까운 튜브웨이 역을 찾아라.            ,출력 미검증,
+1238:01486,MISSION_OBJECTIVE,^Tram has been programmed to return to the rebel meeting area.,^전차는 저항군 집결지로 돌아가도록 설정됐다.                                     ,출력 미검증,
+1238:01608,SCRIPT_IDENTIFIER,prisnmva,prisnmva,내부 식별자,
+1238:01631,MISSION_OBJECTIVE,Locate rebel prisoners^on level 4^and liberate them.,저항군 포로를              ^4층에서 찾아   ^구출하라.             ,출력 미검증,
+1238:01705,MISSION_OBJECTIVE,Locate transit station on level 4.,4층의 튜브웨이 역을 찾아라.                  ,출력 미검증,
+1238:01744,MISSION_OBJECTIVE,^Tram has been programmed to return to rebel meeting area.,^전차는 저항군 집결지로 돌아가도록 설정됐다.                                 ,출력 미검증,
+1238:01862,SCRIPT_IDENTIFIER,ore-sepr,ore-sepr,내부 식별자,
+1238:01885,MISSION_OBJECTIVE,Locate the Ore Separator^on level 6.,6층의 광석 분리기를         ^찾아라.       ,출력 미검증,
+1238:01926,MISSION_OBJECTIVE,^^Place FusionPac on conveyor.^^Exit area quickly.,^^컨베이어에 퓨전 팩을 설치하라.          ^^신속히 탈출하라.         ,출력 미검증,
+1238:01998,MISSION_OBJECTIVE,Quickly locate nearest transit station.,가장 가까운 튜브웨이 역을 신속히 찾아라.                ,출력 미검증,
+1238:02042,MISSION_OBJECTIVE,^FusionPac will detonate shortly.,^퓨전 팩이 곧 폭발한다.                  ,출력 미검증,
+1238:02135,SCRIPT_IDENTIFIER,mfhcan,mfhcan,내부 식별자,
+1238:02156,MISSION_OBJECTIVE,Locate the MFH canister in the north sector.,북쪽 구역에서 MFH 용기를 찾아라.                        ,출력 미검증,
+1238:02205,MISSION_OBJECTIVE,^Disarm nerve gas^canister before it^contaminates O2^regeneration system.,^신경가스 용기를       ^해제하라. 산소        ^재생 장치의       ^오염을 막아라.         ,출력 미검증,
+1238:02300,MISSION_OBJECTIVE,Locate nearest transit station and enter the next available tram.,가장 가까운 튜브웨이 역으로 가서 다음 전차에 타라.                                    ,출력 미검증,
+1238:02370,MISSION_OBJECTIVE,^Tram has been programmed to return to rebel meeting area.,^전차는 저항군 집결지로 돌아가도록 설정됐다.                                 ,출력 미검증,
+1238:02488,SCRIPT_IDENTIFIER,transmva,transmva,내부 식별자,
+1238:02511,MISSION_OBJECTIVE,Locate the^Lunar Defence^Battery on^level 4.,4층의       ^달 방어        ^포대를      ^찾아라.    ,출력 미검증,
+1238:02560,MISSION_OBJECTIVE,^^Destroy WEC troop transport before it lands at Lunar Base.,^^WEC 수송선이 달 기지에 도달하기 전에 파괴하라.                              ,출력 미검증,
+1238:02642,MISSION_OBJECTIVE,Locate transit station on level 4.,4층의 튜브웨이 역을 찾아라.                  ,출력 미검증,
+1238:02681,MISSION_OBJECTIVE,^Tram has been programmed to return to rebel camp.,^전차는 저항군 기지로 돌아가도록 설정됐다.                          ,출력 미검증,
+1238:02791,SCRIPT_IDENTIFIER,ccoremva,ccoremva,내부 식별자,
+1238:02814,MISSION_OBJECTIVE,Locate the Central Computer Core on level 1.,1층의 중앙 컴퓨터 코어를 찾아라.                         ,출력 미검증,
+1238:02863,MISSION_OBJECTIVE,^^Disarm self-destruction system before Lunar Base is destroyed.,^^달 기지가 파괴되기 전에 자폭 시스템을 해제하라.                                   ,출력 미검증,
+1238:02949,MISSION_OBJECTIVE,Locate transit station on 4.,4층의 튜브웨이 역을 찾아라.            ,출력 미검증,
+1238:02982,MISSION_OBJECTIVE,^Tram has been programmed to take you to LMC Headquarters.,^전차는 LMC 본부로 가도록 설정됐다.                                    ,출력 미검증,
+1238:03128,SCRIPT_IDENTIFIER,reactmva,reactmva,내부 식별자,
+1238:03151,MISSION_OBJECTIVE,Locate the Fusion Reactor on level 4.,4층의 핵융합 원자로를 찾아라.                    ,출력 미검증,
+1238:03193,MISSION_OBJECTIVE,^Destroy objective with any means available.,^가능한 모든 수단으로 목표물을 파괴하라.                     ,출력 미검증,
+1238:03259,MISSION_OBJECTIVE,Locate transit station on level 5.,5층의 튜브웨이 역을 찾아라.                  ,출력 미검증,
+1238:03298,MISSION_OBJECTIVE,^Tram has been programmed to return to Rebel Headquarters.,^전차는 저항군 본부로 돌아가도록 설정됐다.                                  ,출력 미검증,
+1238:03392,MISSION_OBJECTIVE,^REBEL CAMP^__________^^Replenish supplies.^^Talk to officer in charge for next mission.,^저항군 기지    ^__________^^보급품을 보충하라.      ^^담당 장교에게 다음 임무를 확인하라.                    ,출력 미검증,
+1238:03501,MISSION_OBJECTIVE,Locate Chuck Denning a destroy his bald head.,척 데닝을 찾아 그 대머리를 날려 버려라.             ,출력 미검증,
+1238:03551,MISSION_OBJECTIVE,^^Head can only be destroyed by securing DetPacs to his ears.,^^양쪽 귀에 기폭 팩을 부착해야 머리를 날릴 수 있다.                    ,출력 미검증,
+1248:00483,SYSTEM_MESSAGE,SECURITY OPS^_____________^^^CODE RED IN PROGRESS.^UNABLE TO ACCESS CENTRAL SECURITY.,보안 작전부^_____________^^^적색경보 발령 중.^중앙 보안 시스템 접속 불가.                               ,출력 미검증,
+1278:00503,SCRIPT_IDENTIFIER,virusmva,virusmva,내부 식별자,
+1278:00526,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3g,3g,내부 식별자,
+1278:00607,SCRIPT_IDENTIFIER,pinfomva,pinfomva,내부 식별자,
+1278:00630,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4G,4G,내부 식별자,
+1278:00910,SCRIPT_IDENTIFIER,anim07,anim07,내부 식별자,
+1278:00931,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8e,8e,내부 식별자,
+1278:01614,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5e,5e,내부 식별자,
+1278:01631,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5f,5f,내부 식별자,
+1498:00856,SCRIPT_IDENTIFIER,anim05,anim05,내부 식별자,
+1498:00902,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3h,3h,내부 식별자,
+1498:00942,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4h,4h,내부 식별자,
+1498:00982,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5g,5g,내부 식별자,
+1498:01032,SCRIPT_IDENTIFIER,anim11,anim11,내부 식별자,
+1498:01053,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6i,6i,내부 식별자,
+1498:01073,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6j,6j,내부 식별자,
+1498:01113,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7g,7g,내부 식별자,
+1498:01153,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8f,8f,내부 식별자,
+1498:01170,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9a,9a,내부 식별자,
+1498:01210,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10b,10b,내부 식별자,
+1498:01228,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10a,10a,내부 식별자,
+1498:01286,SCRIPT_IDENTIFIER,anim13,anim13,내부 식별자,
+1498:01307,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10f,10f,내부 식별자,
+1543:00583,SYSTEM_MESSAGE,LMC SECURITY SYSTEM^^ ^You have now activated the Morphing Security System.^ ^Have a nice day!,LMC 보안 시스템         ^^ ^변형 보안 시스템을 가동했어.                                 ^ ^좋은 하루 보내!   ,출력 미검증,
+2319:01684,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1a,1a,내부 식별자,
+2321:00311,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3a,3a,내부 식별자,
+2329:01419,SCRIPT_IDENTIFIER,anim14,anim14,내부 식별자,
+2568:09826,REVIEW_REQUIRED,MISSING DOOR EDGE,문 경계 정보 누락   ,출력 미검증,
+2568:10438,REVIEW_REQUIRED,MISSING DOOR EDGE,문 경계 정보 누락   ,출력 미검증,
+2572:00246,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1a,1a,내부 식별자,
+2572:00280,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1b,1b,내부 식별자,
+2572:00308,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1c,1c,내부 식별자,
+2572:00336,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1d,1d,내부 식별자,
+2572:00364,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1e,1e,내부 식별자,
+2572:00392,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1f,1f,내부 식별자,
+2572:00420,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1g,1g,내부 식별자,
+2572:00448,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1h,1h,내부 식별자,
+2572:00476,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,1i,1i,내부 식별자,
+2572:00504,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2a,2a,내부 식별자,
+2572:00532,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2b,2b,내부 식별자,
+2572:00560,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2c,2c,내부 식별자,
+2572:00588,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2d,2d,내부 식별자,
+2572:00616,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2e,2e,내부 식별자,
+2572:00644,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,2f,2f,내부 식별자,
+2572:00672,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3a,3a,내부 식별자,
+2572:00700,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3b,3b,내부 식별자,
+2572:00728,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3c,3c,내부 식별자,
+2572:00777,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3f,3f,내부 식별자,
+2572:00797,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3d,3d,내부 식별자,
+2572:00838,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3f,3f,내부 식별자,
+2572:00858,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3d,3d,내부 식별자,
+2572:00908,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3f,3f,내부 식별자,
+2572:00928,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3d,3d,내부 식별자,
+2572:00959,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3e,3e,내부 식별자,
+2572:00987,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3f,3f,내부 식별자,
+2572:01015,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3g,3g,내부 식별자,
+2572:01043,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3h,3h,내부 식별자,
+2572:01071,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4a,4a,내부 식별자,
+2572:01099,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4b,4b,내부 식별자,
+2572:01127,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4c,4c,내부 식별자,
+2572:01155,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4d,4d,내부 식별자,
+2572:01183,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4e,4e,내부 식별자,
+2572:01211,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4f,4f,내부 식별자,
+2572:01239,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4g,4g,내부 식별자,
+2572:01267,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,4h,4h,내부 식별자,
+2572:01295,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5a,5a,내부 식별자,
+2572:01323,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5b,5b,내부 식별자,
+2572:01351,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5c,5c,내부 식별자,
+2572:01379,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5d,5d,내부 식별자,
+2572:01407,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5e,5e,내부 식별자,
+2572:01435,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5f,5f,내부 식별자,
+2572:01463,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,5g,5g,내부 식별자,
+2572:01491,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6a,6a,내부 식별자,
+2572:01519,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6b,6b,내부 식별자,
+2572:01547,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6c,6c,내부 식별자,
+2572:01575,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6d,6d,내부 식별자,
+2572:01603,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6e,6e,내부 식별자,
+2572:01631,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6f,6f,내부 식별자,
+2572:01659,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6g,6g,내부 식별자,
+2572:01687,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6h,6h,내부 식별자,
+2572:01715,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6i,6i,내부 식별자,
+2572:01743,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,6j,6j,내부 식별자,
+2572:01771,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7a,7a,내부 식별자,
+2572:01799,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7b,7b,내부 식별자,
+2572:01827,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7c,7c,내부 식별자,
+2572:01855,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7d,7d,내부 식별자,
+2572:01883,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7e,7e,내부 식별자,
+2572:01911,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,7g,7g,내부 식별자,
+2572:01939,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8a,8a,내부 식별자,
+2572:01967,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8b,8b,내부 식별자,
+2572:01995,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8c,8c,내부 식별자,
+2572:02023,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8d,8d,내부 식별자,
+2572:02051,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8e,8e,내부 식별자,
+2572:02079,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8f,8f,내부 식별자,
+2572:02107,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9a,9a,내부 식별자,
+2572:02135,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9b,9b,내부 식별자,
+2572:02163,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9c,9c,내부 식별자,
+2572:02191,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,9d,9d,내부 식별자,
+2572:02219,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10a,10a,내부 식별자,
+2572:02248,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10b,10b,내부 식별자,
+2572:02277,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10c,10c,내부 식별자,
+2572:02306,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10d,10d,내부 식별자,
+2572:02335,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10e,10e,내부 식별자,
+2572:02364,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10f,10f,내부 식별자,
+2572:02393,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,3d,3d,내부 식별자,
+2572:02421,SCRIPT_IDENTIFIER,adpmcmva,adpmcmva,내부 식별자,
+2572:02455,SCRIPT_IDENTIFIER,anatsmva,anatsmva,내부 식별자,
+2572:02489,SCRIPT_IDENTIFIER,atgsmva,atgsmva,내부 식별자,
+2572:02522,SCRIPT_IDENTIFIER,ccoremva,ccoremva,내부 식별자,
+2572:02556,SCRIPT_IDENTIFIER,cryomva,cryomva,내부 식별자,
+2572:02589,SCRIPT_IDENTIFIER,fretumva,fretumva,내부 식별자,
+2572:02623,SCRIPT_IDENTIFIER,imager,imager,내부 식별자,
+2572:02655,SCRIPT_IDENTIFIER,inhibmva,inhibmva,내부 식별자,
+2572:02689,SCRIPT_IDENTIFIER,ldbmva,ldbmva,내부 식별자,
+2572:02721,SCRIPT_IDENTIFIER,mfhcan,mfhcan,내부 식별자,
+2572:02753,SCRIPT_IDENTIFIER,morphmva,morphmva,내부 식별자,
+2572:02787,SCRIPT_IDENTIFIER,ore-sepr,ore-sepr,내부 식별자,
+2572:02821,SCRIPT_IDENTIFIER,prisnmva,prisnmva,내부 식별자,
+2572:02855,SCRIPT_IDENTIFIER,reactmva,reactmva,내부 식별자,
+2572:02889,SCRIPT_IDENTIFIER,rshldmva,rshldmva,내부 식별자,
+2572:02923,SCRIPT_IDENTIFIER,transmva,transmva,내부 식별자,
+2572:02957,SCRIPT_IDENTIFIER,transmva,transmva,내부 식별자,
+2572:02991,SCRIPT_IDENTIFIER,anim01,anim01,내부 식별자,
+2572:03023,SCRIPT_IDENTIFIER,anim02,anim02,내부 식별자,
+2572:03055,SCRIPT_IDENTIFIER,anim03,anim03,내부 식별자,
+2572:03087,SCRIPT_IDENTIFIER,anim05,anim05,내부 식별자,
+2572:03119,SCRIPT_IDENTIFIER,anim07,anim07,내부 식별자,
+2572:03151,SCRIPT_IDENTIFIER,anim11,anim11,내부 식별자,
+2572:03183,SCRIPT_IDENTIFIER,anim13,anim13,내부 식별자,
+2572:03215,SCRIPT_IDENTIFIER,anim14,anim14,내부 식별자,
+2584:00647,COMPUTER_DATALINK,"Due to recent rebel^activity, the T-300^lines have failed.^^Do NOT attempt to  ^access the LMC     ^network at this    ^time.             ^^<END OF MESSAGE>    ",최근 반군 활동으로     ^T-300 회선이         ^끊겼어.            ^^당분간 LMC         ^네트워크에           ^ 접속하지 마.           ^                  ^^<메시지 끝>             ,출력 미검증,
+2584:00826,COMPUTER_DATALINK,The use of any LMC ^equipment to play  ^computerized       ^entertainment      ^software is        ^strictly           ^prohibited!*      ^^Return to work     ^IMMEDIATELY!***     ,LMC 장비로           ^컴퓨터                ^게임을                ^하는 행위는           ^엄격히               ^금지                ^!          *      ^^즉시 업무에           ^복귀!       ***     ,출력 미검증,
+2584:01025,COMPUTER_DATALINK,All workers must  ^display their     ^badges at ***     ^ALL TIMES!*      ^^Failure to comply ^will result in    ^immediate         ^termination!*      ,모든 직원은          ^신분증을            ^잘 보이게    ***     ^항상 착용해! *      ^^위반 시            ^즉시               ^해고                ^조치!        *      ,출력 미검증,
+2584:01196,COMPUTER_DATALINK,"Report all         ^unauthorized use of^LMC equipment      ^immediately!      ^^Remember, that your^co-workers could be^rebel sympathizers!^Collect big cash   ^rewards too!",LMC 장비의           ^무단 사용은           ^발견 즉시            ^신고 요망!           ^^동료가 반군을          ^돕고 있을            ^수도 있음!            ^거액의 포상금도      ^ 지급!       ,출력 미검증,
+2584:01387,COMPUTER_DATALINK,Unauthorized access^of this terminal   ^constitutes a      ^violation of LMC   ^security code      ^1701-D.^Please report      ^yourself to an LMC ^security officer   ^for correctional   ^measures *.*.*.    ^<IMMEDIATELY>^,이 단말기의             ^무단 접속은            ^LMC 보안             ^규정 1701-D         ^위반               ^행위.  ^시정 조치를            ^받도록 LMC           ^보안 요원에게            ^자진                ^신고 요망   *.*.*.    ^<즉시>        ^,출력 미검증,
+2584:01628,COMPUTER_DATALINK,The LMC network is ^exp*erien^*cing*^  ^slight dif^* *..   ^ficulties.        ^^Please st$#@**%^@! ^)(*^%$#             ,LMC 네트워크에       ^약  *간의  ^*장애가*^  ^발생했     ^* *..   ^어.                ^^잠시 대$#@    **%^@! ^)(*^%$#             ,출력 미검증,
+2584:01767,COMPUTER_DATALINK,"The carrying of^unregistered^radiation detection^devices is strictly^prohibited by the  ^LMC. *.*.*.       ^^Register yours     ^today. **Remember, ^the LMC is just    ^like family, and we^care about you!     ","미등록          ^방사선       ^탐지 장치             ^소지는 LMC           ^규정상 금지.         ^     *.*.*.       ^^오늘 등록해.         ^       **기억해,     ^LMC는 가족처럼       ^여러분을            ^아끼고 있어!           ",출력 미검증,
+2584:01995,COMPUTER_DATALINK,IMPORTANT:^^All terminals MUST^be scanned every^30 days for the^UNK virus...*,중요 공지:   ^^모든 단말기는           ^30일마다 UNK       ^바이러스 검사    ^필수...      *,출력 미검증,
+2584:02091,COMPUTER_DATALINK,Consortium-wide    ^meeting tomorrow at^1330.  **          ^WedgeRoom 1501.   ^^This is a mandatory^meeting! All Branch^Leaders must attend!,컨소시엄 전체         ^회의: 내일           ^13:30. **          ^WedgeRoom 1501.   ^^필수 회의!           ^각 지부 책임자는        ^반드시 참석해!         ,출력 미검증,
+2584:02250,COMPUTER_DATALINK,The LMC Regulatory ^Commission requires^reports of your    ^daily activities. ^^Failure to submit  ^these reports may  ^result in immediate^termination.        ,LMC 규제위원회       ^규정에 따라 일일        ^활동 보고서를           ^제출해야 해.          ^^보고서를               ^내지 않으면          ^즉시 해고될           ^수 있어.              ,출력 미검증,
+2584:02421,COMPUTER_DATALINK,The LMC network is ^experiencing slight^difficulties.  ** ^^Please stand by ... ,LMC 네트워크에       ^일시적인              ^장애 발생.       ** ^^잠시 대기...           ,출력 미검증,
+2584:02520,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Database^^Security door ***  ^now opening...      ,LMC 보안 시스템         ^DB 접속 중           ^^보안 출입문       ***  ^개방 중...           ,출력 미검증,
+2584:02619,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Database^^Force field ***    ^deactivated.        ,LMC 보안 시스템         ^DB 접속 중           ^^역장          ***    ^가동 중지.              ,출력 미검증,
+2584:02718,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Database^^Electric bridge ** ^extended.          ,LMC 보안 시스템         ^DB 접속 중           ^^전기 교량         ** ^전개 완료.          ,출력 미검증,
+2584:02816,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Network ^^Security systems   ^activated.         ,LMC 보안 시스템         ^네트워크 접속 중      ^^보안 시스템             ^가동 완료.           ,출력 미검증,
+2584:02914,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Network ^^Security systems **^deactivated.       ,LMC 보안 시스템         ^네트워크 접속 중      ^^보안 시스템           **^가동 중지.             ,출력 미검증,
+2584:03012,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Network ^^All alarm systems^have been **^deactivated.,LMC 보안 시스템         ^네트워크 접속 중      ^^모든 경보 시스템       ^          **^가동 중지.      ,출력 미검증,
+2584:03114,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Network ^^Entry is *<GRANTED>,LMC 보안 시스템         ^네트워크 접속 중      ^^출입       *<허가>    ,출력 미검증,
+2584:03192,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing Network ^^Security systems **^All alarm systems  ^have been **       ^deactivated.       ,LMC 보안 시스템         ^네트워크 접속 중      ^^보안 시스템           **^모든 경보 시스템         ^          **       ^가동 중지.             ,출력 미검증,
+2584:03338,COMPUTER_DATALINK,"LMC SECURITY SYSTEM Due to security threats, passcodes will be changed on a daily basis. The current passcode is: ",LMC 보안 시스템          보안 위협으로          출입 암호를            매일 변경한다.          현재 출입 암호:                          ,출력 미검증,
+2584:03466,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION, . , . ,내부 식별자,
+2584:03489,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Powering elevator  ^platform *.*.*.*  ^^Platform is: ***   ^ACTIVE*            ,LMC 보안 시스템         ^승강대 전원             ^공급 중   *.*.*.*  ^^승강대:         ***   ^가동 중  *            ,출력 미검증,
+2584:03607,COMPUTER_DATALINK,LMC SECURITY OPS^______________^^Central Computer   ^      Core        ^^^Restricted Area...^Authorized Personnel^    -ONLY-,LMC 보안 작전부      ^______________^^중앙 컴퓨터             ^코어                ^^^출입 제한 구역          ^인가된 직원만          ^출입 가능     ,출력 미검증,
+2584:03750,COMPUTER_DATALINK,Laser barrier RT-5^^Decoupling power   ^source *.*.*.*    ^FIELD DEACTIVATED  ,레이저 차단 장치 RT-5    ^^전원 연결              ^차단 중   *.*.*.*    ^역장 해제              ,출력 미검증,
+2584:03866,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Laser barrier RT-5*^^FIELD ACTIVATED   ,LMC 보안 시스템         ^레이저 차단 장치 RT-5    *^^역장 가동 중           ,출력 미검증,
+2584:03944,COMPUTER_DATALINK,Security Operations^__________________^^Now interfacing    ^with remote droid.^^Roaming Susan      ^VTK753B       *** ^^Unit is now *      ^ * - ONLINE -*.    ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             ^^로밍 수잔            ^VTK753B       *** ^^장치:         *      ^ * - 연결     -*.    ,출력 미검증,
+2584:04122,COMPUTER_DATALINK,LMC Security System^Override Forcefield^Z-01 operation. * ^^Terminating power  ^supply *.*.*.*    ^^Z-01 is now        ^*** - OFFLINE -.^,LMC 보안 시스템         ^역장 제어 전환           ^Z-01 제어 중       * ^^전원 공급            ^차단 중   *.*.*.*    ^^Z-01 역장            ^*** - 가동 중지 -.  ^,출력 미검증,
+2584:04278,COMPUTER_DATALINK,Accessing .*.*.*.*:^Security Terminal* ^*.*.*.*            ^Rerouted and now   ^* - OPERATIONAL -. ,접속 중 .     *.*.*.*:^보안 단말기           * ^*.*.*.*            ^접속 경로 변경        ^* - 가동 중 -.        ,출력 미검증,
+2584:04396,COMPUTER_DATALINK,Blast Door 6A:     ^Activating controls^^*.*.*.*           ^Override in effect.,방폭문 6A:          ^제어 장치 가동 중         ^^*.*.*.*           ^강제 제어 적용.         ,출력 미검증,
+2584:04502,COMPUTER_DATALINK,Di-Cor Freighter   ^Endymion ***       ^Security OPS ***  ^^------------------^^The passcode for   ^access to Level 4  ^has been changed   ^per new security   ^regulations.      ^^The code is now:   ^,다이코 화물선           ^엔디미온 ***       ^보안 작전부       ***  ^^------------------^^4층 출입 암호가          ^새 보안 규정에 따라     ^변경 완료.         ^                   ^                  ^^새 암호:             ^,출력 미검증,
+2584:04716,COMPUTER_DATALINK,^Passcodes will be ^,^출입 암호는            ^,출력 미검증,
+2584:04741,COMPUTER_DATALINK,changed on a daily ^,매일 다시 설정한다.        ^,출력 미검증,
+2584:04766,COMPUTER_DATALINK,basis.      ***    ^,***                ^,출력 미검증,
+2584:04791,COMPUTER_DATALINK,Captain J. Banks   ,J. 뱅크스 선장        ,출력 미검증,
+2584:04822,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera: *** ^ACTIVE*            ,LMC 보안 시스템^원격 카메라:        ***^가동*                          ,출력 미검증,
+2584:04900,COMPUTER_DATALINK,Security Force     ^Field *.*.*.*     ^^Decoupling Power   ^conduits *.*.*.*  ^^Field -DEACTIVATED-,보안 역장              ^      *.*.*.*     ^^전원 공급선           ^차단 중     *.*.*.*  ^^역장 해제              ,출력 미검증,
+2584:05026,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG103 **^^Thresher Cannon    ^shields are now    ^deactivated.      ^^Contact Security   ^for re-activation. ,LMC 보안 시스템         ^PG103 접속 중      **^^분쇄포의            ^역장                 ^가동 중지.            ^^재가동하려면          ^보안부 문의 요망.       ,출력 미검증,
+2584:05176,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera: ** ^^ACTIVE*            ^Thermatron ID      ^#1184MFH *.* ONLINE,LMC 보안 시스템^원격 카메라:        **^^가동*^Thermatron ID^#1184MFH *.* <접속 완료>                             ,출력 미검증,
+2584:05294,COMPUTER_DATALINK,"Jay, I've reset the^passcode for the   ^safe to 183. Don't ^let Norma know that^I did it, okay?    ^She'll be mad.    ^^Sullivan           ","제이, 금고 암호를        ^183으로 다시           ^설정했어. 내가         ^바꿨다는 건 노마에게    ^비밀로 해 줘.        ^화낼 테니까.       ^^설리번              ",출력 미검증,
+2584:05452,COMPUTER_DATALINK,"Euri,  **          ^I've installed a   ^new experimental   ^barrier in that    ^telepad room. Maybe^that will keep     ^those workers from ^from clowning      ^around all day.   ^^Mischa             ^Oh, by the way, the^code is 216.","유리,   **          ^텔레포트 패드실에       ^새 실험용           ^차단막을              ^설치했어.             ^이제 직원들이          ^하루 종일            ^장난치는 걸           ^막을 수 있겠지.      ^^미샤               ^참, 암호는            ^216이야.     ",출력 미검증,
+2584:05703,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera: ** ^^ACTIVE *           ^Vetron ID #0268YMJ*^ONLINE*            ,LMC 보안 시스템^원격 카메라:        **^^가동 중 *^베트론 ID #0268YMJ  *^접속 완료*                                  ,출력 미검증,
+2584:05829,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Level 3 Mining Open^,LMC 보안 시스템         ^3층 채굴장 출입 가능       ^,출력 미검증,
+2584:05880,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Security Shield  *^^DEACTIVATED        ^Level 4 Elevator  *^Now Open           ,LMC 보안 시스템         ^보안 역장            *^^해제 완료            ^4층 승강기            *^개방 완료.         ,출력 미검증,
+2584:06006,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Access Granted     ^Level 3 Mining Open ,LMC 보안 시스템         ^출입 허가             ^3층 채굴장 출입 가능        ,출력 미검증,
+2584:06077,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Laser Barrier ***  ^DEACTIVATED.        ,LMC 보안 시스템         ^레이저 차단        ***  ^가동 중지.              ,출력 미검증,
+2584:06164,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Level 3 Mining Open ,LMC 보안 시스템         ^3층 채굴장 출입 가능        ,출력 미검증,
+2584:06215,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Barrier Walls ***  ^DEACTIVATED.        ,LMC 보안 시스템         ^차단벽           ***  ^가동 중지.              ,출력 미검증,
+2584:06302,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Level 3 Mining Open,LMC 보안 시스템         ^3층 채굴장 출입 가능       ,출력 미검증,
+2584:06352,COMPUTER_DATALINK,"LMC SECURITY SYSTEM^Jorg, I told you   ^passcode was 201!   ","LMC 보안 시스템         ^요르그, 암호는 201이라고   ^말했잖아!             ",출력 미검증,
+2584:06439,COMPUTER_DATALINK,"Attention:  ***    ^Due to possible    ^rebel infiltration,^all passcodes have ^been changed.     ^^To use keypad,     ^enter 201.  **     ^Thank you, and have^a nice day.        ",주의:        ***    ^반군 침투           ^가능성으로             ^모든 암호가             ^변경 완료.        ^^키패드에              ^201 입력.    **     ^감사합니다.          ^좋은 하루 보내세요.   ,출력 미검증,
+2584:06629,COMPUTER_DATALINK,LMC SECURITY SYSTEM:^Security Door is now open.,LMC 보안 시스템:         ^보안 출입문 개방 완료         ,출력 미검증,
+2584:06714,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Thresher Cannon ** ^DEACTIVATED        ,LMC 보안 시스템         ^분쇄포          ** ^가동 중지.             ,출력 미검증,
+2584:06811,COMPUTER_DATALINK,LMC SECURITY SYSTEM^^Remote Camera:    ^ACTIVE *           ,LMC 보안 시스템^^원격 카메라:       ^가동 *                            ,출력 미검증,
+2584:06908,COMPUTER_DATALINK,"Mr. Plese,         ^Your telepad now   ^has a new passcode.^It is 162.  **YMJ  ","Plese 씨,          ^텔레포트 패드의         ^새 암호는             ^162.        **YMJ  ",출력 미검증,
+2584:07014,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG *.*.* ^,LMC 보안 시스템         ^PG *.*.* 연결 중      ^,출력 미검증,
+2584:07068,COMPUTER_DATALINK,^Laser Barriers are^,^레이저 차단 장치         ^,출력 미검증,
+2584:07093,COMPUTER_DATALINK,DEACTIVATED.  ***  ,작동 중지 ***          ,출력 미검증,
+2584:07124,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Barrier Walls *.*. ^DEACTIVATED       ^^Laser Barrier *.*. ^DEACTIVATED        ,LMC 보안 시스템         ^차단벽           *.*. ^가동 중지             ^^레이저 차단 장치     *.*. ^가동 중지              ,출력 미검증,
+2584:07250,COMPUTER_DATALINK,LMC SECURITY SYSTEM^One Moment *.*.*.* ^Loading Radix Data ^*.*.*.*            ^Shields are now    ^INACTIVE           ,LMC 보안 시스템^대기 중 *.*.*.*^Radix 정보 조회^*.*.*.*^역장^해제 완료                                                               ,출력 미검증,
+2584:07380,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera: ** ^^ACTIVE             ^Access to LB 5461  ^GRANTED            ,LMC 보안 시스템         ^원격 카메라:        ** ^^가동 중               ^LB 5461            ^출입 허가             ,출력 미검증,
+2584:07506,COMPUTER_DATALINK,LMC SECURITY SYSTEM^^Accessing MSD     ^Security panel    ^^,LMC 보안 시스템         ^^MSD 보안 패널         ^접속 중              ^^,출력 미검증,
+2584:07580,COMPUTER_DATALINK,^*.*.*.*           ^,^*.*.*.*           ^,출력 미검증,
+2584:07605,COMPUTER_DATALINK,LMC Security Door  ^,LMC 보안 출입문        ^,출력 미검증,
+2584:07630,COMPUTER_DATALINK,*.*.*.* NOW OPEN   ,*.*.*.* 개방 완료  ,출력 미검증,
+2584:07661,COMPUTER_DATALINK,LMC RADIX LAB     ^^Barrier Wall  *.*. ^DEACTIVATED.       ,LMC RADIX 연구 시설   ^^차단벽           *.*. ^가동 중지.             ,출력 미검증,
+2584:07747,COMPUTER_DATALINK,"Sullivan,          ^she didn't get mad.^Meet me over in the^kitchenette.       ^The new telepad    ^code is  *.*.*.    ^","설리번,             ^화내지 않았어.       ^간이 주방에서         ^만나자.             ^새 텔레포트 패드       ^암호는      *.*.*.    ^",출력 미검증,
+2584:07881,COMPUTER_DATALINK,^^Jay              ,^^제이               ,출력 미검증,
+2584:07912,COMPUTER_DATALINK,LMC SECURITY SYSTEM^One Moment *.*.*.* ^Loading Radix Data ^*.*.*.*            ^Shields are now    ^INACTIVE           ,LMC 보안 시스템^대기 중 *.*.*.*^Radix 정보 조회^*.*.*.*^역장^해제 완료                                                               ,출력 미검증,
+2584:08058,COMPUTER_DATALINK,"LMC SECURITY SYSTEM^Attention:  ***    ^Due to increased   ^rebel activities,  ^all telepad        ^passcodes have been^changed.          ^^The code is now    ^",LMC 보안 시스템         ^공지:        ***    ^반군 활동            ^증가로 모든            ^텔레포트 패드          ^암호가                ^변경 완료.        ^^현재 암호:           ^,출력 미검증,
+2584:08232,COMPUTER_DATALINK,.                  ,.                  ,출력 미검증,
+2584:08263,COMPUTER_DATALINK,"Hey Ev,            ^I've been wondering^if that floor safe ^still has the same ^passcode?          ^107 doesn't seem to^work. Will you fix ^it? JG             ","이봐, 에브.           ^바닥 금고의          ^암호가 그대로인지          ^궁금해.             ^107은              ^통하지 않아.          ^좀 고쳐             ^줄래? JG           ",출력 미검증,
+2584:08449,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Telepad is now     ^ACTIVE.            ,LMC 보안 시스템         ^텔레포트 패드          ^가동 중               ,출력 미검증,
+2584:08519,COMPUTER_DATALINK,LMC SECURITY SYSTEM^*Laser Barrier *.*.^DEACTIVATED.       ,LMC 보안 시스템         ^*레이저 차단        *.*.^가동 중지.             ,출력 미검증,
+2584:08605,COMPUTER_DATALINK,"LMC SECURITY SYSTEM^Attention:         ^Due to possible    ^rebel infiltration,^all passcodes have ^been changed. To  ^^use keypad, enter  ^",LMC 보안 시스템         ^공지:               ^반군 침투           ^가능성 때문에         ^모든 암호가             ^변경 완료.        ^^키패드에 입력:         ^,출력 미검증,
+2584:08759,COMPUTER_DATALINK,.                  ^,.                  ^,출력 미검증,
+2584:08784,COMPUTER_DATALINK,"Thank you, and have^",고마워.              ^,출력 미검증,
+2584:08809,COMPUTER_DATALINK,a nice day.        ,좋은 하루 보내.      ,출력 미검증,
+2584:08840,COMPUTER_DATALINK,Security door is   ^now OPEN.          ,보안 출입문            ^개방 완료          ,출력 미검증,
+2584:08906,COMPUTER_DATALINK,LMC SECURITY SYSTEM^^Accessing MSD     ^Security panel    ^^,LMC 보안 시스템         ^^MSD 보안 패널         ^접속 중              ^^,출력 미검증,
+2584:08980,COMPUTER_DATALINK,^*.*.*.*           ^,^*.*.*.*           ^,출력 미검증,
+2584:09005,COMPUTER_DATALINK,Access granted.    ^,출입 허가             ^,출력 미검증,
+2584:09030,COMPUTER_DATALINK,Electric Bridge now^,전기 교량            ^,출력 미검증,
+2584:09055,COMPUTER_DATALINK,extended.          ,전개 완료.          ,출력 미검증,
+2584:09086,COMPUTER_DATALINK,LMC SECURITY SYSTEM^^Accessing MSD     ^Security panel    ^^*.*.*.*           ^LMC Security Door  ^*.*.*.* NOW OPEN   ,LMC 보안 시스템^^MSD 접속 중^보안 패널 ^^*.*.*.*^보안 출입문   ^*.*.*.* 개방 완료                                                     ,출력 미검증,
+2584:09223,COMPUTER_DATALINK,LMC Security       ^Database System:  ^^Downgrading of the ^security status...^^<<Shields removed  ^from all cameras in^the room>>         ,LMC 보안             ^데이터베이스           ^^보안 등급을           ^낮추는 중...        ^^<<실내 모든          ^카메라의               ^역장 해제>>            ,출력 미검증,
+2584:09381,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing laser    ^barrier protection ^system *.*.*.*    ^^<<Access GRANTED>>*,LMC 보안 시스템         ^레이저 차단 장치          ^제어 시스템에            ^접속 중   *.*.*.*    ^^<<출입 허가>>        *,출력 미검증,
+2584:09499,COMPUTER_DATALINK,LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 1            ^North Elevator:    ^Current passcode^is ,LMC 보안:            ^출입 암호              ^DB 조회   *.*.*.* ^^1층                 ^북쪽 승강기:            ^현재 암호         ^ : ,출력 미검증,
+2584:09633,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,.,.,내부 식별자,
+2584:09654,COMPUTER_DATALINK,ServoMech access   ^station:  *.*.*.* ^^Accessing CAMETRON ^1029B .*.*.*       ^<<Access granted>>*,서보메크              ^접속 단말기    *.*.*.* ^^CAMETRON 접속 중      ^1029B .*.*.*       ^<<접속 허가>>        *,출력 미검증,
+2584:09772,COMPUTER_DATALINK,ServoMech access   ^station:  *.*.*.* ^^Accessing CAMETRON ^1029B .*.*.*       ^<<Access denied>>* ,서보메크              ^접속 단말기    *.*.*.* ^^CAMETRON 접속 중      ^1029B .*.*.*       ^<<접속 거부>>       * ,출력 미검증,
+2584:09890,COMPUTER_DATALINK,LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 2            ^North Elevator:    ^<<Access GRANTED>>*,LMC 보안:            ^출입 암호              ^DB 조회   *.*.*.* ^^2층                 ^북쪽 승강기:            ^<<출입 허가>>        *,출력 미검증,
+2584:10028,COMPUTER_DATALINK,LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 1            ^Lobby Area:        ^<<Access GRANTED>>*,LMC 보안:            ^암호                 ^DB 조회   *.*.*.* ^^1층                 ^로비:               ^<<접근 허가>>       *,출력 미검증,
+2584:10166,COMPUTER_DATALINK,LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Level 2            ^South Elevator:    ^<<Access GRANTED>>*,LMC 보안:            ^암호                 ^DB 조회   *.*.*.* ^^2층                 ^남쪽 승강기:           ^<<접근 허가>>       *,출력 미검증,
+2584:10304,COMPUTER_DATALINK,"Kyle, you left the ^safe unlocked last ^night again.      ^^You do remember    ^where Leach        ^transferred Sean? ^^Keep it locked     ^unless you like    ^mining Di-Cor ... *^Luke.              ","카일, 어젯밤도         ^금고를 잠그지          ^않았더군.          ^^리치가 숀을           ^어디로               ^보냈는지 기억해?       ^^다이코 광산에서         ^일할 생각 아니면     ^꼭 잠가 둬. ...    *^루크.              ",출력 미검증,
+2584:10522,COMPUTER_DATALINK,LMC Security:      ^Accessing Passcode ^DataBase: *.*.*.* ^^Now accessing the  ^weapons control    ^system *.*.*.*    ^^Transferring the   ^control to remote  ^unit.              ,LMC 보안:            ^출입 암호              ^DB 조회   *.*.*.* ^^무기 제어              ^시스템에               ^접속 중   *.*.*.*    ^^제어권을              ^원격 장치로             ^이전 중.              ,출력 미검증,
+2584:10728,COMPUTER_DATALINK,"Jorgi,             ^I've rescaled the  ^globs and will also^update a keyframer ^with all of the new^numbers tomorrow. ^^I've stored the    ^keycard in the     ^watch room safe.   ^The number is:     ^","요르기, 글롭의        ^크기를 다시            ^조정했어. 내일        ^새 수치를 모두         ^키프레이머에           ^반영할 거야.      ^^키카드는              ^경비실 금고에        ^넣어 뒀어.           ^암호는:               ^",출력 미검증,
+2584:10942,COMPUTER_DATALINK,^.                 ^,^.                 ^,출력 미검증,
+2584:10967,COMPUTER_DATALINK,B.K.               ,B.K.               ,출력 미검증,
+2584:10998,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera: *.*.^<<ACTIVE>>*        ,LMC 보안 시스템^원격 카메라:        *.*.^<<가동>>*                     ,출력 미검증,
+2584:11076,COMPUTER_DATALINK,LMC SECURITY SYSTEM^__________________^^Telepad powering up^Telepad rerouting  ^coordinates *.*.*. ^Telepad is now     ^- ONLINE -         ,LMC 보안 시스템         ^__________________^^텔레포트 패드 전원 공급  ^전송 좌표             ^재설정        *.*.*. ^텔레포트 패드          ^가동 중               ,출력 미검증,
+2584:11234,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Thresher Cannon    ^MKA538C. Unit is   ^     *.*.*.*       ^- ONLINE -         ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^분쇄포             ^MKA538C            ^     *.*.*.*       ^가동 중               ,출력 미검증,
+2584:11420,COMPUTER_DATALINK,"I've sealed off the^telepad to the     ^armory just in case^any rebels decide  ^to break in and    ^steal the XP-5.  ^^  Tony, since you  ^can't remember     ^anything, the new  ^passcode is: ","반군이 쳐들어와       ^XP-5를 훔쳐         ^갈까 봐 무기고          ^텔레포트 패드를         ^봉쇄했어.           ^                 ^^토니, 넌 뭐든       ^잘 잊어버리니까 새   ^암호를 적어 둘게:       ^             ",출력 미검증,
+2584:11626,COMPUTER_DATALINK,^^ -Kayla,^^- 케일라 ,출력 미검증,
+2584:11647,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera:     ^<<ACTIVE>> *       ,LMC 보안 시스템^원격 카메라:       ^<<가동>> *                         ,출력 미검증,
+2584:11725,COMPUTER_DATALINK,LMC SECURITY SYSTEM^All alarm systems  ^are now ***^<DEACTIVATED>.     ,LMC 보안 시스템         ^모든 경보 시스템         ^        ***^<가동 중지>.           ,출력 미검증,
+2584:11815,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Forcefield ZTA-01:*^Terminating power  ^supply *.*.*.*     ^ZTA-01 is now *... ^- OFFLINE - .      ,LMC 보안 시스템         ^ZTA-01 역장:        *^전원 공급            ^차단     *.*.*.*     ^ZTA-01        *... ^가동 중지.             ,출력 미검증,
+2584:11961,COMPUTER_DATALINK,"Tony, I forgot the ^security code for  ^the elevator to    ^level 2. I hacked  ^into the registry  ^file and made a new^one. The number is:^","토니, 2층           ^승강기 암호를            ^깜빡해서             ^등록 파일을            ^해킹하고 새로          ^만들었어.           ^번호는:              ^",출력 미검증,
+2584:12115,COMPUTER_DATALINK,"^ Hopefully, it    ^",^잘 작동해야          ^,출력 미검증,
+2584:12140,COMPUTER_DATALINK,works ...          ,할 텐데...         ,출력 미검증,
+2584:12171,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera:  ***^<ACTIVE>*          ,LMC 보안 시스템^원격 카메라:         ***^<가동>*                       ,출력 미검증,
+2584:12249,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Laser barrier      ^STS-17 *.*.*.*     ^Security delay     ^is now active ...  ^<FIELD DEACTIVATED>,LMC 보안 시스템         ^레이저 차단 장치          ^STS-17 *.*.*.*     ^보안 지연              ^작동 중...            ^<역장 가동 중지>         ,출력 미검증,
+2584:12395,COMPUTER_DATALINK,LMC MAINTENANCE:   ^Accessing security ^door for 45th east ^maintenance tunnel ^<OPEN>             ,LMC 정비부           ^동쪽 45호 터널          ^보안 출입문            ^개방 완료          ^                   ,출력 미검증,
+2584:12524,COMPUTER_DATALINK,"Matilda, I've got  ^to go see the      ^dentist, but I'll  ^be back later.    ^^Director Leach has ^issued a new       ^directive to change^all passcodes, so  ^here's the new one^^","마틸다,              ^치과에 다녀와야        ^해. 좀 있다          ^돌아올게.            ^^리치 감독관이        ^모든 암호를             ^바꾸라고             ^지시했어.             ^새 암호는:           ^^",출력 미검증,
+2584:12718,COMPUTER_DATALINK,"^Love, Walt        ","^사랑을 담아, 월트    ",출력 미검증,
+2584:12749,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera:     ^<ACTIVE> *         ,LMC 보안 시스템^원격 카메라:       ^<가동> *                           ,출력 미검증,
+2591:01927,SCRIPT_IDENTIFIER,anim11,anim11,내부 식별자,
+2591:01948,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10c,10c,내부 식별자,
+2591:02106,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,8D,8D,내부 식별자,
+2591:02123,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10c,10c,내부 식별자,
+2591:03323,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10c,10c,내부 식별자,
+2591:04198,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10c,10c,내부 식별자,
+2591:04422,SCRIPT_IDENTIFIER,anim11,anim11,내부 식별자,
+2591:04443,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,10c,10c,내부 식별자,
+2592:00232,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Rerouting reflector^G67. System was    ^<CHANGED>          ,보안 작전부             ^__________________^^반사 장치 G67        ^경로 변경           ^<설정 완료>          ,출력 미검증,
+2592:00351,COMPUTER_DATALINK,FREIGHTER OPERATION^__________________^^Lightbridge is now ^<OPERATIONAL>      ,화물선 운영부          ^__________________^^광교량             ^<가동 중>             ,출력 미검증,
+2592:00450,COMPUTER_DATALINK,LMC SECURITY       ^OPERATIONS:       ^^Accessing laser    ^barrier.           ,LMC 보안             ^작전부:              ^^레이저 차단 장치          ^접속 중               ,출력 미검증,
+2592:00549,COMPUTER_DATALINK,LMC SECURITY       ^OPERATIONS:       ^^Accessing security ^systems *.*.*.*    ^Defense mechanisms ^coming on-line *...^System <ACTIVATED> ,LMC 보안             ^작전부:              ^^보안 시스템             ^접속 중    *.*.*.*    ^방어 장치             ^가동 중           *...^시스템 <가동 완료>      ,출력 미검증,
+2592:00716,COMPUTER_DATALINK,"Ottmar,            ^I've got to get    ^into the security  ^room to fix watch  ^station 23.*.*.*  ^^It hasn't been able^to see into the    ^tram station for   ^two days *.*.*.   ^^Isn't the code:    ^","오트마르,            ^23번 감시소를        ^수리하려면           ^보안실에              ^들어가야 해.  *.*.*  ^^이틀째              ^전차역이               ^보이지                ^않거든.   *.*.*.   ^^암호는 이거였지?        ^",출력 미검증,
+2592:00930,COMPUTER_DATALINK,? ^Kim.            ,? ^킴              ,출력 미검증,
+2592:00970,COMPUTER_DATALINK,LMC SECURITY       ^OPERATIONS:       ^^Remote Camera now  ^<ACTIVE>           ,LMC 보안^작전부:^^원격 카메라:       ^<가동 중>                                             ,출력 미검증,
+2592:01069,COMPUTER_DATALINK,LMC SECURITY       ^OPERATIONS:       ^^Accessing elevator.,LMC 보안             ^작전부:              ^^승강기 접속 중...        ,출력 미검증,
+2592:01148,COMPUTER_DATALINK,"Mr. Belye,         ^I stowed the VIR   ^chip in the floor  ^safe along with a  ^few other items.  ^^I've set the new   ^passcode to 212,   ^which should access^the safe.          ^Lyta               ","벨리 씨,           ^VIR 칩을            ^다른 물건들과         ^함께 바닥 금고에     ^넣어 뒀어.          ^^새 암호는 212로        ^설정했어. 그           ^번호로 금고를          ^열 수 있을            ^거야. 리타          ",출력 미검증,
+2592:01375,COMPUTER_DATALINK,"Alex,              ^where have you     ^been? I changed the^damn passcode      ^three hours ago!  ^^And if you don't   ^hurry, you'll never^get inside the     ^base.             ^^I've left the new  ^code for you just  ^in case you decide ^to show up! It is: ^","알렉스, 도대체        ^어디 있는 거야?      ^암호를 바꾼 지         ^벌써 세 시간이나     ^지났어!             ^^서두르지 않으면       ^기지에 아예 못         ^들어올 거야.        ^                  ^^혹시 나타날까         ^봐 새 암호를          ^남겨 둘게.          ^번호는:              ^",출력 미검증,
+2592:01649,COMPUTER_DATALINK,"^Love, Erica       ","^사랑을 담아, 에리카   ",출력 미검증,
+2592:01680,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2592:01747,COMPUTER_DATALINK,"LMC Security ops   ^requires personnel ^quarters passcodes ^to be changed every^two days. Pursuant ^to LMC regs V.367  ^(c)ii, the latest  ^code has changed to^",LMC 보안부 규정에       ^따라 직원 숙소의      ^암호는 이틀마다          ^변경 필수. 규정      ^V.367(c)ii에        ^따라 현재           ^암호는 다음과            ^같이 변경됨:        ^,출력 미검증,
+2592:01928,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2592:01987,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Acquiring PG554.   ^Please wait .*.*.* ^Acquisition is now ^complete.          ^Solartron 1119 now ^<ONLINE>           ,LMC 보안 시스템^PG554 접속 중^대기 중 .*.*.*^접속 ^완료.^Solartron 1119^<접속 완료>                                                                       ,출력 미검증,
+2592:02146,COMPUTER_DATALINK,"Fergus,            ^I think that you   ^should keep that   ^extra keycard in   ^the safe so next   ^time you lose yours^you can get that   ^other one out.    ^^You know the code, ^don't you?!        ^015. Ottmar        ","퍼거스, 여분의       ^키카드는 금고에         ^넣어 두는            ^게 어때?             ^또 카드를             ^잃어버리면          ^거기서 꺼내          ^쓰면 되잖아.        ^^암호는 기억하지?         ^015야.             ^오트마르             ",출력 미검증,
+2592:02385,COMPUTER_DATALINK,"Gibson, I've been  ^told that there IS ^a problem with the ^elevator in the    ^West Wing.        ^^I have removed the ^keypad and also    ^installed a card-  ^reader. The card   ^for the reader is  ^in your safe, and  ^your code is 101.  ","깁슨,              ^서쪽 건물             ^엘리베이터에           ^문제가 있다고          ^하더군.             ^^키패드를 떼고          ^카드 판독기를          ^달았어. 판독기에       ^쓸 카드는 네          ^금고 안에 있고,        ^금고 암호는            ^101이야.            ",출력 미검증,
+2592:02652,COMPUTER_DATALINK,"Jeff,              ^three days ago I   ^changed 27 codes.  ^Now, I'll have to  ^change 50 more.    ^When you consider  ^that there are 365 ^days a year, and   ^that I change codes^every 3 days, that ^will make up to    ^6100 codes a year!^^Yours is now:      ^","제프, 사흘           ^전엔 암호를            ^27개 바꿨는데       ^이젠 50개를          ^더 바꿔야          ^해. 1년은           ^365일이니            ^사흘마다             ^바꾸다 보면          ^1년에 무려           ^6100개나           ^되는 셈이지!          ^^네 새 암호는:         ^",출력 미검증,
+2592:02926,COMPUTER_DATALINK,. Linda.           ,린다.               ,출력 미검증,
+2592:02985,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG.      ^,LMC 보안 시스템         ^PG 접속 중            ^,출력 미검증,
+2592:03039,COMPUTER_DATALINK,^^Please wait *.*.*^,^^대기 중 *.*.*       ^,출력 미검증,
+2592:03064,COMPUTER_DATALINK,Turret shields are ^,포탑 역장이            ^,출력 미검증,
+2592:03089,COMPUTER_DATALINK,<DEACTIVATED>      ,<가동 중지>            ,출력 미검증,
+2592:03148,COMPUTER_DATALINK,"LMC SECURITY SYSTEM^Due to breaches in ^LMC Security, the  ^keypads have now   ^been placed to     ^prevent further    ^contamination by   ^rebel forces.     ^^LMCSS153 is        ^currently set to   ^",LMC 보안 시스템         ^보안 침해로 인해         ^반군의 추가           ^침투를 막기 위해      ^키패드를              ^설치했어.             ^                   ^                  ^^LMCSS153의          ^현재 설정값:         ^,출력 미검증,
+2592:03362,COMPUTER_DATALINK,.                  ,.                  ,출력 미검증,
+2592:03421,COMPUTER_DATALINK,"Ottmar,            ^I had a hard time  ^remembering that   ^code you gave me,  ^so I changed it.  ^^It's no longer 015,^or whatever it was.^I changed it to    ^222, my birthday.  ^Fergus             ","오트마르,            ^네가 알려 준        ^암호가 기억나지         ^않아서 그냥           ^바꿨어.            ^^이젠 015인지          ^뭔지가 아니야.        ^내 생일인            ^222로               ^바꿨지. 퍼거스       ",출력 미검증,
+2592:03631,COMPUTER_DATALINK,LMCSS153 <ONLINE>  ^Access granted     ,LMCSS153 <접속 완료> ^출입 허가             ,출력 미검증,
+2592:03698,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait *.*.*.*^Acquiring VT215    ^Acquisition is now ^complete.          ,LMC 보안 시스템^대기 중 *.*.*.*^VT215 접속 중^접속 ^완료.                                                       ,출력 미검증,
+2592:03808,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait *.*.*.*^Acquiring VT215    ^Acquisition is now ^complete.          ,LMC 보안 시스템^대기 중 *.*.*.*^VT215 접속 중^접속 ^완료.                                                       ,출력 미검증,
+2592:03935,COMPUTER_DATALINK,"Mischa,            ^I hope you're not  ^serious about that ^forcefield passcode^for the teleporter ^room. It's not very^smart to use your  ^birthdate, 'cause  ^everyone knows it's^216.               ^Euri               ","미샤,              ^텔레포트실 역장        ^암호를 정말             ^그렇게 정한            ^거야? 생일을         ^암호로 쓰다니          ^어리석기도            ^하지. 네 생일이        ^216이라는             ^건 모두가            ^아는데. 유리          ",출력 미검증,
+2592:04165,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,.,.,내부 식별자,
+2592:04194,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait *.*.*.*^VT215 is currently ^unavailable.       ,LMC 보안 시스템         ^대기 중        *.*.*.*^VT215 현재         ^사용 불가            ,출력 미검증,
+2592:04284,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait *.*.*.*^VT215 is currently ^unavailable.       ,LMC 보안 시스템         ^대기 중        *.*.*.*^VT215 현재         ^사용 불가            ,출력 미검증,
+2592:04391,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait *.*.*.*^Acquiring AV1047   ^Acquisition is now ^complete.          ,LMC 보안 시스템^대기 중 *.*.*.*^AV1047 접속 중^접속 ^완료.                                                      ,출력 미검증,
+2592:04501,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait *.*.*.*^Acquiring AV1047   ^Acquisition is now ^complete.          ,LMC 보안 시스템^대기 중 *.*.*.*^AV1047 접속 중^접속 ^완료.                                                      ,출력 미검증,
+2592:04628,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait .*.*.* ^LSS has determined ^that unit cannot be^located.          ^^It may be damaged  ^or malfunctioning. ^Please alert LMC   ^Security.          ,LMC 보안 시스템         ^대기 중 .       *.*.* ^LSS 확인 결과          ^장치 위치             ^확인 불가.           ^^손상 또는           ^고장 가능성.           ^LMC 보안부에           ^보고 요망.            ,출력 미검증,
+2592:04818,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait .*.*.* ^LSS has determined ^that unit cannot be^located.          ^^It may be damaged  ^or malfunctioning. ^Please alert LMC   ^Security.          ,LMC 보안 시스템         ^대기 중 .       *.*.* ^LSS 확인 결과          ^장치 위치             ^확인 불가.           ^^손상 또는           ^고장 가능성.           ^LMC 보안부에           ^보고 요망.            ,출력 미검증,
+2592:05025,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Please wait .*.*.* ^LSS has determined ^that door cannot be^located.          ^^It may be damaged  ^or malfunctioning. ^Please alert LMC   ^Security.          ,LMC 보안 시스템         ^대기 중 .       *.*.* ^LSS 확인 결과          ^출입문 위치           ^확인 불가.           ^^손상 또는           ^고장 가능성.           ^LMC 보안부에           ^보고 요망.            ,출력 미검증,
+2592:05215,COMPUTER_DATALINK,No text.           ,빈 기록.              ,출력 미검증,
+2592:05262,COMPUTER_DATALINK,Not in use yet     ,운용 전               ,출력 미검증,
+2592:05292,COMPUTER_DATALINK,LMC SECURITY SYSTEM^RP216 *<ONLINE>*   ^Tram Passcode is   ^227.               ,LMC 보안 시스템         ^RP216 *<연결됨>  *   ^전차 암호:             ^227.               ,출력 미검증,
+2592:05399,COMPUTER_DATALINK,LMC Prison Level 5^^Access to prison   ^section only with  ^security code: ,LMC 수용 시설 5층      ^^수용 구역 출입           ^시 필요한             ^암호:            ,출력 미검증,
+2592:05488,COMPUTER_DATALINK,^^All unauthorized ^,^^무단 출입자는          ^,출력 미검증,
+2592:05513,COMPUTER_DATALINK,personnel will be  ^,모두                ^,출력 미검증,
+2592:05538,COMPUTER_DATALINK,disintegrated *...*^,분해 처리돼    *...*^,출력 미검증,
+2592:05563,COMPUTER_DATALINK,Director J. Leach  ,J. 리치 감독관      ,출력 미검증,
+2592:05594,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Remote Camera is:  ^<ACTIVE>           ,LMC 보안 시스템         ^원격 카메라:            ^<가동 중>             ,출력 미검증,
+2592:05673,COMPUTER_DATALINK,LMC SECURITY SYSTEM^The access code to ^GS1204 has been    ^changed. The new   ^passcode is 189.   ,LMC 보안 시스템         ^GS1204의            ^출입 암호가             ^변경 완료. 새      ^암호는 189.           ,출력 미검증,
+2592:05792,COMPUTER_DATALINK,LMC MAINTENANCE    ^SYSTEM:           ^^Acquiring SERVICE  ^ANDROID.           ^Please wait .*.*.* ^Acquisition is now ^complete *.*.*.*   ^ANDROID 1029B is   ^<ONLINE>           ,LMC 정비^시스템:^^정비^안드로이드 접속 중.^대기 중 .*.*.*^^연결됨  *.*.*.*^안드로이드 1029B:^<접속 완료>                                                                                                    ,출력 미검증,
+2592:05991,COMPUTER_DATALINK,LMC MAINTENANCE    ^SYSTEM:           ^^Acquiring SERVICE  ^ANDROID.           ^Please wait .*.*.* ^Acquisition is now ^complete *.*.*.*   ^ANDROID 1029B is   ^<OUT OF SERVICE>   ,LMC 정비^시스템:^^정비^안드로이드 접속 중.^대기 중 .*.*.*^^연결됨  *.*.*.*^안드로이드 1029B:^<가동 중지>                                                                                                      ,출력 미검증,
+2592:06190,COMPUTER_DATALINK,ATTENTION LUNAR    ^EMPLOYEES:        ^^Ms. Cantu has      ^'requested' that   ^that valuables be  ^kept in the floor  ^safes to prevent   ^pilferage.^,달 기지               ^직원 공지           ^^절도 방지를           ^위해 귀중품은        ^바닥 금고에          ^보관하라는 칸투 씨의    ^'요청'이 있었어.      ^          ^,출력 미검증,
+2592:06355,COMPUTER_DATALINK, is the^code for^,: 이 방의^출입 암호   ^,출력 미검증,
+2592:06377,COMPUTER_DATALINK,this room. Use it! ,사용해!              ,출력 미검증,
+2592:06425,COMPUTER_DATALINK,"Mel has requested  ^that valuables be  ^kept in the floor  ^safe, just in case.^The passcode is:   ^",멜이 혹시 모르니      ^귀중품을 바닥        ^금고에 넣어           ^두라고 했어.          ^출입 암호는:            ^,출력 미검증,
+2592:06546,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2592:06605,COMPUTER_DATALINK,LMC MAINTENANCE    ^SYSTEM:           ^^Acquiring SERVICE  ^ANDROID.           ^Please wait .*.*.* ^Acquisition is now ^complete *.*.*.*   ^ANDROID 456X is    ^<ONLINE>           ,LMC 정비^시스템:^^정비^안드로이드 접속 중.^대기 중 .*.*.*^^연결됨  *.*.*.*^안드로이드 456X:^<접속 완료>                                                                                                     ,출력 미검증,
+2592:06804,COMPUTER_DATALINK,LMC MAINTENANCE    ^SYSTEM:           ^^Acquiring SERVICE  ^ANDROID.           ^Please wait .*.*.* ^Acquisition is now ^complete *.*.*.*   ^ANDROID 456X is    ^<OUT OF SERVICE>   ,LMC 정비^시스템:^^정비^안드로이드 접속 중.^대기 중 .*.*.*^^연결됨  *.*.*.*^안드로이드 456X:^<가동 중지>                                                                                                       ,출력 미검증,
+2592:07003,COMPUTER_DATALINK,LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CRYOTRON* ^<<APPROVED>>       ,LMC 보안^부서:^^------------^^DB 접속 중:^^요청: ^CRYOTRON 가동*^<<승인>>                                                                              ,출력 미검증,
+2592:07162,COMPUTER_DATALINK,LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CRYOTRON* ^<<NOT RESPONDING>> ,LMC 보안             ^부서:               ^^------------      ^^DB 접속 중:           ^^가동 허가 요청        ^CRYOTRON 가동      * ^<<응답 없음>>       ,출력 미검증,
+2592:07321,COMPUTER_DATALINK,"LMC SECURITY       ^------------      ^^ACCESSING NETWORK: ^^Activating        ^securty panel:   * ^North Wall,        ^Power Coupler Room.",LMC 보안부            ^------------      ^^네트워크 접속 중:      ^^보안 패널             ^가동 중:            * ^전력 결합실           ^북쪽 벽.              ,출력 미검증,
+2592:07480,COMPUTER_DATALINK,LMC SECURITY SYSTEM^-------------------^^^Activating:*      ^<FLOOR BLASTER>,LMC 보안 시스템         ^-------------------^^^가동 중:      *      ^<바닥 블래스터>  ,출력 미검증,
+2592:07576,COMPUTER_DATALINK,LMC SECURITY SYSTEM^-------------------^^^Interface complete:*^^MST 3000 Rail Gun^^<UNIT ACTIVE>,LMC 보안 시스템         ^-------------------^^^접속 완료:           *^^MST 3000 레일건    ^^<장치 가동 중>    ,출력 미검증,
+2592:07692,COMPUTER_DATALINK,SECURITY OPS^______________^^Now interfacing    ^with remote droid.*^Vetron 2BRN2B      ^Unit is now *.*.*. ^<ONLINE>.          ,보안 작전부      ^______________^^원격 드로이드            ^접속 중.             *^베트론 2BRN2B        ^장치:         *.*.*. ^<가동 중>.            ,출력 미검증,
+2592:07840,COMPUTER_DATALINK,SECURITY OPS^______________^^Now interfacing    ^with remote droid.*^Vetron 2BRN2B      ^Unit is now *.*.*. ^<NON-FUNCTIONING>. ,보안 작전부      ^______________^^원격 드로이드            ^접속 중.             *^베트론 2BRN2B        ^장치:         *.*.*. ^<가동 중지>.           ,출력 미검증,
+2592:07988,COMPUTER_DATALINK,"LMC SECURITY OPS^______________^Chuck, we've got^to check the east^service tunnel^in sickbay 1 to fix^platform 14 ^^ -Tony ","LMC 보안 작전부      ^______________^척, 14호         ^승강대를 고치려면      ^의무실 1의       ^동쪽 정비 터널을         ^확인해야 해.    ^^-토니  ",출력 미검증,
+2592:08131,COMPUTER_DATALINK,"LMC PRISON OPS^______________^^Hey, Zeno, I've got^to check the east  ^service tunnel south^of the turrets.    We're getting power^fluctuations in the^shield generators  ^in power room 3.   ^^ -Tony ","LMC 교도소 운영부^______________^^제노, 포탑 남쪽       ^동쪽 정비 터널을         ^살펴봐야겠어.        ^3번 전력실의                            ^역장 발전기에서           ^전력 변동이           ^일어나고 있거든.       ^^-토니  ",출력 미검증,
+2592:08351,COMPUTER_DATALINK,"This is a bug.^^Please write this up.^^^Love, Mom...",버그야.        ^^오류 보고서를 작성해 줘.    ^^^엄마가...     ,출력 미검증,
+2593:00239,COMPUTER_DATALINK,"ATTENTION:         ^The telepads have  ^been temporarily   ^disabled. In case  ^of an emergency,   ^use passcode:     ^^",공지:               ^텔레포트 패드          ^일시                 ^사용 중지.            ^비상시에는 다음         ^암호를 사용:          ^^,출력 미검증,
+2593:00373,COMPUTER_DATALINK,.                  ^,.                  ^,출력 미검증,
+2593:00398,COMPUTER_DATALINK,Thank you.         ,고마워.              ,출력 미검증,
+2593:00429,COMPUTER_DATALINK,The laser barriers ^have now been      ^deactivated.       ,레이저 차단 장치          ^가동 중지              ^ 완료.             ,출력 미검증,
+2593:00515,COMPUTER_DATALINK,The mining doors   ^have been locked   ^due to an intruder ^that has been      ^sighted.          ^^The access number  ^was changed to: **^^,침입자가              ^목격되어               ^채굴장                ^출입문을              ^잠갔어.            ^^출입 암호를             ^바꿨어:          **^^,출력 미검증,
+2593:00669,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,.,.,내부 식별자,
+2593:00682,COMPUTER_DATALINK,61 Generic -       ^No Passcode        ,일반 항목 61 -        ^암호 없음             ,출력 미검증,
+2593:00748,COMPUTER_DATALINK,"To activate the    ^additional telepad,^use passcode:      ^",추가 텔레포트 패드를     ^가동하려면 다음         ^암호를 사용:           ^,출력 미검증,
+2593:00822,COMPUTER_DATALINK,.                  ,.                  ,출력 미검증,
+2593:00853,COMPUTER_DATALINK,62 Generic -       ^No Passcode        ,일반 항목 62 -        ^암호 없음             ,출력 미검증,
+2593:00911,COMPUTER_DATALINK,Vetron is unable to^comply to control  ^request.           ,베트론이              ^제어 요청을            ^처리할 수 없음.      ,출력 미검증,
+2593:00989,COMPUTER_DATALINK,Vetron Status: Busy,베트론 상태: 사용 중   ,출력 미검증,
+2593:01027,COMPUTER_DATALINK,Taking control of ^Vetron            ,베트론 제어권         ^ 확보 중             ,출력 미검증,
+2593:01083,COMPUTER_DATALINK,Retaking control of^Vetron             ,베트론 제어권          ^재확보 중             ,출력 미검증,
+2593:01141,COMPUTER_DATALINK,Now in phase 1 of  ^laser deactivation.,레이저 차단 해제          ^1단계 진행 중        ,출력 미검증,
+2593:01199,COMPUTER_DATALINK,Phase 2 of laser   ^deactivation is now^entered.           ,레이저 차단 해제          ^2단계에              ^진입했다.            ,출력 미검증,
+2593:01277,COMPUTER_DATALINK,The lasers have    ^been temporarily   ^deactivated.       ,레이저 장치             ^일시                 ^가동 중지.             ,출력 미검증,
+2593:01355,COMPUTER_DATALINK,SECURITY ACCESS NOW^DENIED *.*.*.*    ^^Anti-saboteur      ^precautions now in ^effect.            ,보안 접근             ^거부    *.*.*.*    ^^파괴 공작             ^방지 조치            ^시행 중.             ,출력 미검증,
+2593:01473,COMPUTER_DATALINK,"Alan,              ^please remember to ^lock the safe      ^tonight.          ^^You know as well as^I do that Leach    ^will have our heads^if those security  ^cards disappear.  ^^Chuck","앨런, 오늘         ^밤엔 꼭 금고를       ^잠가 줘.            ^                  ^^보안 카드가             ^사라지면 리치가        ^우릴 가만두지        ^않을 거야. 너도      ^잘 알잖아.         ^^척   ",출력 미검증,
+2593:01677,COMPUTER_DATALINK,LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CAMETRON  ^534A *.*.*.*      ^^<<APPROVED>>       ,LMC 보안^부서:^^------------^^DB 접속 중:^^요청: ^CAMETRON   ^534A *.*.*.*^^<<승인>>                                                                                     ,출력 미검증,
+2593:01855,COMPUTER_DATALINK,LMC SECURITY       ^DIVISION:         ^^------------      ^^ACCESSING DATABASE:^^Permission to     ^activate CAMETRON  ^534A *.*.*.*      ^^<<UNIT OFFLINE>>   ,LMC 보안^부서:^^------------^^DB 접속 중:^^요청: ^CAMETRON   ^534A *.*.*.*^^<<가동 중지>>                                                                                  ,출력 미검증,
+2593:02033,COMPUTER_DATALINK,"Alright, Isaac,    ^I solved your      ^little puzzle.    ^^Now I've changed   ^the passcode to the^closet. I hope you ^know the exact     ^temperature at     ^which paper burns.^^Bradbury.","좋아, 아이작.          ^네가 낸 수수께끼는     ^풀었어.            ^^이젠 벽장             ^암호를 바꿔           ^뒀지. 종이가          ^타는 정확한             ^온도를 기억하길        ^바라.              ^^브래드버리 ",출력 미검증,
+2593:02241,COMPUTER_DATALINK,LMC SECURITY SYSTEM^NETLINK ACCESS:*.*^^Now resetting the  ^anti-saboteur      ^precautions.       ,LMC 보안 시스템         ^네트워크 접속:    *.*^^파괴 공작             ^방지 조치            ^초기화 중.           ,출력 미검증,
+2593:02367,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Unable to access   ^PG445 *.*.*.*     ^^Red Alert is in    ^progress           ,LMC 보안 시스템         ^접속 불가             ^PG445 *.*.*.*     ^^적색경보            ^발령 중               ,출력 미검증,
+2593:02477,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG445    ^Please wait *.*.*.*^Electric bridge    ^is now extended    ,LMC 보안 시스템         ^PG445 접속 중         ^대기 중        *.*.*.*^전기 교량            ^전개 완료.          ,출력 미검증,
+2593:02595,COMPUTER_DATALINK,"LMC SECURITY SYSTEM^LMCKP1153 code is  ^currently listed at^204. *.*.*.*       ^This code expires  ^upon use, and will ^no longer be valid ^at this site.      ",LMC 보안 시스템         ^LMCKP1153          ^현재 암호:           ^204. *.*.*.*       ^이 암호는              ^한 번 사용하면        ^만료돼. 다시         ^쓸 수 없어.          ,출력 미검증,
+2593:02781,COMPUTER_DATALINK,"LMC SECURITY SYSTEM^Due to breaches in ^LMC Security, we   ^now enforce keypad ^usage to enable all^security systems. ^^LMCSS151 is set at ^105.               ",LMC 보안 시스템         ^보안 침해로 인해         ^모든 보안              ^시스템 가동 시           ^키패드 인증           ^필수.              ^^LMCSS151           ^암호: 105.           ,출력 미검증,
+2593:02951,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,.,.,내부 식별자,
+2593:02979,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing SEC0     ^,LMC 보안 시스템         ^SEC0 접속 중          ^,출력 미검증,
+2593:03033,COMPUTER_DATALINK,.^^Please wait .*.*^,.^^대기 중        .*.*^,출력 미검증,
+2593:03058,COMPUTER_DATALINK,Access complete.  *^,접속 완료.          *^,출력 미검증,
+2593:03083,COMPUTER_DATALINK,Thresher Cannon    ^,분쇄포의            ^,출력 미검증,
+2593:03108,COMPUTER_DATALINK,shields 1 and 3 now^,1번과 3번 역장이       ^,출력 미검증,
+2593:03133,COMPUTER_DATALINK,<DEACTIVATED>      ,<가동 중지>            ,출력 미검증,
+2593:03164,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing SEC0730  ^Please wait .*.*.* ^Access complete.  *^Thresher Cannon    ^shields 1 and 3 now^<DEACTIVATED>      ,LMC 보안 시스템         ^SEC0730 접속 중       ^잠시 대기.      *.*.* ^접속 완료.          *^분쇄포             ^1번과 3번 역장        ^<가동 중지>            ,출력 미검증,
+2593:03330,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Barrier wall is now^<DEACTIVATED>      ,LMC 보안 시스템         ^차단벽                ^<가동 중지>            ,출력 미검증,
+2593:03400,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Current status:    ^TC1217             ,LMC 보안 시스템         ^현재 상태:         ^TC1217             ,출력 미검증,
+2593:03486,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Power generator has^been destroyed.   ^^Barrier wall is no ^longer operational.,LMC 보안 시스템         ^발전기 파괴             ^ 확인.              ^^차단벽                ^작동 중지.             ,출력 미검증,
+2593:03612,COMPUTER_DATALINK,"Tutley,            ^your telepad is now^working. It can be ^manually shut off, ^or turned on if you^wish to teleport.  ^The code is:  ***  ^","터틀리,             ^텔레포트 패드 수리가     ^끝났어. 필요할        ^때 직접             ^전원을 켜거나         ^끌 수 있어.          ^암호는:          ***  ^",출력 미검증,
+2593:03766,COMPUTER_DATALINK,^Enjoy! Jym        ,^잘 써! 짐         ,출력 미검증,
+2593:03813,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Medichamber now    ^open.             ^^<ACCESS GRANTED>   ,LMC 보안 시스템         ^의료실              ^개방 완료.        ^^<출입 허가>           ,출력 미검증,
+2593:03927,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Unable to access   ^PG295.            ^^Red Alert in now   ^progress.          ,LMC 보안 시스템         ^접속 불가             ^PG295.            ^^적색경보            ^발령 중.              ,출력 미검증,
+2593:04037,COMPUTER_DATALINK,Generic text here  ,임시 기록.             ,출력 미검증,
+2593:04067,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG295    ^Please wait *.*.*. ^Door is now open.  ,LMC 보안 시스템         ^PG295 접속 중         ^대기 중 *.*.*.        ^출입문 개방          ,출력 미검증,
+2593:04173,COMPUTER_DATALINK,"Mr. Gump,          ^You can now access ^the security panel ^on level 6. The    ^code is 153.       ^P. Zimber          ","검프 씨,            ^이제 6층 보안           ^패널에 접속할           ^수 있어. 암호는         ^153이야.            ^P. 짐버            ",출력 미검증,
+2593:04303,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Solartron ID #MAR26^<ONLINE>           ,LMC 보안 시스템         ^Solartron ID #MAR26^<접속 완료>          ,출력 미검증,
+2593:04381,COMPUTER_DATALINK,Security door 14J  ^has been activated.,보안 출입문 14J        ^작동 중               ,출력 미검증,
+2593:04439,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Attempted interface^with remote droid *^Unit has been:    *^<DESTROYED>        ,보안 작전부             ^__________________^^원격 드로이드            ^접속 시도.            *^장치:               *^<파괴>               ,출력 미검증,
+2593:04577,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid *^BKA1710C. Unit is:*^<ONLINE>           ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^BKA1710C 장치:      *^<접속 완료>          ,출력 미검증,
+2593:04723,COMPUTER_DATALINK,"FROM: Marcus Shaltz^Karen,             ^I realize you're   ^getting married    ^soon, but that's no^excuse for shoddy  ^security procedures.^^I would like the ^elevator passcode  ^changed to:       ^^","발신: 마커스           ^샬츠               ^카렌, 곧             ^결혼하는 건           ^알지만 보안           ^절차를 대충           ^처리해도 되는 건 아니야. ^^승강기 암호를          ^다음 번호로            ^바꿔:             ^^",출력 미검증,
+2593:04937,COMPUTER_DATALINK,*^Just remember to ^,*^절차를 반드시        ^,출력 미검증,
+2593:04962,COMPUTER_DATALINK,follow protocol or ^,준수하도록. 그러지       ^,출력 미검증,
+2593:04987,COMPUTER_DATALINK,you'll wind up     ^,않으면 결국          ^,출력 미검증,
+2593:05012,COMPUTER_DATALINK,digging Di-Cor for ^,다이코 광석이나 캐며   ^,출력 미검증,
+2593:05037,COMPUTER_DATALINK,a living...        ,살게 될 거야...     ,출력 미검증,
+2593:05068,COMPUTER_DATALINK,LMC: SECURED AREA  ,LMC: 보안 구역         ,출력 미검증,
+2593:05106,COMPUTER_DATALINK,"Denise,            ^I put a few things ^in the floor safe  ^for good measure.  ^Reset the code to  ^247 and let's get  ^out of here ASAFP! ","데니스, 만일을        ^대비해 바닥          ^금고에 물건 몇        ^개를 넣어 뒀어.       ^암호를 247로           ^바꾸고 최대한 빨리    ^여기서 나가자!         ",출력 미검증,
+2593:05264,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Attempting to      ^interface with     ^remote droid *.*.*.^Unit has been      ^<DESTROYED>        ,보안 작전부             ^__________________^^원격 드로이드            ^접속을                ^시도 중.        *.*.*.^장치:                ^<파괴>               ,출력 미검증,
+2593:05422,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Lowering power for ^security gun *...* ^Shield is now      ^<DEACTIVATED>.     ,보안 작전부             ^__________________^^보안포 전력           ^감소 중       *...* ^역장                 ^<해제>.              ,출력 미검증,
+2593:05560,COMPUTER_DATALINK,"Heather,           ^don't wait for the ^signal! Get out of ^the base as soon as^you can!          ^^Upper management is^going berserk.     ^Something's        ^definitely wrong.  ^Take the supplies  ^from the floor safe^and leave now!    ^^Kevin              ","헤더, 연락을          ^기다리지 말고           ^최대한 빨리          ^기지에서 나가!          ^                  ^^윗선이 발칵           ^뒤집혔어.            ^분명 심상찮은      ^일이 벌어졌어.         ^바닥 금고에서         ^보급품을 챙겨        ^당장 떠나!         ^^케빈                ",출력 미검증,
+2593:05838,COMPUTER_DATALINK,Safe is empty...   ,금고가 비어 있어...    ,출력 미검증,
+2593:05876,COMPUTER_DATALINK,LMC SECURITY       ^OPERATIONS:       ^^Terminating power  ^to Radix shields.**^Power now has been ^rerouted to field  ^containment.      ^^Radix units K35    ^through K41 still  ^operational.       ,LMC 보안             ^작전부:              ^^Radix 역장           ^전원 차단.           **^전력 공급을          ^격리 역장으로           ^전환.               ^^Radix 장치           ^K35-K41은          ^계속 가동 중.          ,출력 미검증,
+2593:06102,COMPUTER_DATALINK,The new code is:   ^,새 암호:             ^,출력 미검증,
+2593:06136,COMPUTER_DATALINK,.                 ^,.                 ^,출력 미검증,
+2593:06160,COMPUTER_DATALINK,Have a nice day.  ,좋은 하루 보내.     ,출력 미검증,
+2593:06190,COMPUTER_DATALINK,Secured door is now^open.              ,보안 출입문            ^개방 완료          ,출력 미검증,
+2593:06256,COMPUTER_DATALINK,"Mr. Homey,         ^The repairs to the ^upstairs safe have ^been completed. The^code has been      ^reprogrammed to:   ^","호미 씨,            ^위층 금고            ^수리가 끝났어.         ^암호를 다음과            ^같이 다시             ^설정했어:             ^",출력 미검증,
+2593:06390,COMPUTER_DATALINK,.                  ^,.                  ^,출력 미검증,
+2593:06415,COMPUTER_DATALINK,Have a nice day.   ,좋은 하루 보내.      ,출력 미검증,
+2593:06446,COMPUTER_DATALINK,No passcode is     ^available.         ,사용 가능한            ^암호가 없어.           ,출력 미검증,
+2593:06512,COMPUTER_DATALINK,"To conserve energy,^the telepads in    ^this area have been^disabled. To enable^them, use passcode:^",절전을 위해 이         ^구역 텔레포트 패드       ^가동 중지.             ^가동하려면 다음         ^암호를 사용:           ^,출력 미검증,
+2593:06626,COMPUTER_DATALINK,.^                 ^,.^                 ^,출력 미검증,
+2593:06651,COMPUTER_DATALINK,Thank you.         ,고마워.              ,출력 미검증,
+2593:06682,COMPUTER_DATALINK,Null message 102.  ,빈 메시지 102.         ,출력 미검증,
+2593:06720,COMPUTER_DATALINK,The mining door    ^ahead of you has   ^the passcode 22.   ,앞쪽 채굴장            ^출입문 암호:           ^22                 ,출력 미검증,
+2593:06806,COMPUTER_DATALINK,<<WARNING>>      **^An intruder has    ^been sighted. All  ^alarm systems are  ^<ACTIVE>           ,<<경고>>          **^침입자가              ^발견됐어. 모든          ^경보 시스템            ^<가동 중>             ,출력 미검증,
+2593:06916,COMPUTER_DATALINK,"Currently, all     ^systems are normal.^Alarm systems are  ^<OFFLINE>          ",현재 모든            ^시스템 정상.           ^경보 시스템            ^<오프라인>            ,출력 미검증,
+2593:07014,COMPUTER_DATALINK,"Mr. Wantaburger,** ^in memory of you, I^set the combination^to 011, your IQ. **^I also locked a    ^computer security  ^system with the    ^number 022, just   ^because I can.     ","완타버거 씨,     ** ^널 기념해 네          ^IQ와 같은 011을     ^암호로 정했어.        **^보안                 ^컴퓨터도               ^022로               ^잠가 뒀지.           ^그냥 그러고 싶었어.    ",출력 미검증,
+2593:07212,COMPUTER_DATALINK,Access accepted.   ^Now opening the    ^doors.             ,출입 허가             ^출입문               ^개방 중.            ,출력 미검증,
+2593:07290,COMPUTER_DATALINK,Access denied      ^--------------    ^^Terminal lockout   ^is effective.     ^^Further attempts to^access the terminal^without proper     ^authorization will ^result in immediate^termination.       ,접근 거부.           ^ --------------   ^^단말기                ^잠금 상태.        ^^정당한 권한           ^없이 다시             ^접속하면              ^즉시                ^해고 조치.            ^                   ,출력 미검증,
+2593:07508,COMPUTER_DATALINK,Access accepted    ^---------------   ^^Code Red: Engaged  ,접근 허가            ^---------------   ^^적색경보 <가동 중>     ,출력 미검증,
+2593:07586,COMPUTER_DATALINK,Access Accepted    ^---------------   ^^Code Red: Disabled ^Generator shields  ^are now INACTIVE   ,접근 허가            ^---------------   ^^적색경보 <해제>       ^발전기 역장             ^<가동 중지>            ,출력 미검증,
+2593:07696,COMPUTER_DATALINK,Bad command or file name...^Message is out of range.,명령 또는 파일명 오류...        ^메시지 범위 초과.           ,출력 미검증,
+2593:07766,COMPUTER_DATALINK,Bad command or file name...^File is out of range.,명령 또는 파일명 오류...        ^파일 범위 초과.         ,출력 미검증,
+2595:00239,COMPUTER_DATALINK,LMC SECURITY:     ^^Accessing telepad  ^13. Powering up the^grid. *.*.*.*      ^<TELEPAD ACTIVE>   ,LMC 보안 시스템:       ^^텔레포트 패드 13 접속 중  ^전력망 가동 중         ^      *.*.*.*      ^<텔레포트 패드 가동 중>   ,출력 미검증,
+2595:00368,COMPUTER_DATALINK,"Delos,             ^I would like that  ^security code      ^changed to:       ^^","델로스,              ^보안 암호를             ^다음 번호로            ^바꿔 주게:         ^^",출력 미검증,
+2595:00462,COMPUTER_DATALINK,*^Thanks! You're a ^,*^고마워! 넌 정말      ^,출력 미검증,
+2595:00487,COMPUTER_DATALINK,real pal *...*     ^,친구야    *...*     ^,출력 미검증,
+2595:00512,COMPUTER_DATALINK,"And one more thing,^","그리고 한 가지 더,      ^",출력 미검증,
+2595:00537,COMPUTER_DATALINK,if you ever spill  ^,나한테 또           ^,출력 미검증,
+2595:00562,COMPUTER_DATALINK,hot coffee on me   ^,뜨거운 커피를        ^,출력 미검증,
+2595:00587,COMPUTER_DATALINK,"again, you'll wind ^",쏟는 날에는 광산으로    ^,출력 미검증,
+2595:00612,COMPUTER_DATALINK,up in the mines.  ^^,쫓겨날 줄 알아!    ^^,출력 미검증,
+2595:00637,COMPUTER_DATALINK,Steven             ,스티븐              ,출력 미검증,
+2595:00668,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:00734,COMPUTER_DATALINK,ALERT:             ^----------------- ^^Deactivating laser ^barrier *.*.*.*    ^LASER TERMINATED  ^^Yellow alert issued,경보:               ^----------------- ^^레이저 차단 장치          ^해제      *.*.*.*    ^레이저 가동 중지         ^^황색경보 발령         ,출력 미검증,
+2595:00864,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:00922,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron BKA735Z     ^Unit is now *.*.*. ^<ONLINE>.          ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^베트론 BKA735Z       ^장치:         *.*.*. ^<가동 중>.            ,출력 미검증,
+2595:01080,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Force bridge now   ^extended *.*.*.*  ^^WARNING! *         ^Security delay is  ^in effect!         ,LMC 보안 시스템         ^역장 교량            ^전개      *.*.*.*  ^^경고!     *         ^보안 지연 장치           ^작동 중!              ,출력 미검증,
+2595:01218,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Electric grid *...*^Powering down *...*^Grid is now *.*.*.*^<OFFLINE>.          ,보안 작전부             ^__________________^^전력망         *...*^전원 차단         *...*^전력망       *.*.*.*^<가동 중지>.            ,출력 미검증,
+2595:01365,COMPUTER_DATALINK,"Dmitri,            ^have you seen the  ^new security regs? ^We need to change  ^the damn passcode  ^every hour now!    ^Director Leach is  ^going nuts with    ^with that Silencer^running loose *...*^So anyway, the^latest code is:^","드미트리,            ^새 보안 규정          ^봤어?               ^이제 암호를             ^매시간               ^바꾸래!            ^리치 감독관이        ^사일런서가            ^돌아다녀서            ^난리야.       *...*^새            ^암호는:           ^",출력 미검증,
+2595:01609,COMPUTER_DATALINK,^Alexis,^알렉시스,출력 미검증,
+2595:01628,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:01686,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Elevator F23 *...* ^Security override. ^Destination: Prison^cellblock J12 *...*^Door is now <OPEN>.,보안 작전부             ^__________________^^승강기 F23      *...* ^강제 제어.             ^목적지: 교도소        ^J12 감방      *...*^문 <열림>.          ,출력 미검증,
+2595:01844,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Roaming Susan      ^STA428Y  *.*.*.*   ^Unit is <ONLINE>   ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^로밍 수잔            ^STA428Y  *.*.*.*   ^장치 <접속 완료>       ,출력 미검증,
+2595:02002,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Laser barrier *...*^Powering down *...*^Lasers are now ... ^<DEACTIVATED>      ,보안 작전부             ^__________________^^차단 장치 *...*        ^전원 차단 중 *...*      ^레이저 장치             ^<가동 중지>            ,출력 미검증,
+2595:02132,COMPUTER_DATALINK,Bad command or file^name *.*.*.*      ^^File is out of     ^range.             ,잘못된 명령 또는     ^파일명 *.*.*.*      ^^파일 범위            ^초과.               ,출력 미검증,
+2595:02227,COMPUTER_DATALINK,LMC SECURITY SYSTEM^LEVEL 3J:         ^^Bypassing computer ^controls *.*.*.    ^Checking diagnostic^system  *.*.*.     ^Diagnostic COMPLETE^Rerouting internal ^parameters *.*.*.* ^Monitor KX-234 is  ^now available.     ,LMC 보안 시스템         ^3J층:              ^^컴퓨터 제어             ^우회     *.*.*.    ^진단 시스템            ^점검    *.*.*.     ^진단 완료           ^내부 설정             ^재지정       *.*.*.* ^KX-234 감시 장치      ^사용 가능.            ,출력 미검증,
+2595:02473,COMPUTER_DATALINK,LMC DETENTION LEVEL^J3:               ^^,LMC 수용 시설          ^J3층:              ^^,출력 미검증,
+2595:02527,COMPUTER_DATALINK,^: Security code to^,^: 교도소 출입문      ^,출력 미검증,
+2595:02552,COMPUTER_DATALINK,access prison door ^,보안 암호              ^,출력 미검증,
+2595:02577,COMPUTER_DATALINK,KX-3.              ,KX-3.              ,출력 미검증,
+2595:02608,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:02666,COMPUTER_DATALINK,LMC SECURITY SYSTEM^LEVEL 3J:         ^^ACCESS <DENIED>    ^Monitor KX-234 is  ^unavailable.       ,LMC 보안 시스템         ^3J층:              ^^접속 <거부>           ^KX-234 단말기         ^사용 불가.           ,출력 미검증,
+2595:02792,COMPUTER_DATALINK,"Henry,             ^we've changed the  ^wall safe passcode ^to: ","헨리, 벽 금고        ^암호를 다음과            ^같이 바꿨어:         ^    ",출력 미검증,
+2595:02870,COMPUTER_DATALINK,^These new security ^,^새 보안 조치도         ^,출력 미검증,
+2595:02896,COMPUTER_DATALINK,measures are now   ^,이젠 정말             ^,출력 미검증,
+2595:02921,COMPUTER_DATALINK,getting very boring^,지긋지긋해.           ^,출력 미검증,
+2595:02946,COMPUTER_DATALINK,^As if a rebel is  ^,^반군이 여기에         ^,출력 미검증,
+2595:02971,COMPUTER_DATALINK,going to show up!  ,나타날 리도 없잖아!   ,출력 미검증,
+2595:03002,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:03060,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron UEB429C     ^Unit is now *.*.*.*^<ONLINE>           ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^베트론 UEB429C       ^장치:         *.*.*.*^<접속 완료>          ,출력 미검증,
+2595:03226,COMPUTER_DATALINK,"Per Mark's         ^instructions,      ^I've changed the   ^wall safe code to: ^",마크의 지시로           ^벽 금고              ^암호를 바꿨어.         ^새 암호는:            ^,출력 미검증,
+2595:03320,COMPUTER_DATALINK,^I went ahead and  ^,^혹시 몰라           ^,출력 미검증,
+2595:03345,COMPUTER_DATALINK,put a full Fusion  ^,완전히 충전된         ^,출력 미검증,
+2595:03370,COMPUTER_DATALINK,Battery in the safe^,핵융합 배터리도 금고에    ^,출력 미검증,
+2595:03395,COMPUTER_DATALINK,just in case *...* ,넣어 뒀어      *...* ,출력 미검증,
+2595:03426,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:03484,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Vetron JEB173D     ^Unit is <ONLINE>   ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^베트론 JEB173D       ^장치 <접속 완료>       ,출력 미검증,
+2595:03622,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now attempting to  ^interface with     ^remote droid.  *   ^Vetron JEB173D     ^Unit is <DESTROYED>,보안 작전부             ^__________________^^원격 드로이드            ^접속을                ^시도 중.          *   ^베트론 JEB173D       ^장치 <파괴>            ,출력 미검증,
+2595:03781,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now interfacing    ^with remote droid.*^Avatron XTC6723D   ^Unit is <ONLINE>   ,보안 작전부             ^__________________^^원격 드로이드            ^접속 중.             *^Avatron XTC6723D   ^장치 <접속 완료>       ,출력 미검증,
+2595:03928,COMPUTER_DATALINK,"To: All Employees  ^From: LMC Security^^The LMC Research   ^Facility is under a^maximum security   ^threat from rebel  ^forces. Take note, ^the newest security^code is:           ^",수신: 전 직원          ^발신: LMC 보안부       ^^반군의 공격           ^위협으로 LMC         ^연구 시설은            ^최고 경계           ^태세를 유지하고         ^있어. 새            ^보안 암호는:            ^,출력 미검증,
+2595:04122,COMPUTER_DATALINK,.^This message will^,.^이 메시지는           ^,출력 미검증,
+2595:04147,COMPUTER_DATALINK,be deleted in 24   ^,24시간 뒤에          ^,출력 미검증,
+2595:04172,COMPUTER_DATALINK,hours.             ^,삭제돼.             ^,출력 미검증,
+2595:04197,COMPUTER_DATALINK,End of Message.    ,메시지 끝.             ,출력 미검증,
+2595:04228,COMPUTER_DATALINK,LMC Research       ^Facility           ,LMC 연구             ^시설                 ,출력 미검증,
+2595:04287,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Reflector is now   ^operational *...*  ^Unit is <ONLINE>   ,보안 작전부             ^__________________^^반사 장치            ^가동 완료     *...*  ^장치 <가동 중>          ,출력 미검증,
+2595:04406,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now attempt to     ^interface with     ^remote droid.  *   ^Avatron XTC6723D   ^Unit is <DESTROYED>,보안 작전부             ^__________________^^원격 드로이드            ^접속을                ^시도 중.          *   ^Avatron XTC6723D   ^장치 <파괴>            ,출력 미검증,
+2595:04573,COMPUTER_DATALINK,"Erich,             ^I've changed the   ^blast door security^code to :          ^","에리히,              ^방폭문 보안           ^암호를 다음과            ^같이 바꿨어:         ^",출력 미검증,
+2595:04667,COMPUTER_DATALINK,^The captain really^,^대장은 정말로          ^,출력 미검증,
+2595:04692,COMPUTER_DATALINK,does not want      ^,아무도                ^,출력 미검증,
+2595:04717,COMPUTER_DATALINK,anybody accessing  ^,공학 구역에           ^,출력 미검증,
+2595:04742,COMPUTER_DATALINK,the engineering    ^,접근하는 걸           ^,출력 미검증,
+2595:04767,COMPUTER_DATALINK,level.             ,원하지 않아.           ,출력 미검증,
+2595:04798,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:04857,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now attempting     ^interface with     ^remote droid.  *   ^Unit is <DESTROYED>,보안 작전부             ^__________________^^원격 드로이드            ^접속을                ^시도 중.          *   ^장치 <파괴>            ,출력 미검증,
+2595:05004,COMPUTER_DATALINK,The Captain has    ^requested that all ^valuables be kept  ^in the floor safe  ^just in case *...* ^The passcode is:   ^,대장이                ^귀중품을 모두         ^바닥 금고에          ^보관하라고             ^지시했어.       *...* ^암호는:               ^,출력 미검증,
+2595:05145,COMPUTER_DATALINK,LMC DETENTION:     ^SECURED AREA       ,LMC 수용 시설:         ^보안 구역              ,출력 미검증,
+2595:05204,COMPUTER_DATALINK,LMC SECURITY SYSTEM^__________________^^Telepad powering   ^down *.*.*.*       ^Telepad now storing^coordinates *.*.*.*^Telepad is now     ^<OFFLINE>          ,LMC 보안 시스템         ^__________________^^텔레포트 패드 전원       ^차단   *.*.*.*       ^이동 좌표             ^저장          *.*.*.*^텔레포트 패드          ^<가동 중지>            ,출력 미검증,
+2595:05383,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing *.*.*.*  ^Please wait *.*.*. ^Electric bridge now^extended.          ,LMC 보안 시스템         ^접속 중 *.*.*.*       ^대기 중 *.*.*.        ^전기 교량            ^전개 완료.          ,출력 미검증,
+2595:05502,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing *.*.*.*  ^Please wait *.*.*. ^Electric bridge now^<DEACTIVATED>      ,LMC 보안 시스템         ^연결 중 *.*.*.*       ^대기 중 *.*.*.        ^전기 교량            ^<가동 중지>            ,출력 미검증,
+2595:05621,COMPUTER_DATALINK,LMC SECURITY SYSTEM^ALERT!            ^^Unauthorized use of^this terminal *...*^Initiating security^procedure Omega.   ,LMC 보안 시스템         ^경보!              ^^단말기 무단             ^사용 감지       *...*^보안 절차             ^오메가 개시.          ,출력 미검증,
+2595:05760,COMPUTER_DATALINK,SECURITY OPERATIONS^__________________^^Now attempt to     ^interface with     ^remote droid.  *   ^Solartron UID3780H ^Unit is <ONLINE>   ,보안 작전부             ^__________________^^원격 드로이드            ^접속을                ^시도 중.          *   ^Solartron UID3780H ^장치 <접속 완료>       ,출력 미검증,
+2595:05919,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG428.   ^Laser barrier now  ^<DEACTIVATED>      ,LMC 보안 시스템         ^PG428 접속 중         ^레이저 차단 장치          ^<가동 중지>            ,출력 미검증,
+2595:06018,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG428.   ^Laser barrier not  ^<ACTIVE>           ,LMC 보안 시스템         ^PG428 접속 중         ^레이저 차단 장치          ^<가동 중지>            ,출력 미검증,
+2595:06117,COMPUTER_DATALINK,"Jergen,            ^I've told you time ^and again that it  ^isn't safe to work ^around those damn  ^radices while they ^are on. You need to^make sure you turn ^them off. The new  ^code for that is   ^","예르겐, 가동         ^중인 Radix           ^곁에서 일하는           ^건 위험하다고         ^몇 번이나           ^말했잖아.            ^반드시 전원을           ^꺼야 해.            ^끌 때 쓸           ^새 암호는:            ^",출력 미검증,
+2595:06331,COMPUTER_DATALINK,. Just make sure   ^,. 아무튼             ^,출력 미검증,
+2595:06356,COMPUTER_DATALINK,you are careful.   ^,조심하도록 해.         ^,출력 미검증,
+2595:06381,COMPUTER_DATALINK,Jessica            ,제시카                ,출력 미검증,
+2595:06429,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG538.   ^Please wait *.*.*.*^Unable to comply at^this time. Red     ^Alert in progress. ,LMC 보안 시스템^PG538 접속 중.^대기 중 *.*.*.*^거부  ^적색 ^ 경보 발령 중.                                                             ,출력 미검증,
+2595:06559,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG538.   ^Please wait *.*.*.*^Access granted.    ,LMC 보안 시스템^PG538 접속 중.^대기 중 *.*.*.*^출입 허가.                                    ,출력 미검증,
+2595:06658,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG1001.  ^Please wait *.*.*.*^Access granted.    ,LMC 보안 시스템^PG1001 접속 중.^대기 중 *.*.*.*^출입 허가.                                   ,출력 미검증,
+2595:06757,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG *...* ^,LMC 보안 시스템         ^PG 접속 중      *...* ^,출력 미검증,
+2595:06811,COMPUTER_DATALINK,^^Please wait .*.*.^,^^대기 중        .*.*.^,출력 미검증,
+2595:06836,COMPUTER_DATALINK,Sentry shields are ^,센트리 역장           ^,출력 미검증,
+2595:06861,COMPUTER_DATALINK,<DEACTIVATED>      ,<가동 중지>            ,출력 미검증,
+2595:06901,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG549 ...^Please wait *.*.*. ^Wallgun shields are^<DEACTIVATED>      ,LMC 보안 시스템         ^PG549 접속 중         ^잠시 대기      *.*.*. ^월건 역장            ^<가동 중지>            ,출력 미검증,
+2595:07028,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG411.   ^MV-4 is now        ^<ACTIVE>           ,LMC 보안 시스템         ^PG411 접속 중         ^MV-4               ^<가동 중>             ,출력 미검증,
+2595:07118,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Accessing PG1120.  ^Laser barrier now  ^<DEACTIVATED>      ,LMC 보안 시스템         ^PG1120 접속 중        ^레이저 차단 장치          ^<가동 중지>            ,출력 미검증,
+2595:07225,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Recent polls have  ^shown a significant^need for updating  ^passcodes on a more^regular basis. The ^passcode for this  ^week is now        ^,LMC 보안 시스템         ^최근 조사 결과       ^암호를 더 자주         ^변경할 필요가        ^있다는 의견이          ^많았어.             ^이번 주             ^암호는:               ^,출력 미검증,
+2595:07399,COMPUTER_DATALINK,.                  ,.                  ,출력 미검증,
+2595:07430,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Radix Lab 316A.    ^Accessing PG4116.  ^SF1517 DEACTIVATED ,LMC 보안 시스템         ^Radix 연구 시설 316A.  ^PG4116 접속 중        ^SF1517 가동 중지       ,출력 미검증,
+2595:07529,COMPUTER_DATALINK,LMC SECURITY SYSTEM^Recent polls have  ^shown a significant^need for updating  ^passcodes on a more^regular basis. The ^passcode for this  ^week is now        ^,LMC 보안 시스템         ^최근 조사 결과       ^암호를 더 자주         ^변경할 필요가        ^있다는 의견이          ^많았어.             ^이번 주             ^암호는:               ^,출력 미검증,
+2595:07703,ADDITIONAL_STRUCTURAL_IDENTIFIER_OR_PUNCTUATION,.,.,내부 식별자,
+2595:07726,COMPUTER_DATALINK,"This is a bug. ^Please write this up. ^Love, Mom...",버그야.         ^오류 보고서를 작성해 줘.     ^엄마가...     ,출력 미검증,
+01A.IFF:0,FMV,I sure hope you're the Silencer that took out,네가 정말 그 사일런서였으면 좋겠군.,출력 미검증,36
+01A.IFF:1,FMV,"the Vigilance Platform for the Resistance,",저항군을 위해 비질런스 플랫폼을 파괴한 놈 말이야.,출력 미검증,61
+01A.IFF:2,FMV,otherwise one of us is gonna have a really bad day.,아니라면 우리 둘 중 하나는 큰일 날 테니까.,출력 미검증,99
+01A.IFF:3,FMV,,,빈 타이밍,152
+01A.IFF:4,FMV,"Attention! All personnel, Code 4!",전 직원 주목. 코드 4 발령!,출력 미검증,157
+01A.IFF:5,FMV,Intruder on level 1. ,1층에서 침입자가 발견됐습니다.,출력 미검증,217
+01A.IFF:6,FMV,Repeat: Intruder on level 1!,다시 안내합니다. 1층에 침입자 발생!,출력 미검증,248
+01A.IFF:7,FMV,Name's Denning.,데닝이다.,출력 미검증,274
+01A.IFF:8,FMV,"You've been picked up by an LMC freighter, my friend.",널 구조한 건 LMC 화물선이야.,출력 미검증,296
+01A.IFF:9,FMV,We're headed back to the Moon where,"지금 달로 돌아가는 중인데,",출력 미검증,356
+01A.IFF:10,FMV,the Consortium maintains a mining base.,거기엔 컨소시엄의 채굴 기지가 있어.,출력 미검증,373
+01A.IFF:11,FMV,"But don't worry, I have some associates who'll help you.",걱정 마. 널 도와줄 사람들을 알고 있거든.,출력 미검증,413
+01A.IFF:12,FMV,Get to level 3. I'll contact you there.,3층으로 가. 거기서 다시 연락할게.,출력 미검증,465
+01A.IFF:13,FMV,Attention! All personnel. Code 4! Intruder on level 1.,전 직원 주목. 코드 4! 1층에 침입자 발생!,출력 미검증,506
+01A.IFF:14,FMV,,,빈 타이밍,560
+01A.IFF:15,FMV,"What are you waiting for? Go, go, go!","뭘 꾸물거려? 어서 가, 빨리!",출력 미검증,595
+01A.IFF:16,FMV,,,빈 타이밍,635
+01B.IFF:0,FMV,"You there, Silencer? ","사일런서, 듣고 있나?",출력 미검증,93
+01B.IFF:1,FMV,I found a way off of the freighter. ,화물선에서 탈출할 방법을 찾아냈어.,출력 미검증,129
+01B.IFF:2,FMV,Take out the Plasma Turbine ,이 고물선의 추진 장치인,출력 미검증,165
+01B.IFF:3,FMV,that's propelling this piece of garbage. ,플라스마 터빈을 파괴해.,출력 미검증,188
+01B.IFF:4,FMV,That'll start a reaction that'll blow the ship to pieces.,그러면 연쇄 반응이 일어나 배가 산산조각 날 거야.,출력 미검증,233
+01B.IFF:5,FMV,,,빈 타이밍,290
+01B.IFF:6,FMV,"But hurry, we're getting closer to the moon",서둘러! 달에 점점 가까워지고 있어.,출력 미검증,336
+01B.IFF:7,FMV,and we have to teleport off of this heap of trouble. ,순간이동으로 이 고물선을 빠져나가야 하거든.,출력 미검증,372
+01B.IFF:8,FMV,Denning out!,"데닝, 통신 종료.",출력 미검증,417
+01B.IFF:9,FMV,,,빈 타이밍,450
+01C.IFF:0,FMV,"Hey, Silencer!","이봐, 사일런서!",출력 미검증,76
+01C.IFF:1,FMV,There is a group of Mechs coming your way.,네 쪽으로 메크들이 몰려오고 있어.,출력 미검증,93
+01C.IFF:2,FMV,Check the footlocker to your west. ,서쪽 보급 상자를 열어 봐.,출력 미검증,133
+01C.IFF:3,FMV,I stashed a grenade launcher there for  ,혹시 몰라서 유탄 발사기를,출력 미검증,170
+01C.IFF:4,FMV,special occasions.,그 안에 숨겨 뒀거든.,출력 미검증,209
+01C.IFF:5,FMV,Take these bastards out. ,그 자식들을 모조리 없애 버려.,출력 미검증,239
+01C.IFF:6,FMV,I'll contact you later.,나중에 다시 연락하지.,출력 미검증,266
+01C.IFF:7,FMV,,,빈 타이밍,300
+01D.IFF:0,FMV,I hid a blue keycard in a panel ,파란색 키카드를,출력 미검증,78
+01D.IFF:1,FMV,on the north wall of the next room.,다음 방 북쪽 벽 패널에 숨겨 뒀어.,출력 미검증,107
+01D.IFF:2,FMV,It allows access to the upper deck. ,그걸 쓰면 상부 갑판에 들어갈 수 있지.,출력 미검증,137
+01D.IFF:3,FMV,That's the only way to the Plasma Turbine. ,터빈에 가려면 그 길밖에 없어.,출력 미검증,173
+01D.IFF:4,FMV,"Watch out though, you gonna encounter ",하지만 조심해. 그 층에선,출력 미검증,232
+01D.IFF:5,FMV,a lot of resistance on that level. ,적들이 거세게 몰려올 거야.,출력 미검증,252
+01D.IFF:6,FMV,"Good luck, Silencer!","행운을 빌어, 사일런서!",출력 미검증,290
+01D.IFF:7,FMV,,,빈 타이밍,330
+01D.IFF:8,FMV,Denning out!,"데닝, 통신 종료.",출력 미검증,373
+01D.IFF:9,FMV,,,빈 타이밍,410
+01E.IFF:0,FMV,"Whoa! Hold on, killer!","이봐, 잠깐만! 서두르지 마!",출력 미검증,67
+01E.IFF:1,FMV,"If you've got an Infrared Imager, use it now.",적외선 탐지기가 있으면 지금 사용해!,출력 미검증,96
+01E.IFF:2,FMV,There're sensors ahead that'll trigger,앞에 감지기가 있어. 잘못 건드리면,출력 미검증,134
+01E.IFF:3,FMV,"50,000 volt welcome mats if you don't watch out. ",5만 볼트짜리 전기 함정이 작동할 거야.,출력 미검증,159
+01E.IFF:4,FMV,Denning out.,"데닝, 통신 종료.",출력 미검증,211
+01E.IFF:5,FMV,,,빈 타이밍,240
+01F.IFF:0,FMV,"Hey, you should've listened to me in the first place! ",그러게 처음부터 내 말을 들었어야지!,출력 미검증,77
+01F.IFF:1,FMV,"Well, now the only way to get out of this mess ",이젠 여기서 빠져나가려면,출력 미검증,141
+01F.IFF:2,FMV,is to take out the three generators in the corner.,구석에 있는 발전기 세 대를 전부 부숴야 해.,출력 미검증,169
+01F.IFF:3,FMV,They're the power supply for the floortiles. ,그놈들이 전기 바닥에 전력을 공급하거든.,출력 미검증,212
+01F.IFF:4,FMV,,,빈 타이밍,275
+01F.IFF:5,FMV,Next time why don't you try answering,다음에 데이터 링크가 울리면,출력 미검증,330
+01F.IFF:6,FMV,your Datalink when it beeps?,"제발 좀 받아, 알겠어?",출력 미검증,356
+01F.IFF:7,FMV,Denning out!,"데닝, 통신 종료.",출력 미검증,393
+01F.IFF:8,FMV,,,빈 타이밍,430
+01G.IFF:0,FMV,"Trouble with those blast doors, hah?",방폭문에 가로막혔나 보군?,출력 미검증,75
+01G.IFF:1,FMV,,,빈 타이밍,120
+01G.IFF:2,FMV,They've sealed off all vital areas due to the alarm.,경보 때문에 주요 구역이 전부 봉쇄됐어.,출력 미검증,147
+01G.IFF:3,FMV,"Hold on, I'm gonna work on the code.",기다려 봐. 출입 암호를 알아낼게.,출력 미검증,200
+01G.IFF:4,FMV,,,빈 타이밍,235
+01G.IFF:5,FMV,I think I got it. Okay. 121!,찾았다! 암호는 121!,출력 미검증,272
+01G.IFF:6,FMV,No! Scratch that! 122.,"아냐, 취소! 122야.",출력 미검증,324
+01G.IFF:7,FMV,Now get to the Plasma Turbine and make it go boom!,이제 터빈으로 가서 시원하게 날려 버려!,출력 미검증,393
+01G.IFF:8,FMV,You'd better make it quick! ,어서 움직여!,출력 미검증,455
+01G.IFF:9,FMV,We're closing in on the moon. ,달에 점점 가까워지고 있어.,출력 미검증,478
+01G.IFF:10,FMV,Denning out. ,"데닝, 통신 종료.",출력 미검증,497
+01G.IFF:11,FMV,,,빈 타이밍,530
+01H.IFF:0,FMV,"Yeehaw! Man, you made it! ","야호! 친구, 결국 해냈군!",출력 미검증,77
+01H.IFF:1,FMV,,,빈 타이밍,125
+01H.IFF:2,FMV,Now you better get outta there fast ,이제 당장 빠져나와!,출력 미검증,187
+01H.IFF:3,FMV,because the freighter's gonna blow. ,화물선이 곧 폭발할 테니까.,출력 미검증,209
+01H.IFF:4,FMV,We're in teleport range of the LMC base. ,LMC 기지까지 순간이동할 수 있는 거리야.,출력 미검증,236
+01H.IFF:5,FMV,There's a telepad a couple of sectors ahead of you. ,몇 구역만 더 가면 텔레포트 패드가 있어.,출력 미검증,275
+01H.IFF:6,FMV,I've set the coordinates to put you down in the mines.,광산으로 내려가도록 좌표를 맞춰 놨어.,출력 미검증,309
+01H.IFF:7,FMV,A friend of mine will contact you when you get there.,도착하면 내 친구가 연락할 거야.,출력 미검증,353
+01H.IFF:8,FMV,He'll guide you through the underground. ,지하에서는 그 친구가 안내해 줄 거고.,출력 미검증,394
+01H.IFF:9,FMV,"Good job, Silencer. ","멋졌어, 사일런서.",출력 미검증,432
+01H.IFF:10,FMV,Hope to see you around.,언젠가 다시 보자고.,출력 미검증,459
+01H.IFF:11,FMV,Denning out.,"데닝, 통신 종료.",출력 미검증,486
+01H.IFF:12,FMV,,,빈 타이밍,515
+01I.IFF:0,FMV,"It seems unlikely, that anyone working alone could have caused this.",혼자서 이런 일을 벌였다니 믿기 어렵군.,출력 미검증,156
+01I.IFF:1,FMV,"But apparently, he was able to breach the freighter's security",하지만 화물선 보안을 뚫고,출력 미검증,206
+01I.IFF:2,FMV,and destroy the Plasma Turbine.,플라스마 터빈을 파괴했다는 건 사실이야.,출력 미검증,243
+01I.IFF:3,FMV,"I don't understand it either, Director, but that's what","저도 이해할 수 없습니다, 감독관. 하지만",출력 미검증,267
+01I.IFF:4,FMV,the freighter's last transmission said.,화물선의 마지막 교신 내용은 그렇습니다.,출력 미검증,311
+01I.IFF:5,FMV,I'll expect a detailed report later. ,나중에 상세한 보고서를 제출하게.,출력 미검증,369
+01I.IFF:6,FMV,,,빈 타이밍,410
+01I.IFF:7,FMV,"Chairman Draygan. This is an unexpected pleasure.
+","드레이건 의장, 뜻밖의 방문이라 반갑습니다.",출력 미검증,488
+01I.IFF:8,FMV,,,빈 타이밍,535
+01I.IFF:9,FMV,"I'm not here for pleasure, Director Leach. ","즐기러 온 게 아니란 말입니다, 리치 감독관.",출력 미검증,561
+01I.IFF:10,FMV,I was ordered here by the President to inspect,대통령의 지시로,출력 미검증,606
+01I.IFF:11,FMV,the Di-Cor mining operations.,다이코 채굴 시설을 시찰하러 왔습니다.,출력 미검증,642
+01I.IFF:12,FMV,,,빈 타이밍,675
+01I.IFF:13,FMV,"But shortly after my arrival, I am forced to witness",그런데 도착하자마자,출력 미검증,693
+01I.IFF:14,FMV,an extremely valuable Di-Cor freighter,값비싼 다이코 화물선이,출력 미검증,751
+01I.IFF:15,FMV,exploding over the surface of the moon. ,달 상공에서 폭발하는 걸 봤습니다.,출력 미검증,798
+01I.IFF:16,FMV,It seems that one of my freighters picked up a lifepod,우리 화물선 한 척이 탈출 포드를 수거했다고 합니다.,출력 미검증,843
+01I.IFF:17,FMV,in the vicinity of the former Vigilance Platform. ,옛 비질런스 플랫폼 근처에서 말입니다.,출력 미검증,883
+01I.IFF:18,FMV,According to the messages from the freighter ,화물선의 교신 내용에 따르면,출력 미검증,930
+01I.IFF:19,FMV,the ship's destruction was caused by a Silencer.,사일런서 한 명이 함선을 파괴했다고 합니다.,출력 미검증,968
+01I.IFF:20,FMV,,,빈 타이밍,1010
+01I.IFF:21,FMV,A Silencer?,사일런서 말입니까?,출력 미검증,1043
+01I.IFF:22,FMV,,,빈 타이밍,1090
+02A.IFF:0,FMV,Denning told me to expect you.,데닝에게 네가 온다는 얘길 들었어.,출력 미검증,138
+02A.IFF:1,FMV,Welcome to Hell!,지옥에 온 걸 환영해!,출력 미검증,174
+02A.IFF:2,FMV,The Consortium is forcing prisoners here ,컨소시엄은 죄수들을 끌고 와,출력 미검증,206
+02A.IFF:3,FMV,to work in the mines to extract Di-Cor.,광산에서 다이코를 캐도록 강요하고 있어.,출력 미검증,238
+02A.IFF:4,FMV,This stuff is so highly radioactive that ,방사능이 워낙 강해서,출력 미검증,287
+02A.IFF:5,FMV,my arm rotted off within two years.,2년 만에 내 팔이 썩어 떨어졌어.,출력 미검증,325
+02A.IFF:6,FMV,"Anyway, the Colonel wants to meet with you.",어쨌든 대령이 널 만나고 싶어 해.,출력 미검증,401
+02A.IFF:7,FMV,He said to take the elevator to level 4. ,승강기를 타고 4층으로 가래.,출력 미검증,458
+02A.IFF:8,FMV,He'll find you from there.,그곳에 가면 대령이 널 찾아갈 거야.,출력 미검증,496
+02A.IFF:9,FMV,Torch out!,"토치, 통신 종료.",출력 미검증,527
+02A.IFF:10,FMV,,,빈 타이밍,550
+02B.IFF:0,FMV,"If you run into any Mechs on your way,",가는 길에 메크를 만나면,출력 미검증,69
+02B.IFF:1,FMV,use the Di-Cor to your advantage.,다이코를 역이용해 봐.,출력 미검증,102
+02B.IFF:2,FMV,It interferes with their neural nets.,다이코는 메크의 신경망을 교란하거든.,출력 미검증,135
+02B.IFF:3,FMV,Blast the green ore containers and that ,초록색 광석 통을 폭파하면,출력 미검증,171
+02B.IFF:4,FMV,should take out any that are nearby.,주변 메크들까지 처리할 수 있을 거야.,출력 미검증,206
+02B.IFF:5,FMV,Just don't get caught in it yourself.,너까지 휘말리지 않게 조심하고.,출력 미검증,251
+02B.IFF:6,FMV,Torch out!,"토치, 통신 종료.",출력 미검증,289
+02B.IFF:7,FMV,,,빈 타이밍,310
+02C.IFF:0,FMV,Captain!,대장!,출력 미검증,74
+02C.IFF:1,FMV,"Captain, do you copy?","대장, 들려?",출력 미검증,108
+02C.IFF:2,FMV,There's a high concentration of Di-Cor,네 위치 북쪽에서 다이코가,출력 미검증,157
+02C.IFF:3,FMV,to the north of your area.,고농도로 검출되고 있어.,출력 미검증,191
+02C.IFF:4,FMV,It's distorting our comm-bands.,그 때문에 통신에 간섭이 생기는 거야.,출력 미검증,222
+02C.IFF:5,FMV,Try using the conveyor belt to your east. ,동쪽의 컨베이어 벨트를 이용해 봐.,출력 미검증,260
+02C.IFF:6,FMV,Should take you safely past the deposits. ,광맥을 안전하게 통과할 수 있을 거야.,출력 미검증,301
+02C.IFF:7,FMV,Torch out!,"토치, 통신 종료.",출력 미검증,350
+02C.IFF:8,FMV,,,빈 타이밍,370
+02D.IFF:0,FMV,"Silencer, you'll find a radiation shield","사일런서, 서쪽 보급 상자 중",출력 미검증,71
+02D.IFF:1,FMV,in one of the footlockers to your west. ,하나에 방사선 보호막이 있어.,출력 미검증,111
+02D.IFF:2,FMV,That should counter some of the effects of the Di-Cor.,다이코의 방사선 피해를 어느 정도 막아 줄 거야.,출력 미검증,148
+02D.IFF:3,FMV,Torch out.,"토치, 통신 종료.",출력 미검증,196
+02D.IFF:4,FMV,,,빈 타이밍,215
+02E.IFF:0,FMV,Captain! Several enemies are heading your way.,대장! 적들이 네 쪽으로 몰려오고 있어!,출력 미검증,70
+02E.IFF:1,FMV,There's a surveillance station nearby ,근처 감시소에 가면,출력 미검증,115
+02E.IFF:2,FMV,where you can activate an Avatron.,아바트론을 원격 조종할 수 있어.,출력 미검증,149
+02E.IFF:3,FMV,Use it to take out local forces. ,그걸로 주변 적들을 해치워.,출력 미검증,187
+02E.IFF:4,FMV,I think I'm being followed. ,누가 날 뒤쫓는 것 같군.,출력 미검증,226
+02E.IFF:5,FMV,Don't know when I can contact you again. ,언제 다시 연락할 수 있을지 모르겠어.,출력 미검증,245
+02E.IFF:6,FMV,Get to the elevator on level 4.,4층 승강기로 가.,출력 미검증,276
+02E.IFF:7,FMV,Good luck.,행운을 빌어.,출력 미검증,319
+02E.IFF:8,FMV,Torch out.,"토치, 통신 종료.",출력 미검증,337
+02E.IFF:9,FMV,,,빈 타이밍,350
+02F.IFF:0,FMV,I've been hearing reports of disturbances in the mines.,광산에서 소요 사태가 벌어졌다는 보고를 받았습니다.,출력 미검증,153
+02F.IFF:1,FMV,"Chairman Draygan, you are to work with Director Leach","드레이건 의장, 리치 감독관과 협력하여",출력 미검증,208
+02F.IFF:2,FMV,and squelch this minor insurrection immediately.,이 소규모 반란을 즉시 진압하십시오.,출력 미검증,263
+02F.IFF:3,FMV,,,빈 타이밍,310
+02F.IFF:4,FMV,"The services of Director Leach will not be necessary, Mr. President.","대통령 각하, 리치 감독관의 도움은 필요 없습니다.",출력 미검증,335
+02F.IFF:5,FMV,You will work with her and combine forces.,감독관과 힘을 합쳐 처리하십시오.,출력 미검증,402
+02F.IFF:6,FMV,"With all due respect, Mr. President, I am perfectly capable","외람되지만 각하, 제 기지의 보안은",출력 미검증,466
+02F.IFF:7,FMV,of handling the security of my base. ,저 혼자서도 충분히 책임질 수 있습니다.,출력 미검증,515
+02F.IFF:8,FMV,"I can assure you, I have the situation completely under control. ",사태는 완전히 제 통제 아래 있습니다.,출력 미검증,553
+02F.IFF:9,FMV,It won't take long to eliminate this problem.,이 문제도 곧 해결하겠습니다.,출력 미검증,618
+02F.IFF:10,FMV,"We cannot tolerate a drop in Di-Correallium production, Director. ","감독관, 다이코 생산 감소는 허용할 수 없습니다.",출력 미검증,659
+02F.IFF:11,FMV,The entire world energy supply depends on it.,전 세계의 에너지 공급이 여기에 달려 있습니다.,출력 미검증,726
+02F.IFF:12,FMV,Have I not always satisfied the Consortium's needs?,제가 언제 컨소시엄의 기대를 저버린 적이 있습니까?,출력 미검증,780
+02F.IFF:13,FMV,"You have at that, Director. ","그 점은 인정합니다, 감독관.",출력 미검증,832
+02F.IFF:14,FMV,"Very well, I trust your efforts will eliminate this problem.",좋습니다. 이번에도 해결하리라 믿겠습니다.,출력 미검증,867
+02F.IFF:15,FMV,Good day.,그럼 이만 마치겠습니다.,출력 미검증,925
+02F.IFF:16,FMV,,,빈 타이밍,950
+02F.IFF:17,FMV,"Handle it, Director Leach, or I will.","리치 감독관, 처리하십시오. 아니면 제가 하겠습니다.",출력 미검증,1004
+02F.IFF:18,FMV,,,빈 타이밍,1085
+03A.IFF:0,FMV,"Hello, Captain.","어서 와, 대장.",출력 미검증,171
+03A.IFF:1,FMV,,,빈 타이밍,200
+03A.IFF:2,FMV,"I'm Lieutenant Colonel, Matt Shepherd, ",난 매트 셰퍼드 중령이다.,출력 미검증,214
+03A.IFF:3,FMV,formerly of the LMC security forces.,전에는 LMC 보안부대에 몸담았지.,출력 미검증,241
+03A.IFF:4,FMV,It's a good thing you're here.,네가 와 줘서 정말 다행이야.,출력 미검증,279
+03A.IFF:5,FMV,"I've lost a lot of men, because of beefed up security.",보안 경계가 강화돼 부하를 많이 잃었어.,출력 미검증,305
+03A.IFF:6,FMV,My operatives can't make an unwatched move.,이젠 대원들 모두 일거수일투족을 감시당하지.,출력 미검증,349
+03A.IFF:7,FMV,We need access to the Lunar Tubeway system. ,달의 튜브웨이 교통망을 이용해야 해.,출력 미검증,391
+03A.IFF:8,FMV,This is a Trojan Horse program that'll let us,이 트로이 목마 프로그램을 쓰면,출력 미검증,452
+03A.IFF:9,FMV,tap into the Tubeway control system.,튜브웨이 관제 시스템에 침투할 수 있어.,출력 미검증,482
+03A.IFF:10,FMV,Exit the elevator now and I'll contact you,승강기에서 나와. 그럼,출력 미검증,523
+03A.IFF:11,FMV,later with details.,다시 연락해서 자세히 알려 줄게.,출력 미검증,556
+03A.IFF:12,FMV,,,빈 타이밍,580
+03B.IFF:0,FMV,Captain!,대장!,출력 미검증,112
+03B.IFF:1,FMV,I located the Tubeway Guidance Terminal on level 3.,3층의 튜브웨이 유도 단말기를 찾아냈어.,출력 미검증,130
+03B.IFF:2,FMV,I'll be hacking in the LMC security net.,"나는 LMC 보안망을 뚫고 있을 테니,",출력 미검증,181
+03B.IFF:3,FMV,"If there's a need-to-know, I'll holler.",중요한 정보를 찾으면 바로 연락할게.,출력 미검증,224
+03B.IFF:4,FMV,"Good luck, Captain.","행운을 빌어, 대장.",출력 미검증,288
+03B.IFF:5,FMV,,,빈 타이밍,310
+03C.IFF:0,FMV,Director Leach is assembling a welcoming,리치 감독관이 널 위해,출력 미검증,119
+03C.IFF:1,FMV,committee for you!,특별한 환영식을 준비 중이야!,출력 미검증,144
+03C.IFF:2,FMV,Pulling a patrol of Vetrons from service ... ,베트론 순찰대를 차출해서,출력 미검증,168
+03C.IFF:3,FMV,moving them to level 2.,2층으로 보내고 있군.,출력 미검증,191
+03C.IFF:4,FMV,"Take 'em out, Captain.","놈들을 해치우게, 대장.",출력 미검증,222
+03C.IFF:5,FMV,,,빈 타이밍,250
+03D.IFF:0,FMV,"You did a good job with those Vetrons, Captain.","베트론을 잘 처리했군, 대장.",출력 미검증,92
+03D.IFF:1,FMV,I guess what they say is true ... ,소문이 틀리지 않았어.,출력 미검증,140
+03D.IFF:2,FMV,"send a Silencer in, and the job gets done.",사일런서가 투입되면 일은 끝난다더군.,출력 미검증,168
+03D.IFF:3,FMV,My men can now move more freely.,이제 우리 대원들도 좀 더 자유롭게 움직일 수 있어.,출력 미검증,217
+03D.IFF:4,FMV,Now get to the Guidance Terminal on level 3,이제 3층 유도 단말기로 가서,출력 미검증,257
+03D.IFF:5,FMV,and activate the program.,프로그램을 실행해.,출력 미검증,296
+03D.IFF:6,FMV,I'll contact you then.,그때 다시 연락할게.,출력 미검증,321
+03D.IFF:7,FMV,Shepherd out!,"셰퍼드, 통신 종료.",출력 미검증,346
+03D.IFF:8,FMV,,,빈 타이밍,370
+03E.IFF:0,FMV,"Captain, just blow open the air vent to your west!","대장, 서쪽 환기구를 부숴 버리게!",출력 미검증,73
+03E.IFF:1,FMV,You'll get out of this trap through the duct system. ,덕트를 통하면 함정에서 빠져나갈 수 있어.,출력 미검증,113
+03E.IFF:2,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,163
+03E.IFF:3,FMV,,,빈 타이밍,180
+03F.IFF:0,FMV,"If you only had half the skill I'd expect of a Silencer,",사일런서다운 실력이 반만 있었어도,출력 미검증,88
+03F.IFF:1,FMV,you would've taken out all the Vetrons on level 2. ,2층의 베트론은 전부 없앴을 텐데.,출력 미검증,129
+03F.IFF:2,FMV,"Hopefully, our next patrol won't encounter them.",다음 순찰대는 놈들과 마주치지 않길 바라.,출력 미검증,183
+03F.IFF:3,FMV,Now get to the Guidance Terminal on level 3 ,3층 유도 단말기로 가서,출력 미검증,240
+03F.IFF:4,FMV,and activate the program.,프로그램을 실행해.,출력 미검증,271
+03F.IFF:5,FMV,I'll contact you then.,그때 다시 연락할게.,출력 미검증,300
+03F.IFF:6,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,332
+03F.IFF:7,FMV,,,빈 타이밍,350
+03G.IFF:0,FMV,I am glad to see you made it.,무사히 왔군. 다행이야.,출력 미검증,83
+03G.IFF:1,FMV,There's a Tubeway station two rooms to your north.,북쪽으로 방 두 개를 지나면 튜브웨이 역이 있어.,출력 미검증,110
+03G.IFF:2,FMV,We've reprogrammed a tram to take you to camp.,기지로 가도록 전차를 미리 설정해 뒀어.,출력 미검증,162
+03G.IFF:3,FMV,You will need a code to enter the tram. ,전차에 타려면 암호가 필요해.,출력 미검증,204
+03G.IFF:4,FMV,Press 227 on your keypad. That's 2-2-7. ,키패드에 227을 눌러. 2-2-7이야.,출력 미검증,232
+03G.IFF:5,FMV,I'll see you back at the base.,기지에서 만나자.,출력 미검증,311
+03G.IFF:6,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,341
+03G.IFF:7,FMV,,,빈 타이밍,365
+03H.IFF:0,FMV,Although the Lunar Mining Cartel claims that it can meet,달 광업 카르텔은 앞으로 10년간,출력 미검증,362
+03H.IFF:1,FMV,"the world's needs for the next decade, the recent delay of a",세계 수요를 충족할 수 있다고 주장했습니다.,출력 미검증,389
+03H.IFF:2,FMV,Di-Cor freighter threatens the energy supply for the Pacific Rim.,하지만 다이코 화물선 지연으로 환태평양 지역의 에너지 공급이 위협받고 있습니다.,출력 미검증,456
+03H.IFF:3,FMV,Members of the World Congress expressed doubts as to,세계 의회 의원들은 LMC가,출력 미검증,515
+03H.IFF:4,FMV,whether or not the LMC can meet the ever-increasing demand ,지구의 핵융합 원자로에 필요한 다이코를,출력 미검증,560
+03H.IFF:5,FMV,for Di-Cor to fuel Earth's fusion reactors.,늘어나는 수요에 맞춰 공급할 수 있을지 의문을 제기했습니다.,출력 미검증,607
+03H.IFF:6,FMV,Many members of Congress are demanding increased funding ,여러 의원이 대체 에너지원 연구에,출력 미검증,654
+03H.IFF:7,FMV,for research into alternative energy sources. ,예산을 더 투입하라고 요구하고 있습니다.,출력 미검증,698
+03H.IFF:8,FMV,And in other news: today marked the opening of the,이어서 다른 소식입니다. 오늘,출력 미검증,744
+03H.IFF:9,FMV,Gregor Hoffman Memorial Institute for Advanced Genetic Research.,그레고르 호프만 기념 첨단 유전학 연구소가 문을 열었습니다.,출력 미검증,788
+03H.IFF:10,FMV,"I don't want more excuses, Lieutenant. ","더는 변명하지 말게, 중위.",출력 미검증,867
+03H.IFF:11,FMV,I want this Silencer found.,그 사일런서를 찾아내게.,출력 미검증,901
+03H.IFF:12,FMV,"We're trying, Director, but he may not be working alone.","수색 중입니다, 감독관. 단독 행동이 아닐 수도 있습니다.",출력 미검증,943
+03H.IFF:13,FMV,,,빈 타이밍,980
+03H.IFF:14,FMV,Just do it!,잔말 말고 찾아!,출력 미검증,1004
+03H.IFF:15,FMV,,,빈 타이밍,1040
+04A.IFF:0,FMV,"Real pleasure to see you operate, Silencer.","대단한 솜씨였어, 사일런서.",출력 미검증,54
+04A.IFF:1,FMV,"First the freighter, now the Tubeway system.",화물선도 모자라 튜브웨이까지 해냈군.,출력 미검증,108
+04A.IFF:2,FMV,Guess it is just like they always say: ,사람들 말이 틀리지 않았어.,출력 미검증,184
+04A.IFF:3,FMV,Silencers get the job done.,사일런서는 맡은 일을 반드시 끝낸다고 말이야.,출력 미검증,210
+04A.IFF:4,FMV,,,빈 타이밍,250
+04A.IFF:5,FMV,"You know, I've been a prisoner on the moon",사실 난 달에 끌려와,출력 미검증,344
+04A.IFF:6,FMV,for five years now. ,벌써 5년째 죄수로 살고 있어.,출력 미검증,364
+04A.IFF:7,FMV,Work with Di-Cor is a death sentence. ,다이코를 캐는 건 죽으라는 소리나 마찬가지지.,출력 미검증,398
+04A.IFF:8,FMV,Most prisoners who came here with me are dead.,함께 끌려온 사람들은 거의 다 죽었어.,출력 미검증,458
+04A.IFF:9,FMV,,,빈 타이밍,500
+04A.IFF:10,FMV,"Look, I know I won't last much longer, ",나도 이제 오래 못 버틸 거야.,출력 미검증,575
+04A.IFF:11,FMV,"but one thing is for sure, ",하지만 한 가지는 분명해.,출력 미검증,612
+04A.IFF:12,FMV,"if I'm checking out, it won't be without a fight.",이왕 죽는다면 끝까지 싸우다 죽겠어.,출력 미검증,641
+04A.IFF:13,FMV,,,빈 타이밍,700
+04B.IFF:0,FMV,"Welcome to the DarkSide Base, Captain. ","다크사이드 기지에 온 걸 환영해, 대장.",출력 미검증,19
+04B.IFF:1,FMV,We've lost contact with Torch ...,"토치와는 연락이 끊겼고,",출력 미검증,57
+04B.IFF:2,FMV,and some of my best men have disappeared. ,우리 정예 대원 몇 명도 사라졌어.,출력 미검증,90
+04B.IFF:3,FMV,We fear the WEC is interrogating them. ,WEC가 그들을 붙잡아 심문 중인 것 같아.,출력 미검증,126
+04B.IFF:4,FMV,The only way to locate them is to hack ,그들의 행방을 알려면,출력 미검증,171
+04B.IFF:5,FMV,into one of the Network Access Terminals. ,네트워크 접속 단말기 하나를 해킹해야 해.,출력 미검증,191
+04B.IFF:6,FMV,"Once we know the location, we can mount a rescue.",위치만 확인하면 구출 작전에 나설 수 있어.,출력 미검증,222
+04B.IFF:7,FMV,,,빈 타이밍,275
+04B.IFF:8,FMV,There's a terminal on level 2 of the Lunar Base.,달 기지 2층에 단말기가 있어.,출력 미검증,412
+04B.IFF:9,FMV, We've reprogrammed a tram that will,전차의 목적지를 바꿔 놨으니,출력 미검증,454
+04B.IFF:10,FMV,take you relatively near one of the terminals.,단말기 근처까지 갈 수 있을 거야.,출력 미검증,477
+04B.IFF:11,FMV,I'll guide you from here via Datalink.,난 여기서 데이터 링크로 안내할게.,출력 미검증,517
+04B.IFF:12,FMV,,,빈 타이밍,550
+04C.IFF:0,FMV,"Captain, you've got company coming! ","대장, 불청객들이 몰려오고 있어!",출력 미검증,77
+04C.IFF:1,FMV,Security has just dispatched a group of Camtrons,보안부가 캠트론들을,출력 미검증,113
+04C.IFF:2,FMV,to your location.,네 쪽으로 출동시켰어.,출력 미검증,154
+04C.IFF:3,FMV,These devices can take on the form of ordinary,놈들은 멀쩡한 물건처럼 위장하다가,출력 미검증,179
+04C.IFF:4,FMV,objects and then suddenly morph into ,갑자기 모습을 바꿔,출력 미검증,210
+04C.IFF:5,FMV,deadly killing machines.,살인 기계로 돌변해.,출력 미검증,239
+04C.IFF:6,FMV,We've never found a way to deal with these,아직 놈들을 확실히 상대할,출력 미검증,269
+04C.IFF:7,FMV,"monsters, but I stashed a plasma shield","방법은 못 찾았지만, 플라스마 보호막을",출력 미검증,291
+04C.IFF:8,FMV,in a footlocker in the room to your east.,동쪽 방의 보급 상자에 숨겨 뒀어.,출력 미검증,324
+04C.IFF:9,FMV,"That's not much help, ","큰 도움은 못 되겠지만,",출력 미검증,368
+04C.IFF:10,FMV,but the best I can do for you right now. ,지금으로선 그게 최선이야.,출력 미검증,380
+04C.IFF:11,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,411
+04C.IFF:12,FMV,,,빈 타이밍,430
+04D.IFF:0,FMV,I can't believe this.,기가 막히는군.,출력 미검증,72
+04D.IFF:1,FMV,Here you are ... one of the Consortium's most,컨소시엄이 만든,출력 미검증,101
+04D.IFF:2,FMV,advanced killing machines ... ,최첨단 살인 병기인 네가,출력 미검증,129
+04D.IFF:3,FMV,and you've locked yourself in a broom closet.,제 발로 청소 도구실에 들어가 갇히다니!,출력 미검증,152
+04D.IFF:4,FMV,No wonder we're losing this war!,이러니 우리가 전쟁에서 지는 거지!,출력 미검증,199
+04D.IFF:5,FMV,Try typing in 176 on the keypad. ,키패드에 176을 눌러 보게.,출력 미검증,234
+04D.IFF:6,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,283
+04D.IFF:7,FMV,,,빈 타이밍,305
+04E.IFF:0,FMV,Captain!,대장!,출력 미검증,74
+04E.IFF:1,FMV,An Inhibitor would make the Mechs less of a problem.,메크를 상대하려면 억제기가 도움이 될 거야.,출력 미검증,90
+04E.IFF:2,FMV,The LMC keeps them in case of servo malfunctions.,LMC는 서보 장치 고장에 대비해 보관해 두지.,출력 미검증,137
+04E.IFF:3,FMV,Emits a high frequency EM pulse that confuses,고주파 전자기 펄스를 쏘아,출력 미검증,187
+04E.IFF:4,FMV,their neural circuits.,메크의 신경회로를 교란해.,출력 미검증,223
+04E.IFF:5,FMV,"It makes these Mechs run amok, but they'll",그럼 메크들이 제멋대로 날뛰겠지만,출력 미검증,244
+04E.IFF:6,FMV,be easier to take down.,처리하기는 훨씬 쉬워질 거야.,출력 미검증,268
+04E.IFF:7,FMV,Watch out for the I.F. lasers.,I.F. 레이저도 조심해.,출력 미검증,300
+04E.IFF:8,FMV,The LMC has all Network Access Terminals,LMC는 모든 네트워크 접속 단말기를,출력 미검증,330
+04E.IFF:9,FMV,secured with these devices.,그 레이저로 보호하고 있어.,출력 미검증,368
+04E.IFF:10,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,400
+04E.IFF:11,FMV,,,빈 타이밍,420
+04F.IFF:0,FMV,Silencer.,사일런서.,출력 미검증,70
+04F.IFF:1,FMV,"There's a reason they call that a ""booby"" trap. ",멍청이나 걸리는 함정에 당했군.,출력 미검증,91
+04F.IFF:2,FMV,Destroy the generators on the far side of the room.,방 건너편 발전기들을 부숴 버리게.,출력 미검증,141
+04F.IFF:3,FMV,You may have to use a spider bomb. ,거미 폭탄을 써야 할지도 몰라.,출력 미검증,191
+04F.IFF:4,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,221
+04F.IFF:5,FMV,,,빈 타이밍,240
+04G.IFF:0,FMV,Good work. The file is coming through now.,잘했어. 지금 파일이 들어오고 있어.,출력 미검증,70
+04G.IFF:1,FMV,But you better get back fast.,하지만 서둘러 돌아와야 해.,출력 미검증,109
+04G.IFF:2,FMV,Security has sensed your intrusion and a,보안부가 침입을 눈치채고,출력 미검증,128
+04G.IFF:3,FMV,team of storm troopers is on the way.,돌격대를 보냈어.,출력 미검증,154
+04G.IFF:4,FMV,I'll unlock an access door to a tram ,북쪽에 있는 전차로 통하는 문을,출력 미검증,190
+04G.IFF:5,FMV,to your north. Now that will get you back to base.,열어 둘게. 그걸 타고 기지로 돌아와.,출력 미검증,219
+04G.IFF:6,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,257
+04G.IFF:7,FMV,,,빈 타이밍,280
+04H.IFF:0,FMV,"Today, with members of the World Congress on hand, ",오늘 세계 의회 의원들이 참석한 가운데,출력 미검증,361
+04H.IFF:1,FMV,the Sheffield Industrial Center was reopened,목성의 위성 유로파에 있는 셰필드 산업단지가,출력 미검증,407
+04H.IFF:2,FMV,for service on the Jupiter moon Europa.,운영을 재개했습니다.,출력 미검증,448
+04H.IFF:3,FMV,"As you may remember, the center was the scene","기억하시겠지만, 이곳은",출력 미검증,489
+04H.IFF:4,FMV,of a tragic disaster that killed over 3000 employees,직원 3천 명 이상이 숨진 참사로,출력 미검증,524
+04H.IFF:5,FMV,and closed the base more than a year ago.,1년 넘게 문을 닫았던 시설입니다.,출력 미검증,577
+04H.IFF:6,FMV,And in other news:,이어서 다음 소식입니다.,출력 미검증,623
+04H.IFF:7,FMV,Chairman Nathaniel Draygan arrived on the moon today,너새니얼 드레이건 의장이 오늘 달에 도착해,출력 미검증,644
+04H.IFF:8,FMV,for an inspection of the Di-Cor mining facilities.,다이코 채굴 시설을 시찰하고 있습니다.,출력 미검증,688
+04H.IFF:9,FMV,He will be touring the plant to determine whether or not the LMC,의장은 LMC가 앞으로 늘어날,출력 미검증,737
+04H.IFF:10,FMV,can meet the World's increasing energy needs in the future.,세계의 에너지 수요를 충족할 수 있을지 점검할 예정입니다.,출력 미검증,789
+04H.IFF:11,FMV,,,빈 타이밍,840
+05A.IFF:0,FMV,We've analyzed the data that you downloaded.,네가 가져온 자료를 분석했어.,출력 미검증,22
+05A.IFF:1,FMV,The prisoners are located on level 4.,포로들은 4층에 갇혀 있어.,출력 미검증,59
+05A.IFF:2,FMV,,,빈 타이밍,90
+05A.IFF:3,FMV,I'll program the tram to get you as close as possible.,최대한 가까이 갈 수 있도록 전차를 설정할게.,출력 미검증,113
+05A.IFF:4,FMV,There are some hard-core defense measures ,그곳엔 만만찮은 방어 시설이,출력 미검증,160
+05A.IFF:5,FMV,waiting for you in that area.,기다리고 있어.,출력 미검증,183
+05A.IFF:6,FMV,"It's a high security section, Captain, ","대장, 그 구역은 경계가 삼엄해.",출력 미검증,205
+05A.IFF:7,FMV,so expect heavy resistance.,거센 저항을 각오해.,출력 미검증,227
+05A.IFF:8,FMV,Denning will assist you as much as he can.,데닝이 가능한 한 도와줄 거야.,출력 미검증,258
+05A.IFF:9,FMV,Good luck.,행운을 빌어.,출력 미검증,299
+05A.IFF:10,FMV,,,빈 타이밍,330
+05B.IFF:0,FMV,There's a massive radiation leak in the next room.,다음 방에서 심각한 방사선 누출이 발생했어.,출력 미검증,80
+05B.IFF:1,FMV,You can bypass it by taking the north passage.,북쪽 통로로 우회할 수도 있지.,출력 미검증,123
+05B.IFF:2,FMV,But that doesn't look much better either. ,하지만 그쪽도 별로 나을 게 없어.,출력 미검증,165
+05B.IFF:3,FMV,They've got a rack of floating mines hung up there.,공중 지뢰가 잔뜩 매달려 있거든.,출력 미검증,200
+05B.IFF:4,FMV,Roll under them if you know what's good for you.,살고 싶으면 밑으로 굴러 지나가.,출력 미검증,244
+05B.IFF:5,FMV,Denning out.,"데닝, 통신 종료.",출력 미검증,278
+05B.IFF:6,FMV,,,빈 타이밍,300
+05C.IFF:0,FMV,"Well, I see you've decided to risk the radiation.","흠, 방사능을 뚫고 가기로 했나 보군.",출력 미검증,76
+05C.IFF:1,FMV,"Not the choice I would've made, but hey, ","나라면 그러지 않겠지만, 뭐,",출력 미검증,124
+05C.IFF:2,FMV,I'm no Silencer.,난 사일런서가 아니니까.,출력 미검증,157
+05C.IFF:3,FMV,There's a radiation shield stashed ,바로 서쪽 금고에,출력 미검증,186
+05C.IFF:4,FMV,in a safe just west of you.,방사선 보호막을 숨겨 놨어.,출력 미검증,209
+05C.IFF:5,FMV,"Get to it quick, or fry.",어서 챙겨. 안 그러면 통구이가 될 테니까.,출력 미검증,230
+05C.IFF:6,FMV,Denning out.,"데닝, 통신 종료.",출력 미검증,259
+05C.IFF:7,FMV,,,빈 타이밍,273
+05D.IFF:0,FMV,Damn lasers!,망할 레이저!,출력 미검증,81
+05D.IFF:1,FMV,"Hang in there, Silencer.","버텨 봐, 사일런서.",출력 미검증,107
+05D.IFF:2,FMV,,,빈 타이밍,150
+05D.IFF:3,FMV,"Well, I can't shut them down from here,",이쪽에선 레이저를 끌 수가 없어.,출력 미검증,170
+05D.IFF:4,FMV,but it looks like there's a door on ,하지만 홀로그램 지도를 보니,출력 미검증,210
+05D.IFF:5,FMV,this holo-map that leads to a maintenance tunnel.,정비 터널로 이어지는 문이 있나 봐.,출력 미검증,233
+05D.IFF:6,FMV,It should be to your east.,네 동쪽에 있을 거야.,출력 미검증,266
+05D.IFF:7,FMV,"Hope that'll help ya out, friend.","도움이 됐길 바라, 친구.",출력 미검증,299
+05D.IFF:8,FMV,Denning out.,"데닝, 통신 종료.",출력 미검증,322
+05D.IFF:9,FMV,,,빈 타이밍,340
+05E.IFF:0,FMV,Captain! Is that you?,대장! 대장 맞아?,출력 미검증,127
+05E.IFF:1,FMV,Thank god! We have to get out of here fast.,살았군! 빨리 여기서 나가야 해!,출력 미검증,171
+05E.IFF:2,FMV,This is Professor Sekada.,이쪽은 세카다 교수야.,출력 미검증,226
+05E.IFF:3,FMV,She knows her way around here.,이곳 지리를 훤히 알고 있어.,출력 미검증,243
+05E.IFF:4,FMV,"I think there's a panel over there, that'll open our cell.",저쪽 패널을 조작하면 감방 문이 열릴 거야.,출력 미검증,261
+05E.IFF:5,FMV,But I have no idea how to take down this force field.,하지만 저 역장을 끄는 방법은 모르겠어.,출력 미검증,302
+05E.IFF:6,FMV,"You'd better hurry before the guards come, Captain. ","경비병들이 오기 전에 서둘러, 대장!",출력 미검증,335
+05E.IFF:7,FMV,,,빈 타이밍,375
+05F.IFF:0,FMV,You're gonna be getting some pretty,곧 상대하기 벅찬 놈들이,출력 미검증,73
+05F.IFF:1,FMV,heavy company very soon.,떼로 몰려올 거야.,출력 미검증,89
+05F.IFF:2,FMV,,,빈 타이밍,135
+05F.IFF:3,FMV,"Well, I can't take down the forcefield, ","이쪽에선 역장을 끌 수 없지만,",출력 미검증,163
+05F.IFF:4,FMV,but I can reroute the telepad near Ely and Sekada ,일리와 세카다 근처 텔레포트 패드의 경로를,출력 미검증,205
+05F.IFF:5,FMV,to get them outta there.,바꿔서 두 사람을 탈출시킬 수 있어.,출력 미검증,247
+05F.IFF:6,FMV,,,빈 타이밍,290
+05F.IFF:7,FMV,My net-tap shows another telepad just south of you.,네트워크를 훑어보니 남쪽에도 텔레포트 패드가 있군.,출력 미검증,349
+05F.IFF:8,FMV,I can reprogram its coordinates to send you,좌표만 다시 설정하면,출력 미검증,394
+05F.IFF:9,FMV,to the nearest Tubeway.,가장 가까운 튜브웨이 역으로 보낼 수 있어.,출력 미검증,423
+05F.IFF:10,FMV,,,빈 타이밍,460
+05F.IFF:11,FMV,Damn!,젠장!,출력 미검증,478
+05F.IFF:12,FMV,Power keeps cutting out. ,전력이 자꾸 끊겨!,출력 미검증,497
+05F.IFF:13,FMV,,,빈 타이밍,530
+05F.IFF:14,FMV,Hurry! Denning out.,"서둘러! 데닝, 통신 종료.",출력 미검증,577
+05F.IFF:15,FMV,,,빈 타이밍,602
+05G.IFF:0,FMV,Colonel Ely poses a serious threat to the Consortium!,일리 대령은 컨소시엄에 심각한 위협입니다!,출력 미검증,169
+05G.IFF:1,FMV,,,빈 타이밍,220
+05G.IFF:2,FMV,And you have allowed him to escape!,그런데도 그를 놓쳤습니다!,출력 미검증,237
+05G.IFF:3,FMV,Your constant interference in this matter has caused this problem.,의장의 계속된 개입으로 이런 일이 벌어졌습니다.,출력 미검증,275
+05G.IFF:4,FMV,I cannot be held responsible.,제게 책임을 물으실 수는 없습니다.,출력 미검증,333
+05G.IFF:5,FMV,You certainly can ... and you will.,"아니요, 책임을 물을 수 있습니다. 반드시 그렇게 하겠습니다.",출력 미검증,360
+05G.IFF:6,FMV,,,빈 타이밍,410
+05G.IFF:7,FMV,Alert the Elite Corps.,정예 군단에 연락해라.,출력 미검증,462
+05G.IFF:8,FMV,I want a squadron of Enforcers dispatched here immediately.,집행자 편대 하나를 즉시 이리 보내라.,출력 미검증,507
+05G.IFF:9,FMV,,,빈 타이밍,560
+05G.IFF:10,FMV,I know that they would relish the opportunity to meet the only traitor ,"군단 역사상 유일한 배신자를 만나게 되다니,",출력 미검증,588
+05G.IFF:11,FMV,the Corps has ever known.,그놈들도 아주 즐거워하겠군.,출력 미검증,646
+05G.IFF:12,FMV,,,빈 타이밍,690
+06A.IFF:0,FMV,Thanks for getting me out. I'm Professor Sekada.,구해 줘서 고마워. 난 세카다 교수야.,출력 미검증,62
+06A.IFF:1,FMV,Manager of the Lunar Research Division. ,달 연구부를 맡고 있어.,출력 미검증,105
+06A.IFF:2,FMV,Our station was set up four years ago ,우리 연구소는 4년 전에,출력 미검증,141
+06A.IFF:3,FMV,"to find alternative energy sources, ",대체 에너지원을 개발하려고 세운 곳이야.,출력 미검증,172
+06A.IFF:4,FMV,because Congress feels that the sole,의회는 다이코에만 의존해선,출력 미검증,207
+06A.IFF:5,FMV,dependency on Di-Cor is a dead end.,미래가 없다고 판단했거든.,출력 미검증,231
+06A.IFF:6,FMV,We've been making a lot of progress recently,최근 연구에 큰 진전이 있었고,출력 미검증,275
+06A.IFF:7,FMV,and we just had a significant breakthrough,마침내 결정적인 돌파구까지,출력 미검증,307
+06A.IFF:8,FMV,in our research. ,찾아냈어.,출력 미검증,345
+06A.IFF:9,FMV,"But it seems that Leach had a spy on our staff,",그런데 리치가 연구원 중에 첩자를 심어 뒀나 봐.,출력 미검증,376
+06A.IFF:10,FMV,because yesterday a unit of LMC guards ,어제 LMC 경비대가,출력 미검증,433
+06A.IFF:11,FMV,stormed into the station.,연구소에 들이닥쳤거든.,출력 미검증,470
+06A.IFF:12,FMV,They killed everyone but me and took our research.,나만 살려 두고 모두 죽인 뒤 자료를 빼앗아 갔어.,출력 미검증,516
+06A.IFF:13,FMV,,,빈 타이밍,570
+06B.IFF:0,FMV,They must have trained you pretty well ,사일런서 양성소에서,출력 미검증,45
+06B.IFF:1,FMV,back in that school for Silencers.,제대로 훈련받았나 보군.,출력 미검증,66
+06B.IFF:2,FMV,I've never seen anything as efficient as you,너처럼 능숙하게 싸우는 사람은,출력 미검증,117
+06B.IFF:3,FMV,before in my life.,태어나서 처음 봤어.,출력 미검증,144
+06B.IFF:4,FMV,"You ain't an android, are you?",혹시 안드로이드 아냐?,출력 미검증,196
+06B.IFF:5,FMV,Or did they mess with your genetics?,아니면 유전자라도 손본 건가?,출력 미검증,249
+06B.IFF:6,FMV,,,빈 타이밍,295
+06C.IFF:0,FMV,"Thank you, Captain.","고마워, 대장.",출력 미검증,46
+06C.IFF:1,FMV,That wasn't a bad piece of rescue back there.,정말 멋진 구출 작전이었어.,출력 미검증,70
+06C.IFF:2,FMV,"Unfortunately, it may be out own undoing.",하지만 그 일로 우리 모두 위험해졌을지도 몰라.,출력 미검증,117
+06C.IFF:3,FMV,My sources tell me that Leach is sending ,내 정보원 말로는 리치가,출력 미검증,157
+06C.IFF:4,FMV,her best troops to hunt us down.,최정예 부대를 풀어 우릴 쫓게 했다는군.,출력 미검증,187
+06C.IFF:5,FMV,Seems as though Colonel Ely and Professor Sekada,일리 대령과 세카다 교수를,출력 미검증,226
+06C.IFF:6,FMV,are very valuable to her.,그렇게 되찾고 싶어 하는 걸 보면 말이야.,출력 미검증,265
+06C.IFF:7,FMV,I say we create a diversion ,그렇다면 양동작전으로,출력 미검증,308
+06C.IFF:8,FMV,to take her focus away from us.,리치의 관심을 다른 곳으로 돌리자.,출력 미검증,331
+06C.IFF:9,FMV,"What did you have in mind, Colonel?","무슨 생각이야, 대령?",출력 미검증,366
+06C.IFF:10,FMV,If we could stop the production of Di-Cor. ,다이코 생산을 멈춰 세우면,출력 미검증,396
+06C.IFF:11,FMV,The WEC would be on her back.,WEC가 리치에게 책임을 물을 거야.,출력 미검증,435
+06C.IFF:12,FMV,She'd have to focus on getting ,리치는 어떻게든,출력 미검증,459
+06C.IFF:13,FMV,the Di-Cor production back up.,다이코 생산을 재개하는 데 매달리겠지.,출력 미검증,480
+06C.IFF:14,FMV,If somebody can blow an Ore Separator. ,누군가 광석 분리기를 파괴한다면...,출력 미검증,525
+06C.IFF:15,FMV,,,빈 타이밍,575
+06C.IFF:16,FMV,The LMC would lose a two-month supply of Di-Cor.,LMC는 두 달 치 다이코를 잃게 돼.,출력 미검증,602
+06C.IFF:17,FMV,It would cripple their whole operation. ,광산 운영 전체가 마비될 거야.,출력 미검증,669
+06C.IFF:18,FMV,They're completely dependent upon it.,놈들은 그 광석 없이는 아무것도 못 하니까.,출력 미검증,707
+06C.IFF:19,FMV,This may be our chance to turn this thing around. ,이번에야말로 전세를 뒤집을 수 있겠군.,출력 미검증,734
+06C.IFF:20,FMV,We need you to make it to the lower Di-Cor mines.,다이코 광산의 하부 구역으로 내려가.,출력 미검증,781
+06C.IFF:21,FMV,You can blow up an Ore Separator with a FusionPac.,광석 분리기를 퓨전 팩으로 폭파해.,출력 미검증,830
+06C.IFF:22,FMV,"We reestablished contact with Torch, our demolition",폭파 전문가인 토치와 다시 연락이 닿았네.,출력 미검증,884
+06C.IFF:23,FMV,expert. He can guide you through the mines.,그가 광산 안에서 길을 안내해 줄 거야.,출력 미검증,933
+06C.IFF:24,FMV,Good luck.,행운을 빌어.,출력 미검증,985
+06C.IFF:25,FMV,We're all counting on you.,모두 네게 기대를 걸고 있어.,출력 미검증,1008
+06C.IFF:26,FMV,Gather what you need here and board the tram.,여기서 필요한 장비를 챙겨 전차에 타게.,출력 미검증,1035
+06C.IFF:27,FMV,,,빈 타이밍,1075
+06D.IFF:0,FMV,"Hey, killer! It's been a while!","이봐, 사일런서! 오랜만이야!",출력 미검증,71
+06D.IFF:1,FMV,But I had to get rid of two LMC guards,LMC 경비병 둘을 따돌리느라,출력 미검증,117
+06D.IFF:2,FMV,that were hot on my heels.,한동안 정신이 없었어.,출력 미검증,155
+06D.IFF:3,FMV,There will be a junction just to the north of you.,바로 북쪽에 갈림길이 나올 거야.,출력 미검증,201
+06D.IFF:4,FMV,Make sure you take the corridor to the east.,꼭 동쪽 통로로 가.,출력 미검증,244
+06D.IFF:5,FMV,The one to the west is a dead end.,서쪽은 막다른 길이야.,출력 미검증,279
+06D.IFF:6,FMV,A new dig loaded with exposed Di-Cor. ,새로 뚫은 갱도라 다이코 광석이 노출돼 있거든.,출력 미검증,314
+06D.IFF:7,FMV,Torch out.,"토치, 통신 종료.",출력 미검증,368
+06D.IFF:8,FMV,,,빈 타이밍,393
+06E.IFF:0,FMV,"What'd ya think, I was kidding?",내가 농담하는 줄 알았어?,출력 미검증,70
+06E.IFF:1,FMV,"Look, if you hustle out and avoid more exposure,",당장 나가서 더는 방사능에 노출되지 않으면,출력 미검증,104
+06E.IFF:2,FMV,you might make it.,어쩌면 살 수도 있어.,출력 미검증,146
+06E.IFF:3,FMV,The first tunnel to your east has a ,동쪽 첫 번째 터널에,출력 미검증,169
+06E.IFF:4,FMV,Health Recharge Station that will help ,체력 충전 장치가 있거든.,출력 미검증,196
+06E.IFF:5,FMV,"counteract the effects, but try that again, ","피해를 줄여 주겠지만, 또 그런 짓을 했다간",출력 미검증,228
+06E.IFF:6,FMV,"tough guy, and you might end up like me. ","나처럼 될 거야, 사일런서.",출력 미검증,277
+06E.IFF:7,FMV,,,빈 타이밍,310
+06E.IFF:8,FMV,Torch out.,"토치, 통신 종료.",출력 미검증,339
+06E.IFF:9,FMV,,,빈 타이밍,360
+06F.IFF:0,FMV,"Hey, Silencer. ","이봐, 사일런서.",출력 미검증,71
+06F.IFF:1,FMV,Use the conveyer system to the east of you ,동쪽 컨베이어를 타면,출력 미검증,89
+06F.IFF:2,FMV,as a short cut to the processing station. ,처리장까지 바로 갈 수 있어.,출력 미검증,125
+06F.IFF:3,FMV,Make sure you reverse the direction,"단, 컨베이어의 진행 방향을",출력 미검증,164
+06F.IFF:4,FMV,"of the conveyer, or you'll find out first hand ",반드시 바꿔. 안 그러면,출력 미검증,186
+06F.IFF:5,FMV,the toxic effects of Di-Cor.,다이코의 독성을 몸으로 느끼게 될걸.,출력 미검증,228
+06F.IFF:6,FMV,"Hang tough, baby, you're almost there. ","조금만 더 버텨, 거의 다 왔어!",출력 미검증,263
+06F.IFF:7,FMV,Torch out.,"토치, 통신 종료.",출력 미검증,301
+06F.IFF:8,FMV,,,빈 타이밍,317
+06G.IFF:0,FMV,"If you take out that grate on the floor,",바닥 철망을 부수면,출력 미검증,73
+06G.IFF:1,FMV,you can drop down to the lower mining level.,아래쪽 광산으로 내려갈 수 있어.,출력 미검증,101
+06G.IFF:2,FMV,Torch out.,"토치, 통신 종료.",출력 미검증,138
+06G.IFF:3,FMV,,,빈 타이밍,160
+06H.IFF:0,FMV,"Hey, you made it!","이봐, 드디어 해냈군!",출력 미검증,71
+06H.IFF:1,FMV,"Now, place the FusionPac on the conveyer",이제 컨베이어 위에 퓨전 팩을 올려,출력 미검증,101
+06H.IFF:2,FMV,and let it fall into the ore separator.,광석 분리기 안으로 떨어뜨려.,출력 미검증,148
+06H.IFF:3,FMV,Just mind you don't go in there with it. ,너까지 같이 들어가지는 말고!,출력 미검증,188
+06H.IFF:4,FMV,"If you think that ore is nasty, just try the pure stuff.",광석도 위험하지만 정제된 다이코는 훨씬 더 위험해.,출력 미검증,230
+06H.IFF:5,FMV,"With the FusionPac in the hopper,",퓨전 팩이 투입구에 들어가면,출력 미검증,282
+06H.IFF:6,FMV,start heading north and don't look back. ,북쪽으로 냅다 달려. 뒤돌아보지도 말고!,출력 미검증,311
+06H.IFF:7,FMV,You'll have two minutes to make it to the,이 구역이 통째로 녹아내리기 전에,출력 미검증,352
+06H.IFF:8,FMV,Tubeway station before the whole area will be slag.,튜브웨이 역에 도착해야 해. 제한 시간은 2분!,출력 미검증,375
+06H.IFF:9,FMV,,,빈 타이밍,420
+06H.IFF:10,FMV,"You hang tough, buddy.","끝까지 버텨, 친구.",출력 미검증,444
+06H.IFF:11,FMV,I'm Torch and I'm out.,"토치, 통신 종료.",출력 미검증,466
+06H.IFF:12,FMV,,,빈 타이밍,499
+06I.IFF:0,FMV,The LMC has just released the following statement.,LMC가 방금 다음과 같은 성명을 발표했습니다.,출력 미검증,359
+06I.IFF:1,FMV,A small group of terrorists was able to ,소규모 테러 조직이,출력 미검증,406
+06I.IFF:2,FMV,damage one of the LMC's Di-Cor separators.,LMC의 다이코 분리기 한 대를 파손했습니다.,출력 미검증,437
+06I.IFF:3,FMV,LMC Director Judith Leach claims that the damage ,LMC의 주디스 리치 감독관은 피해가,출력 미검증,484
+06I.IFF:4,FMV,"is minimal, but acknowledges that certain areas ","크지 않다고 밝혔지만, 일부 지역에서는",출력 미검증,522
+06I.IFF:5,FMV,may experience an energy shortage. ,에너지 부족 사태가 발생할 수 있다고 인정했습니다.,출력 미검증,567
+06I.IFF:6,FMV,This latest attack continues a Resistance tradition,이번 공격 역시 저항군이 극단적인 주장을,출력 미검증,609
+06I.IFF:7,FMV,of imparting grief and hardship on the ,내세우기 위해 시민들에게,출력 미검증,652
+06I.IFF:8,FMV,general populace in order to express their radical views.,고통과 어려움을 안겨 온 행태를 되풀이한 것입니다.,출력 미검증,689
+06I.IFF:9,FMV,,,빈 타이밍,730
+06J.IFF:0,FMV,This just in from the Lunar Mining Cartel. ,달 광업 카르텔에서 방금 들어온 소식입니다.,출력 미검증,361
+06J.IFF:1,FMV,The production of Di-Coreallium is back on schedule and,다이코 생산 일정이 정상화돼,출력 미검증,402
+06J.IFF:2,FMV,will provide Earth with clean and safe energy for decades to come.,앞으로 수십 년간 지구에 깨끗하고 안전한 에너지를 공급할 전망입니다.,출력 미검증,445
+06J.IFF:3,FMV,"In a brief statement, President Gauthier complimented Chairman ",고티에 대통령은 간단한 성명을 통해,출력 미검증,505
+06J.IFF:4,FMV,Nathaniel Draygan for his ability to get the production schedule back,너새니얼 드레이건 의장이 생산을 신속하게 정상화한 공로를,출력 미검증,557
+06J.IFF:5,FMV," on line in such a short time. Way to go, Mr. Chairman!","치하했습니다. 의장, 정말 대단한 성과입니다!",출력 미검증,611
+06J.IFF:6,FMV,,,빈 타이밍,670
+07A.IFF:0,FMV,"Captain, your success has given us more ","대장, 네가 해낸 일의 파장이",출력 미검증,26
+07A.IFF:1,FMV,than we bargained for.,우리 예상보다 훨씬 크네.,출력 미검증,57
+07A.IFF:2,FMV,It seems as though Leach was in a much,리치가 생각보다,출력 미검증,79
+07A.IFF:3,FMV,more desperate situation than we expected. ,훨씬 궁지에 몰린 모양이야.,출력 미검증,105
+07A.IFF:4,FMV,We intercepted this transmission a few minutes ago.,몇 분 전 이 교신을 가로챘네.,출력 미검증,144
+07A.IFF:5,FMV,"Lieutenant, in exactly one hour I'll introduce MFH ","중위, 정확히 한 시간 뒤에",출력 미검증,230
+07A.IFF:6,FMV,nerve gas to the oxygen supply.,산소 공급망에 MFH 신경가스를 풀겠다.,출력 미검증,285
+07A.IFF:7,FMV,Remove all essential personnel ,구역을 봉쇄하기 전에,출력 미검증,321
+07A.IFF:8,FMV,from the area before I seal it off.,핵심 인력은 전원 대피시켜라.,출력 미검증,342
+07A.IFF:9,FMV,Inform MilOps we'll need a new batch of prisoners.,군사작전부에 죄수들을 새로 보내라고 통보해.,출력 미검증,375
+07A.IFF:10,FMV,,,빈 타이밍,420
+07A.IFF:11,FMV,We must locate that nerve gas before,신경가스가 산소 공급망에 들어가기 전에,출력 미검증,460
+07A.IFF:12,FMV,it's entered into the oxygen supply.,반드시 찾아내야 하네.,출력 미검증,490
+07A.IFF:13,FMV,She must have rigged a canister to release the gas,이 구역의 산소 재생기 세 대 중 하나에,출력 미검증,521
+07A.IFF:14,FMV,in one of the 3 Oxygen Regenerators in this area.,가스 방출 장치를 달아 놓았을 거야.,출력 미검증,562
+07A.IFF:15,FMV,Colonel Shepherd and I will take Regenerator #1.,셰퍼드 대령과 내가 1호 재생기를 맡을게.,출력 미검증,606
+07A.IFF:16,FMV,That's in the north sector.,북쪽 구역에 있는 거야.,출력 미검증,642
+07A.IFF:17,FMV,Denning will take #2 in the east sector. ,데닝은 동쪽의 2호 재생기를 맡고.,출력 미검증,666
+07A.IFF:18,FMV,"That leaves #3 for you, Captain.","대장, 넌 3호를 맡게.",출력 미검증,709
+07A.IFF:19,FMV,"Okay, we don't have much time. ","좋아, 시간이 없어.",출력 미검증,753
+07A.IFF:20,FMV,Professor Sekada will stay in Camp,세카다 교수는 기지에 남아,출력 미검증,780
+07A.IFF:21,FMV,and direct us from here.,여기서 모두에게 지시를 내릴 거야.,출력 미검증,805
+07A.IFF:22,FMV,,,빈 타이밍,845
+07B.IFF:0,FMV,"Captain, it seems your mission was not only ","대장, 이번 임무에 실패하면서",출력 미검증,33
+07B.IFF:1,FMV,a failure but also enough reason for Leach ,리치가 우리에게 총공세를 펼칠,출력 미검증,72
+07B.IFF:2,FMV,to attack us in full force now.,빌미까지 주고 말았군.,출력 미검증,112
+07B.IFF:3,FMV,We intercepted this transmission a few minutes ago.,몇 분 전 이 교신을 가로챘네.,출력 미검증,147
+07B.IFF:4,FMV,,,빈 타이밍,200
+07B.IFF:5,FMV,"Lieutenant, in exactly one hour I'll introduce MFH ","중위, 정확히 한 시간 뒤에",출력 미검증,235
+07B.IFF:6,FMV,nerve gas to the oxygen supply.,산소 공급망에 MFH 신경가스를 풀겠다.,출력 미검증,290
+07B.IFF:7,FMV,Remove all essentiell personnel from the area ,구역을 봉쇄하기 전에,출력 미검증,326
+07B.IFF:8,FMV,before I seal it off.,핵심 인력은 전원 대피시켜라.,출력 미검증,356
+07B.IFF:9,FMV,Inform MilOps we'll need a new batch of prisoners.,군사작전부에 죄수들을 새로 보내라고 통보해.,출력 미검증,380
+07B.IFF:10,FMV,,,빈 타이밍,420
+07B.IFF:11,FMV,We must locate the nerve gas before,신경가스가 산소 공급망에 들어가기 전에,출력 미검증,463
+07B.IFF:12,FMV,it's entered into the oxygen supply.,반드시 찾아내야 하네.,출력 미검증,491
+07B.IFF:13,FMV,She must have rigged a canister to release the gas,이 구역의 산소 재생기 세 대 중 하나에,출력 미검증,524
+07B.IFF:14,FMV,in one of the 3 Oxygen Regenerators in this area.,가스 방출 장치를 달아 놓았을 거야.,출력 미검증,563
+07B.IFF:15,FMV,Colonel Shepherd and I will take Regenerator #1.,셰퍼드 대령과 내가 1호 재생기를 맡을게.,출력 미검증,608
+07B.IFF:16,FMV,That's in the north sector.,북쪽 구역에 있는 거야.,출력 미검증,645
+07B.IFF:17,FMV,Denning will take #2 in the east sector. ,데닝은 동쪽의 2호 재생기를 맡고.,출력 미검증,668
+07B.IFF:18,FMV,"That leaves #3 for you, Captain.","대장, 넌 3호를 맡게.",출력 미검증,711
+07B.IFF:19,FMV,"Okay, we don't have much time. ","좋아, 시간이 없어.",출력 미검증,756
+07B.IFF:20,FMV,Professor Sekada will stay in camp,세카다 교수는 기지에 남아,출력 미검증,783
+07B.IFF:21,FMV,and direct us from here.,여기서 모두에게 지시를 내릴 거야.,출력 미검증,809
+07B.IFF:22,FMV,,,빈 타이밍,845
+07C.IFF:0,FMV,"Captain, the next sector contains Solartrons.","대장, 다음 구역엔 솔라트론이 있어.",출력 미검증,76
+07C.IFF:1,FMV,"Go slow and steady, they're sensitive to motion.","움직임에 반응하니까 천천히, 조심해서 가.",출력 미검증,120
+07C.IFF:2,FMV,I think I can activate the nearest teleporter ,근처 순간이동기를 켜서,출력 미검증,165
+07C.IFF:3,FMV,"to jump you past the area, but you gonna have to",그 구역을 건너뛸 수 있게 해 줄 것 같아.,출력 미검증,203
+07C.IFF:4,FMV,back-track to find the telepad. ,하지만 텔레포트 패드까지는 되돌아가야 해.,출력 미검증,235
+07C.IFF:5,FMV,Sekada out.,"세카다, 통신 종료.",출력 미검증,262
+07C.IFF:6,FMV,,,빈 타이밍,280
+07D.IFF:0,FMV,You'll have to shut that alarm off quickly. ,서둘러 경보를 꺼야 해.,출력 미검증,74
+07D.IFF:1,FMV,There is a watch station one room to your north ,북쪽으로 방 하나만 더 가면 감시소가 있어.,출력 미검증,105
+07D.IFF:2,FMV,from which you can control a turret gun. ,거기서 포탑을 원격으로 조종할 수 있어.,출력 미검증,145
+07D.IFF:3,FMV,"Quickly now, Captain! ","서둘러, 대장!",출력 미검증,180
+07D.IFF:4,FMV,There are Mechs approaching from the rear.,뒤에서 메크가 다가오고 있어.,출력 미검증,195
+07D.IFF:5,FMV,Sekada out.,"세카다, 통신 종료.",출력 미검증,221
+07D.IFF:6,FMV,,,빈 타이밍,240
+07E.IFF:0,FMV,"Yeah, we got a no-go at the east regenerator.",동쪽 재생기엔 없었어. 허탕이야.,출력 미검증,80
+07E.IFF:1,FMV,,,빈 타이밍,130
+07E.IFF:2,FMV,"There's nothing here, repeat, negatory at number 2.",아무것도 없어. 반복한다! 2호는 이상 없음!,출력 미검증,187
+07E.IFF:3,FMV,,,빈 타이밍,238
+07E.IFF:4,FMV,"Denning! Do you copy? Denning, do you read?","데닝! 응답해! 데닝, 들리나?",출력 미검증,276
+07E.IFF:5,FMV,,,빈 타이밍,325
+07E.IFF:6,FMV,Everybody back to the base! LMC! ,모두 기지로 돌아와! LMC가 들이닥쳤어!,출력 미검증,380
+07E.IFF:7,FMV,"It's a trap! All units, fall back! ",함정이다! 전원 후퇴!,출력 미검증,409
+07E.IFF:8,FMV,,,빈 타이밍,445
+07E.IFF:9,FMV,It's no good. They've got me cornered. ,안 되겠어. 놈들한테 포위됐어.,출력 미검증,468
+07E.IFF:10,FMV,,,빈 타이밍,505
+07E.IFF:11,FMV,"I'm not going down without a fight, man!","이대로 당하고만 있을 순 없지, 친구!",출력 미검증,520
+07E.IFF:12,FMV,,,빈 타이밍,555
+07E.IFF:13,FMV,"Captain, you gotta get outta there!",대장! 얼른 그곳에서 빠져나와!,출력 미검증,670
+07E.IFF:14,FMV,There is a Tubeway station only a few rooms,북쪽으로 몇 방만 더 가면,출력 미검증,702
+07E.IFF:15,FMV,north of your current location.,튜브웨이 역이 있어.,출력 미검증,731
+07E.IFF:16,FMV,"Try to get there as fast as possible, ",가능한 한 빨리 역으로 가.,출력 미검증,758
+07E.IFF:17,FMV,I'll reprogram the tram to get you back to the base.,전차 경로를 바꿔 기지로 돌아오게 해 줄게.,출력 미검증,789
+07E.IFF:18,FMV,Sekada out!,"세카다, 통신 종료.",출력 미검증,832
+07E.IFF:19,FMV,,,빈 타이밍,855
+07G.IFF:0,FMV,"A clever trap, Director.","교묘한 함정이었습니다, 감독관.",출력 미검증,160
+07G.IFF:1,FMV,,,빈 타이밍,200
+07G.IFF:2,FMV,Thank you.,감사합니다.,출력 미검증,215
+07G.IFF:3,FMV,However ineffective.,하지만 효과는 없었습니다.,출력 미검증,266
+07G.IFF:4,FMV,,,빈 타이밍,310
+07G.IFF:5,FMV,This was found on the body. ,시신에서 이걸 발견했습니다.,출력 미검증,324
+07G.IFF:6,FMV,A prisoner wearing a Datalink?,죄수가 데이터 링크를 착용하고 있었습니까?,출력 미검증,360
+07G.IFF:7,FMV,,,빈 타이밍,410
+07G.IFF:8,FMV,Is it possible the rebels have gained a stronghold,설마 반군이 달에 거점을 확보했습니까?,출력 미검증,420
+07G.IFF:9,FMV,"on the moon, despite your assurances that they have not?",그런 일은 없다고 장담하지 않았습니까?,출력 미검증,461
+07G.IFF:10,FMV,,,빈 타이밍,540
+07G.IFF:11,FMV,"If you're watching, rebel scum, hear this ... ","보고 있느냐, 반군 놈들아. 똑똑히 들어라!",출력 미검증,615
+07G.IFF:12,FMV,time to die!,이제 너희가 죽을 차례다!,출력 미검증,685
+07G.IFF:13,FMV,,,빈 타이밍,720
+08A.IFF:0,FMV,"Leach faked that transmission, the whole thing, ",리치가 그 교신을 통째로 꾸며 낸 거야.,출력 미검증,30
+08A.IFF:1,FMV,just so she could trap us. And we fell for it. ,우릴 함정에 빠뜨리려고. 그런데 속아 넘어갔지.,출력 미검증,65
+08A.IFF:2,FMV,We can't give up now. A troop transport ,아직 포기할 순 없어. 집행자 부대를 실은,출력 미검증,101
+08A.IFF:3,FMV,with a squadron of Enforcers will arrive shortly.,병력 수송선이 곧 도착하거든.,출력 미검증,142
+08A.IFF:4,FMV,"Captain, if you can get to the Lunar Defense Battery","대장, 달 방어 포대에 도착하기만 하면",출력 미검증,181
+08A.IFF:5,FMV,,,빈 타이밍,235
+08A.IFF:6,FMV,you can take out that ship before it lands.,착륙하기 전에 수송선을 격추할 수 있어.,출력 미검증,282
+08A.IFF:7,FMV,Shepherd and I will draw the LMC's attention.,셰퍼드와 내가 LMC의 주의를 끌겠네.,출력 미검증,320
+08A.IFF:8,FMV,"It's all or nothing now, Captain.","이제 성공 아니면 끝이야, 대장.",출력 미검증,376
+08A.IFF:9,FMV,,,빈 타이밍,420
+08B.IFF:0,FMV,"Heavily guarded area ahead, Captain. ","앞쪽은 경계가 삼엄하네, 대장.",출력 미검증,83
+08B.IFF:1,FMV,But there's a secret passage to the north. ,하지만 북쪽에 비밀 통로가 있어.,출력 미검증,120
+08B.IFF:2,FMV,Use passcode 1 - 3 - 8.,암호는 1-3-8이야.,출력 미검증,162
+08B.IFF:3,FMV,"I hope you'll be in range of that gun soon, ",수송선이 거의 다 왔으니,출력 미검증,213
+08B.IFF:4,FMV,because that troop transport is almost here.,얼른 포대를 쓸 수 있는 곳까지 도착하게.,출력 미검증,242
+08B.IFF:5,FMV,Ely out.,"일리, 통신 종료.",출력 미검증,284
+08B.IFF:6,FMV,,,빈 타이밍,300
+08C.IFF:0,FMV,Things are getting hotter down here.,여기도 상황이 갈수록 험악해지고 있어.,출력 미검증,74
+08C.IFF:1,FMV,You'll need to put it in a higher gear ,놈들을 막으려면,출력 미검증,99
+08C.IFF:2,FMV,if you want to stop them.,너도 속도를 더 내야 해.,출력 미검증,116
+08C.IFF:3,FMV,"That ship is on final approach, ",수송선이 최종 접근 중이야.,출력 미검증,137
+08C.IFF:4,FMV,so you've only got minutes!,이젠 몇 분밖에 안 남았어!,출력 미검증,158
+08C.IFF:5,FMV,Ely out.,"일리, 통신 종료.",출력 미검증,183
+08C.IFF:6,FMV,,,빈 타이밍,198
+08D.IFF:0,FMV,"Captain, it's too late.","대장, 이미 늦었어.",출력 미검증,75
+08D.IFF:1,FMV,You didn't make it in on time.,시간 안에 도착하지 못했군.,출력 미검증,128
+08D.IFF:2,FMV,The transport has landed ...,수송선이 착륙했어...,출력 미검증,154
+08D.IFF:3,FMV,We're being overrun ...,우리가 밀리고 있어...,출력 미검증,179
+08D.IFF:4,FMV,,,빈 타이밍,220
+08E.IFF:0,FMV,"Good work, Captain.","잘했네, 대장.",출력 미검증,93
+08E.IFF:1,FMV,But I've got a bad feeling about this.,하지만 영 찜찜하군.,출력 미검증,132
+08E.IFF:2,FMV,That was a little too easy.,일이 너무 쉽게 풀렸어.,출력 미검증,175
+08E.IFF:3,FMV,Board the tram and I'll contact you there as soon ,전차에 올라타게. 새로운 정보가 들어오면,출력 미검증,213
+08E.IFF:4,FMV,as I find out more.,바로 그쪽으로 연락하겠네.,출력 미검증,241
+08E.IFF:5,FMV,Stay sharp! Ely out.,"방심하지 말게! 일리, 통신 종료.",출력 미검증,268
+08E.IFF:6,FMV,,,빈 타이밍,315
+08F.IFF:0,FMV,"You wanted to see me, Chairman Draygan?","드레이건 의장, 저를 불렀습니까?",출력 미검증,262
+08F.IFF:1,FMV,,,빈 타이밍,300
+08F.IFF:2,FMV,"Sir, you wanted to see me?","의장, 저를 불렀습니까?",출력 미검증,340
+08F.IFF:3,FMV,"Yes, Director Leach.","그렇습니다, 리치 감독관.",출력 미검증,394
+08F.IFF:4,FMV,"Due to your inability to bring order to this base,",기지의 질서도 잡지 못했으니,출력 미검증,434
+08F.IFF:5,FMV,the Consortium has decided to offer you early retirement.,컨소시엄은 조기 퇴직을 결정했습니다.,출력 미검증,496
+08F.IFF:6,FMV,,,빈 타이밍,560
+08F.IFF:7,FMV,What?,무슨 말입니까?,출력 미검증,593
+08F.IFF:8,FMV,,,빈 타이밍,625
+08F.IFF:9,FMV,Let me go of me!,이거 놓으라고!,출력 미검증,686
+08F.IFF:10,FMV,,,빈 타이밍,730
+08F.IFF:11,FMV,Let me go!,놓으라고!,출력 미검증,771
+08F.IFF:12,FMV,I said let me go!,놓으라니까!,출력 미검증,794
+08F.IFF:13,FMV,,,빈 타이밍,840
+08F.IFF:14,FMV,"Chairman Draygan, what are you doing?","드레이건 의장, 무슨 짓입니까?",출력 미검증,940
+08F.IFF:15,FMV,Putting an end to this rebel problem once and for all.,반군 문제를 완전히 끝내겠습니다.,출력 미검증,985
+08F.IFF:16,FMV,But you'll destroy the Lunar Base!,그러면 달 기지까지 파괴될 것입니다!,출력 미검증,1044
+08F.IFF:17,FMV,Exactly! Take her away!,바로 그렇습니다! 끌고 가!,출력 미검증,1103
+08F.IFF:18,FMV,,,빈 타이밍,1150
+08F.IFF:19,FMV,You can't do this! President Gauthier will hear of this!,이럴 순 없습니다! 고티에 대통령에게 알리겠습니다!,출력 미검증,1186
+08F.IFF:20,FMV,,,빈 타이밍,1250
+08F.IFF:21,FMV,"Not where you are going, Director.","가실 곳에선 불가능합니다, 감독관.",출력 미검증,1262
+08F.IFF:22,FMV,,,빈 타이밍,1310
+08F.IFF:23,FMV,"Au revoir, you little rebels.","잘 가라, 반군 애송이들아.",출력 미검증,1410
+08F.IFF:24,FMV,,,빈 타이밍,1470
+09A.IFF:0,FMV,"Captain, the base is being evacuated. ","대장, 기지에서 대피가 시작됐어.",출력 미검증,69
+09A.IFF:1,FMV,The self-destruction mechanism of the Lunar Base ,달 기지의 자폭 장치가,출력 미검증,107
+09A.IFF:2,FMV,has been activated. ,가동됐네.,출력 미검증,141
+09A.IFF:3,FMV,That bastard Draygan wants to blow us all to Hell.,그 망할 드레이건이 우릴 전부 날려 버리려는 거야.,출력 미검증,176
+09A.IFF:4,FMV,The place will go up like a fireworks factory in 15 min. ,15분만 지나면 기지 전체가 불바다가 될 거야.,출력 미검증,220
+09A.IFF:5,FMV,You need to get to the Central Computer Core,중앙 컴퓨터 코어로 가서,출력 미검증,265
+09A.IFF:6,FMV,and stop that self-destruct.,자폭 장치를 해제해야 하네.,출력 미검증,294
+09A.IFF:7,FMV,Our time is running out. Give it your best. ,시간이 얼마 없어. 최선을 다해.,출력 미검증,337
+09A.IFF:8,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,391
+09A.IFF:9,FMV,,,빈 타이밍,414
+09B.IFF:0,FMV,"Watch it, Captain!","조심하게, 대장!",출력 미검증,72
+09B.IFF:1,FMV,I've picked up a couple of Cryotrons ahead of you.,앞쪽에 크라이오트론 두 대가 포착됐어.,출력 미검증,89
+09B.IFF:2,FMV,I managed to reroute a teleporter to jump you past,순간이동기의 목적지를 바꿔,출력 미검증,132
+09B.IFF:3,FMV,"the area,  you'll have to retrace your steps a bit.",그 구역을 건너뛸 수 있게 했네. 조금 되돌아가야 할 거야.,출력 미검증,175
+09B.IFF:4,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,226
+09B.IFF:5,FMV,,,빈 타이밍,250
+09C.IFF:0,FMV,"Careful, Captain! Mechs ahead!","조심하게, 대장! 앞에 메크가 있어!",출력 미검증,70
+09C.IFF:1,FMV,Head south to the watch station.,남쪽 감시소로 가게.,출력 미검증,108
+09C.IFF:2,FMV,There's a Mech you can take control of.,거기서 메크 한 대를 조종할 수 있네.,출력 미검증,141
+09C.IFF:3,FMV,I think you'll like being on the other side ,이번엔 반대로 네가 메크의,출력 미검증,177
+09C.IFF:4,FMV,of their guns for a while.,화력을 써 보는 것도 재미있을 거야.,출력 미검증,204
+09C.IFF:5,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,235
+09C.IFF:6,FMV,,,빈 타이밍,255
+09D.IFF:0,FMV,"You did it, Captain.","해냈군, 대장.",출력 미검증,71
+09D.IFF:1,FMV,But we've still got some tidying up to do. ,하지만 아직 끝난 게 아니야.,출력 미검증,100
+09D.IFF:2,FMV,We can't let Draygan get away.,드레이건을 놓쳐선 안 되네.,출력 미검증,135
+09D.IFF:3,FMV,"The LMC Headquarters has a landing pad,",LMC 본부엔 착륙장이 있어.,출력 미검증,169
+09D.IFF:4,FMV,from which he could take a shuttle and leave.,그 착륙장에서 셔틀을 타고 달아날 수 있지.,출력 미검증,201
+09D.IFF:5,FMV,We've got to knock it out.,그 착륙장을 무력화해야 해.,출력 미검증,240
+09D.IFF:6,FMV,Get down to the 4th level.,4층으로 내려가게.,출력 미검증,264
+09D.IFF:7,FMV,You'll find a Tubeway entrance.,튜브웨이 역 입구가 있을 거야.,출력 미검증,281
+09D.IFF:8,FMV,A tram will be waiting for you. ,전차를 대기시켜 두겠네.,출력 미검증,309
+09D.IFF:9,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,347
+09D.IFF:10,FMV,,,빈 타이밍,365
+10A.IFF:0,FMV,Captain! Change in plans. ,대장! 계획이 바뀌었네.,출력 미검증,70
+10A.IFF:1,FMV,All troops pulled back to the LMC Headquarters. ,놈들이 병력을 전부 LMC 본부로 철수시켰어.,출력 미검증,101
+10A.IFF:2,FMV,This is a golden opportunity.,절호의 기회야.,출력 미검증,152
+10A.IFF:3,FMV,Get to the reactor on level 4 and damage the core!,4층 원자로로 가서 노심을 손상시키게!,출력 미검증,187
+10A.IFF:4,FMV,That should start a chain reaction that'll add,그러면 연쇄 반응이 일어나,출력 미검증,237
+10A.IFF:5,FMV,a new crater to the landscape. ,달 표면에 새로운 분화구가 생길 거야.,출력 미검증,265
+10A.IFF:6,FMV,,,빈 타이밍,294
+10A.IFF:7,FMV,I'll contact you again soon. ,곧 다시 연락하겠네.,출력 미검증,303
+10A.IFF:8,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,333
+10A.IFF:9,FMV,,,빈 타이밍,354
+10B.IFF:0,FMV,You have allowed this rebel scum to take over the mines,"의장은 저 반군 놈들이 광산을 장악하고,",출력 미검증,120
+10B.IFF:1,FMV,and half the Earth's supply of Di-Cor. ,지구에 공급할 다이코의 절반을 빼앗기게 했습니다.,출력 미검증,179
+10B.IFF:2,FMV,"But, Mr. President, that was under Director Leach's authority.","하지만 각하, 그건 리치 감독관 소관이었습니다.",출력 미검증,219
+10B.IFF:3,FMV,I too put my trust in her.,저도 감독관을 믿고 맡겼습니다.,출력 미검증,273
+10B.IFF:4,FMV,"I asked you to handle this rebel threat personally,",반군 문제를 직접 해결하라고 했습니다.,출력 미검증,305
+10B.IFF:5,FMV,not to pass the buck to Director Leach.,리치 감독관에게 책임을 떠넘기라는 뜻이 아니었습니다.,출력 미검증,358
+10B.IFF:6,FMV,"But, your excellency ...",하지만 각하...,출력 미검증,393
+10B.IFF:7,FMV,You have failed me. ,저를 실망시켰습니다.,출력 미검증,415
+10B.IFF:8,FMV,You will remain on the Moon until this problem is taken care of.,이 문제가 해결되기 전에는 달을 떠나지 마십시오.,출력 미검증,444
+10B.IFF:9,FMV,"When and if you clean up this mess, we might talk again.",이 사태를 수습한다면 그때 다시 이야기하겠습니다.,출력 미검증,494
+10B.IFF:10,FMV,I hope the rebels show no mercy on that,반군이 의장 같은 인간을,출력 미검증,575
+10B.IFF:11,FMV,carpet stain you call a soul. ,조금도 봐주지 않았으면 합니다.,출력 미검증,617
+10B.IFF:12,FMV,"Good day, Chairman Draygan.","그럼 이만 마치겠습니다, 드레이건 의장.",출력 미검증,657
+10B.IFF:13,FMV,,,빈 타이밍,690
+10C.IFF:0,FMV,This just in from the Lunar Mining Cartel. ,달 광업 카르텔에서 방금 들어온 소식입니다.,출력 미검증,359
+10C.IFF:1,FMV,The production of Di-Correallium is back on schedule,다이코 생산 일정이 정상화돼,출력 미검증,401
+10C.IFF:2,FMV,and will provide Earth with clean and safe energy,앞으로 수십 년 동안 지구에 깨끗하고 안전한,출력 미검증,448
+10C.IFF:3,FMV,for decades to come. ,에너지를 공급할 전망입니다.,출력 미검증,490
+10C.IFF:4,FMV,"In a brief statement, President Gauthier complimented Chairman",고티에 대통령은 간단한 성명을 통해,출력 미검증,514
+10C.IFF:5,FMV,Nathaniel Draygan for his ability to get the production schedule,너새니얼 드레이건 의장이 생산 일정을,출력 미검증,564
+10C.IFF:6,FMV,back on line in such a short time. ,단기간에 정상화한 공로를 치하했습니다.,출력 미검증,618
+10C.IFF:7,FMV,Chairman Draygan has been working closely with executives,드레이건 의장은 LMC 경영진과 긴밀히 협력해,출력 미검증,655
+10C.IFF:8,FMV,of the LMC to adopt new guidelines and to introduce,새 운영 지침을 마련하고,출력 미검증,696
+10C.IFF:9,FMV,enhanced methods and technologies for Di-Cor mining. ,다이코 채굴 기술과 공정을 개선했습니다.,출력 미검증,751
+10C.IFF:10,FMV,Apparently with a lot of success. ,상당한 성과를 거둔 것으로 보입니다.,출력 미검증,801
+10C.IFF:11,FMV,"Way to go, Mr. Chairman!","의장, 정말 대단한 성과입니다!",출력 미검증,837
+10C.IFF:12,FMV,,,빈 타이밍,860
+10D.IFF:0,FMV,You did it!,해냈군!,출력 미검증,74
+10D.IFF:1,FMV,"The chain reaction is in progress, Captain! ","대장, 연쇄 반응이 시작됐어!",출력 미검증,91
+10D.IFF:2,FMV,"In a few minutes, there will be a new crater ",몇 분만 지나면 본부가 있던 자리에,출력 미검증,130
+10D.IFF:3,FMV,where the Headquarters are. ,커다란 분화구가 생길 거야.,출력 미검증,159
+10D.IFF:4,FMV,The only way out is the Tubeway system. ,살아 나가려면 튜브웨이를 타야 해.,출력 미검증,185
+10D.IFF:5,FMV,The closest station is on level 5. ,가장 가까운 역은 5층에 있네.,출력 미검증,218
+10D.IFF:6,FMV,A tram is on its way to pick you up. ,전차가 널 데리러 가고 있어.,출력 미검증,254
+10D.IFF:7,FMV,"Move it, Captain, or else you'll be moon dust! ","어서 움직여, 대장! 안 그러면 달 먼지가 되고 말아!",출력 미검증,284
+10D.IFF:8,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,324
+10D.IFF:9,FMV,,,빈 타이밍,345
+10E.IFF:0,FMV,Captain!,대장!,출력 미검증,70
+10E.IFF:1,FMV,"I'm detecting something moving towards you, ",북쪽으로 방 두 개 떨어진 곳에서,출력 미검증,93
+10E.IFF:2,FMV,two rooms to your north. ,뭔가 네 쪽으로 움직이고 있어.,출력 미검증,143
+10E.IFF:3,FMV,"I can't make out any more details, ","정체는 알아낼 수 없지만,",출력 미검증,175
+10E.IFF:4,FMV,but it stands between you and the fusion reactors.,핵융합 원자로로 가는 길을 가로막고 있네.,출력 미검증,203
+10E.IFF:5,FMV,Take it out - whatever it is.,뭐가 됐든 없애 버리게.,출력 미검증,247
+10E.IFF:6,FMV,There is no way around it.,달리 우회할 길은 없어.,출력 미검증,266
+10E.IFF:7,FMV,Shepherd out.,"셰퍼드, 통신 종료.",출력 미검증,299
+10E.IFF:8,FMV,,,빈 타이밍,320
+10F.IFF:0,FMV,"Today, in one of the most devastating terrorist attacks in history,",오늘 역사상 손꼽힐 만큼 참혹한 테러가 발생했습니다.,출력 미검증,362
+10F.IFF:1,FMV,a group of Resistance fighters destroyed ,저항군 일당이 달에 있는,출력 미검증,422
+10F.IFF:2,FMV,the LMC mining station on the moon. ,LMC 채굴 기지를 파괴했습니다.,출력 미검증,455
+10F.IFF:3,FMV,Thousands of innocent civilians died in the explosion.,폭발로 무고한 민간인 수천 명이 목숨을 잃었습니다.,출력 미검증,494
+10F.IFF:4,FMV,The attack is also responsible for the death ,또한 이번 공격으로 우리 시대에 가장 존경받던,출력 미검증,544
+10F.IFF:5,FMV,of the most respected civil servant of our time.,공직자 한 명도 목숨을 잃었습니다.,출력 미검증,580
+10F.IFF:6,FMV,Chairman Nathaniel Draygan was on the moon ,너새니얼 드레이건 의장은 공격 당시,출력 미검증,631
+10F.IFF:7,FMV,for an inspection when the attack occurred. ,시설 시찰차 달에 머물고 있었습니다.,출력 미검증,663
+10F.IFF:8,FMV,He will be sorely missed by all who knew him.,생전에 의장을 알던 모두가 깊이 애도할 것입니다.,출력 미검증,701
+10F.IFF:9,FMV,,,빈 타이밍,740
+ANIM01.IFF:0,FMV,Lifepod! Nothing can survive for very long in one of those.,탈출 포드야! 저 안에선 오래 못 버틸 텐데.,출력 미검증,476
+ANIM01.IFF:1,FMV,"What's Command looking for, anyway?",그런데 사령부는 대체 뭘 찾는 거지?,출력 미검증,530
+ANIM01.IFF:2,FMV,"Don't know! Draygan must want it pretty bad, though.",모르겠어! 드레이건이 꼭 찾으라더군.,출력 미검증,560
+ANIM01.IFF:3,FMV,Every ship in the area has been ordered to assist.,근처 함선은 전부 수색에 동원됐어.,출력 미검증,600
+ANIM01.IFF:4,FMV,,,빈 타이밍,640
+ANIM01.IFF:5,FMV,Radiation yields ... nominal. Tractor crews: please stand by.,방사선 수치는 정상입니다. 견인반은 대기하십시오.,출력 미검증,662
+ANIM01.IFF:6,FMV,,,빈 타이밍,720
+ANIM01.IFF:7,FMV,Okay! Shut it down!,좋아! 장비 정지!,출력 미검증,757
+ANIM01.IFF:8,FMV,The hull seems intact. Let's open her up.,외벽은 멀쩡해 보이네. 열어 보자.,출력 미검증,793
+ANIM01.IFF:9,FMV,,,빈 타이밍,853
+ANIM01.IFF:10,FMV,Attention! Plasma Talon has been activated. Please stand clear.,알림. 플라스마 탤런이 가동되었습니다. 안전 거리를 유지하십시오.,출력 미검증,864
+ANIM01.IFF:11,FMV,,,빈 타이밍,960
+ANIM01.IFF:12,FMV,Lifepod hull integrity has been compromised. Material disintegrated.,탈출 포드 외벽의 손상이 감지되었습니다. 외벽 재질이 분해되었습니다.,출력 미검증,1039
+ANIM01.IFF:13,FMV,,,빈 타이밍,1120
+ANIM01.IFF:14,FMV,"Alright, let's move in and have a look.","좋아, 들어가서 확인해 보자.",출력 미검증,1125
+ANIM01.IFF:15,FMV,I hope it's not a mess like the last one.,지난번처럼 엉망진창이 아니면 좋겠군.,출력 미검증,1169
+ANIM01.IFF:16,FMV,,,빈 타이밍,1210
+ANIM01.IFF:17,FMV,It's one of those Silencers.,저건 사일런서 중 하나잖아.,출력 미검증,1223
+ANIM01.IFF:18,FMV,"He's not moving, either.",저 녀석도 움직이지 않아.,출력 미검증,1258
+ANIM01.IFF:19,FMV,You better notify control. They'll wanna know about this one.,관제실에 알려. 보고해야 할 일이야.,출력 미검증,1287
+ANIM01.IFF:20,FMV,,,빈 타이밍,1330
+ANIM01.IFF:21,FMV,OPs! This is cargo bay 13. We found something!,"관제실, 여긴 13번 화물칸! 뭔가 찾았어!",출력 미검증,1343
+ANIM01.IFF:22,FMV,We'll need medical personnel.,의료진 지원이 필요하다.,출력 미검증,1399
+ANIM01.IFF:23,FMV,I don't think medics are gonna help this one.,이 친구는 의료진이 와도 소용없겠는데.,출력 미검증,1423
+ANIM01.IFF:24,FMV,,,빈 타이밍,1455
+ANIM01.IFF:25,FMV,OPs! We have a man down in cargo bay 13.,관제실! 13번 화물칸에 쓰러진 사람이 있다!,출력 미검증,1488
+ANIM01.IFF:26,FMV,Requesting immediate assistance!,즉시 지원을 요청한다!,출력 미검증,1527
+ANIM01.IFF:27,FMV,Attention! Attention! Intruder located in cargo bay 13.,"경고, 경고. 13번 화물칸에서 침입자가 발견됐습니다.",출력 미검증,1563
+ANIM01.IFF:28,FMV,Immediate assistance is required.,즉각적인 지원이 필요합니다.,출력 미검증,1648
+ANIM01.IFF:29,FMV,,,빈 타이밍,1700
+ANIM01.IFF:30,FMV,Attention! Attention! Defense Condition Alpha is in effect.,"경고, 경고. 알파 방어 태세가 발령되었습니다.",출력 미검증,1856
+ANIM01.IFF:31,FMV,,,빈 타이밍,1940
+ANIM13.IFF:0,FMV,"You are a hell of a one man army, Silencer.","사일런서, 너 혼자서 군대 하나 몫을 해냈군.",출력 미검증,391
+ANIM13.IFF:1,FMV,"Captain, all these people are finally free - thanks to you.","대장, 네 덕분에 이 사람들이 마침내 자유를 찾았어.",출력 미검증,426
+ANIM13.IFF:2,FMV,"But we still have a lot of work ahead of us, ",하지만 아직 해야 할 일이 많아.,출력 미검증,470
+ANIM13.IFF:3,FMV,and I'm sure that President Gauthier will not sit idly by,고티에 대통령도 우리가 WEC를 해체하는 걸,출력 미검증,505
+ANIM13.IFF:4,FMV,while we're dismantling the WEC. ,손 놓고 지켜보진 않을 테니까.,출력 미검증,549
+ANIM13.IFF:5,FMV,Ely out.,"일리, 통신 종료.",출력 미검증,596
+ANIM13.IFF:6,FMV,,,빈 타이밍,630
